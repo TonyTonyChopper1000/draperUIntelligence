@@ -1,10 +1,21 @@
 import { AlertTriangle, ArrowLeft, Check, CircleHelp, MessageCircle, Send, X } from 'lucide-react'
+import { animate, stagger, svg } from 'animejs'
+import { useEffect, useRef } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Breakdown, Delta, ScoreDial, StatusTag } from '../../components/bits'
 import { RED_FLAG_RULES } from '../../data/plan'
 import { byId, rankOf, type Startup } from '../../data/startups'
 
 function History({ s }: { s: Startup }) {
+  const lineRef = useRef<SVGPathElement>(null)
+  const dotsRef = useRef<SVGGElement>(null)
+  // Anime.js: draw the score line, then pop the weekly points in sequence
+  useEffect(() => {
+    if (!lineRef.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const a = animate(svg.createDrawable(lineRef.current), { draw: ['0 0', '0 1'], duration: 1400, ease: 'outExpo' })
+    const b = dotsRef.current ? animate(dotsRef.current.querySelectorAll('circle'), { scale: [0, 1], opacity: [0, 1], delay: stagger(70, { start: 120 }), duration: 500, ease: 'outBack' }) : null
+    return () => { a.revert(); b?.revert() }
+  }, [s.id])
   const W = 560, H = 160, P = 28
   const pts = s.history.map((v, i) => ({ v, i })).filter((p) => p.v > 0)
   const min = Math.floor(Math.min(...pts.map((p) => p.v)) / 10) * 10
@@ -23,8 +34,8 @@ function History({ s }: { s: Startup }) {
         <g key={t}><line x1={P} x2={W - P} y1={y(t)} y2={y(t)} stroke="var(--line)" /><text x={P - 6} y={y(t) + 4} textAnchor="end" fontSize="10" fill="var(--faint)" fontFamily="var(--font-mono)">{t}</text></g>
       ))}
       <path d={area} fill="url(#hg)" />
-      <path d={line} fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinejoin="round" />
-      {pts.map((p) => <circle key={p.i} cx={x(p.i)} cy={y(p.v)} r={p.i === s.history.length - 1 ? 4 : 2} fill={p.i === s.history.length - 1 ? 'var(--accent)' : 'var(--surface)'} stroke="var(--accent)" strokeWidth="1.5" />)}
+      <path ref={lineRef} d={line} fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinejoin="round" />
+      <g ref={dotsRef}>{pts.map((p) => <circle key={p.i} cx={x(p.i)} cy={y(p.v)} r={p.i === s.history.length - 1 ? 4 : 2} fill={p.i === s.history.length - 1 ? 'var(--accent)' : 'var(--surface)'} stroke="var(--accent)" strokeWidth="1.5" style={{ transformBox: 'fill-box', transformOrigin: 'center' }} />)}</g>
       <text x={x(0)} y={H - 4} fontSize="10" fill="var(--faint)">Week 40</text>
       <text x={x(s.history.length - 1)} y={H - 4} fontSize="10" fill="var(--faint)" textAnchor="end">Week 51</text>
     </svg>

@@ -1,4 +1,5 @@
-import { ContactShadows, Environment, Html, Lightformer, OrbitControls, RoundedBox } from '@react-three/drei'
+import sky from '@pmndrs/assets/hdri/sky.exr'
+import { ContactShadows, Environment, Html, OrbitControls, RoundedBox } from '@react-three/drei'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { Bloom, EffectComposer } from '@react-three/postprocessing'
 import { useMemo, useRef, useState } from 'react'
@@ -31,7 +32,7 @@ function Slab({ i, selected, onSelect, light }: { i: number; selected: boolean; 
         onPointerOver={(e) => { e.stopPropagation(); setHover(true); document.body.style.cursor = 'pointer' }}
         onPointerOut={() => { setHover(false); document.body.style.cursor = '' }}
       >
-        <meshPhysicalMaterial ref={mat} color={light ? (selected ? '#f6e6c8' : '#efe9dd') : selected ? '#2a2418' : '#1c1b18'} roughness={0.35} metalness={0.1} clearcoat={0.6} clearcoatRoughness={0.3} emissive={light ? '#c98a2a' : '#f0a83a'} emissiveIntensity={0.02} transmission={0} />
+        <meshPhysicalMaterial ref={mat} color={light ? (selected ? '#d6eefd' : '#eef3f7') : selected ? '#13263a' : '#151c26'} roughness={0.35} metalness={0.1} clearcoat={0.6} clearcoatRoughness={0.3} emissive={light ? '#3a9ad6' : '#87cefa'} emissiveIntensity={0.02} transmission={0} />
       </RoundedBox>
       {/* component tiles on top of the slab */}
       {LAYERS[i].parts.map((_, k) => {
@@ -39,7 +40,7 @@ function Slab({ i, selected, onSelect, light }: { i: number; selected: boolean; 
         const x = -w / 2 + 0.2 + tw / 2 + k * (tw + 0.08)
         return (
           <RoundedBox key={k} args={[tw, 0.05, d - 0.8]} radius={0.02} smoothness={2} position={[x, 0.1, 0]}>
-            <meshStandardMaterial color={selected ? (light ? '#b8700e' : '#f0a83a') : light ? '#d7d0c1' : '#3a3833'} roughness={0.5} emissive={selected ? '#f0a83a' : '#000'} emissiveIntensity={selected ? (light ? 0.1 : 0.35) : 0} />
+            <meshStandardMaterial color={selected ? (light ? '#4aa8e0' : '#87cefa') : light ? '#cfdbe5' : '#2a3646'} roughness={0.5} emissive={selected ? '#87cefa' : '#000'} emissiveIntensity={selected ? (light ? 0.1 : 0.35) : 0} />
           </RoundedBox>
         )
       })}
@@ -81,7 +82,7 @@ function Packets({ light }: { light: boolean }) {
   return (
     <instancedMesh ref={mesh} args={[undefined, undefined, count]}>
       <sphereGeometry args={[1, 12, 12]} />
-      <meshBasicMaterial color={light ? new THREE.Color(0.72, 0.42, 0.04) : new THREE.Color(0.94, 0.66, 0.23).multiplyScalar(3)} toneMapped={false} />
+      <meshBasicMaterial color={light ? new THREE.Color(0.04, 0.43, 0.66) : new THREE.Color(0.53, 0.81, 0.98).multiplyScalar(3)} toneMapped={false} />
     </instancedMesh>
   )
 }
@@ -93,7 +94,7 @@ function ModelChips({ active, health }: { active: string; health: Record<ModelId
     <group position={[0, yOf(3) + 0.32, 0]}>
       {ids.map((id, k) => {
         const on = active === id
-        const color = health[id] === 'down' ? '#f0645a' : on ? (k === 0 ? '#8fb3ff' : '#e6b450') : '#55524b'
+        const color = health[id] === 'down' ? '#f0645a' : on ? (k === 0 ? '#87cefa' : '#e6b450') : '#55524b'
         return (
           <mesh key={id} position={[(k - 1) * 0.42, 0, -0.55]}>
             <boxGeometry args={[0.3, 0.12, 0.3]} />
@@ -108,18 +109,15 @@ function ModelChips({ active, health }: { active: string; health: Record<ModelId
 export default function ArchitectureScene({ selected, onSelect, active, health, lite, light = false }: {
   selected: number; onSelect: (i: number) => void; active: string; health: Record<ModelId, 'up' | 'down'>; lite?: boolean; light?: boolean
 }) {
-  const bg = light ? '#f2eee5' : '#121210'
+  const bg = light ? '#eaf2f8' : '#0d121a'
   return (
     <Canvas dpr={lite ? [1, 1.25] : [1, 1.75]} camera={{ position: [7.2, 4.2, 8.6], fov: 38 }} onPointerMissed={() => {}} gl={{ antialias: true }}>
       <color attach="background" args={[bg]} />
       <fog attach="fog" args={[bg, 12, 24]} />
       <ambientLight intensity={light ? 0.7 : 0.25} />
       <directionalLight position={[4, 8, 5]} intensity={1.2} />
-      <Environment resolution={128} frames={1}>
-        <Lightformer form="rect" intensity={2.2} position={[0, 5, -6]} scale={[10, 3, 1]} color="#fff1db" />
-        <Lightformer form="rect" intensity={1.2} position={[-6, 2, 2]} rotation-y={Math.PI / 2} scale={[8, 2, 1]} color="#f0a83a" />
-        <Lightformer form="ring" intensity={1.5} position={[6, 3, 4]} scale={2} color="#8fb3ff" />
-      </Environment>
+      {/* Poly Haven "sky" HDRI (CC0), 512px EXR from @pmndrs/assets: real image-based light, no network */}
+      <Environment files={sky} environmentIntensity={light ? 1 : 0.55} />
       <group position={[-1.1, 0.35, 0]}>
         {LAYERS.map((_, i) => <Slab key={i} i={i} selected={selected === i} onSelect={onSelect} light={light} />)}
         <Packets light={light} />

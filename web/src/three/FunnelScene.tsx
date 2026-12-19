@@ -63,14 +63,14 @@ const vert = /* glsl */ `
     size = mix(size, 11.0, settle);
     gl_PointSize = size * uPixel * (9.0 / -mv.z);
 
-    vec3 ink = mix(vec3(0.94, 0.91, 0.85), vec3(0.16, 0.15, 0.13), uLight);
-    vec3 saffron = mix(vec3(0.94, 0.66, 0.23), vec3(0.72, 0.42, 0.04), uLight);
-    vec3 col = mix(ink, saffron, smoothstep(2.2, 4.6, L));
+    vec3 ink = mix(vec3(0.9, 0.95, 0.99), vec3(0.09, 0.15, 0.22), uLight);
+    vec3 sky = mix(vec3(0.53, 0.81, 0.98), vec3(0.04, 0.43, 0.66), uLight);
+    vec3 col = mix(ink, sky, smoothstep(2.2, 4.6, L));
     float alpha = mix(0.55, 0.95, depthK);
-    vec3 dead = mix(vec3(0.42, 0.39, 0.34), vec3(0.5, 0.47, 0.41), uLight);
+    vec3 dead = mix(vec3(0.34, 0.41, 0.5), vec3(0.52, 0.6, 0.68), uLight);
     col = mix(col, dead, drop);
     alpha = mix(alpha, mix(0.38, 0.5, uLight), drop);
-    col = mix(col, saffron * mix(3.2, 1.0, uLight), settle);
+    col = mix(col, sky * mix(3.2, 1.0, uLight), settle);
     alpha = mix(alpha, 1.0, settle);
     vColor = vec4(col, alpha);
   }
@@ -170,8 +170,8 @@ function Rings({ progress, light }: { progress: ProgressRef; light: boolean }) {
       if (!m) return
       const near = Math.max(0, 1 - Math.abs(p - L))
       m.opacity = (light ? 0.2 : 0.08) + near * 0.45
-      if (light) m.color.setRGB(0.45 + near * 0.21, 0.42 - near * 0.02, 0.36 - near * 0.3)
-      else m.color.setRGB(0.55 + near * 0.39, 0.52 + near * 0.14, 0.46 - near * 0.23)
+      if (light) m.color.setRGB(0.45 - near * 0.41, 0.52 - near * 0.09, 0.6 + near * 0.06)
+      else m.color.setRGB(0.45 + near * 0.08, 0.52 + near * 0.29, 0.62 + near * 0.36)
     })
   })
   return (

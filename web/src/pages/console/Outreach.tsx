@@ -1,4 +1,6 @@
-import { CheckCircle2, RotateCcw, Send, Trash2 } from 'lucide-react'
+import { Lottie } from 'lottie-react'
+import { RotateCcw, Send, Trash2 } from 'lucide-react'
+import approved from '../../assets/lottie/approved.json'
 import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -52,7 +54,7 @@ export default function Outreach() {
                 </motion.div>
               ) : (
                 <motion.div key={d.id + d.state} className="sent-state" initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} transition={{ ease: [0.16, 1, 0.3, 1] }}>
-                  {d.state === 'sent' ? <CheckCircle2 /> : <Trash2 style={{ color: 'var(--muted)' }} />}
+                  {d.state === 'sent' ? <Lottie src={approved} loop={false} autoplay className="sent-lottie" aria-label="Sent" /> : <Trash2 style={{ color: 'var(--muted)' }} />}
                   <h2 style={{ fontSize: 24 }}>{d.state === 'sent' ? `Sent to ${d.to}` : 'Draft discarded'}</h2>
                   <p className="muted">{d.state === 'sent' ? 'W5 will draft a follow-up if there is no reply in 4 days.' : 'The startup stays in your list. Jarvis will not draft again unless you ask.'}</p>
                   <button className="btn" onClick={() => update({ state: 'draft' })}><RotateCcw /> Undo</button>

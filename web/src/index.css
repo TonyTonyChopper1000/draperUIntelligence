@@ -4,30 +4,31 @@
 
 /* ------------------------------------------------------------------
    Tokens. The world: a sieve at dawn. Warm graphite ground, paper ink,
-   one saffron signal for "this survived". State colours only where
+   one light-sky-blue signal for "this survived". State colours only where
    they carry meaning.
 ------------------------------------------------------------------- */
 :root {
-  --bg: #0d0d0b;
-  --bg-2: #121210;
-  --surface: #171715;
-  --surface-2: #1e1e1b;
-  --surface-3: #262622;
-  --line: #2c2b27;
-  --line-2: #3a3934;
+  --bg: #0a0e14;
+  --bg-2: #0d121a;
+  --surface: #111823;
+  --surface-2: #172030;
+  --surface-3: #1f2a3b;
+  --line: #1f2937;
+  --line-2: #2c3a4d;
 
-  --ink: #efebe2;
-  --ink-2: #cfcabe;
-  --muted: #9b968a;
-  --faint: #6e6a61;
+  --ink: #eaf4fb;
+  --ink-2: #c3d3e0;
+  --muted: #8ea2b5;
+  --faint: #6a7d90;
 
-  --accent: #f0a83a;          /* saffron: survived / primary action */
-  --accent-ink: #1a1306;
-  --accent-soft: rgba(240, 168, 58, 0.12);
-  --accent-line: rgba(240, 168, 58, 0.38);
+  --accent: #87cefa;          /* light sky blue: survived / primary action */
+  --accent-ink: #04121c;
+  --accent-fill: #87cefa;
+  --accent-soft: rgba(135, 206, 250, 0.12);
+  --accent-line: rgba(135, 206, 250, 0.4);
 
-  --primary-model: #8fb3ff;   /* Claude primary path (plan: blue) */
-  --primary-soft: rgba(143, 179, 255, 0.12);
+  --primary-model: #a5d8ff;   /* Claude primary path (plan: blue) */
+  --primary-soft: rgba(165, 216, 255, 0.12);
   --backup: #e6b450;          /* backups (plan: amber) */
   --backup-soft: rgba(230, 180, 80, 0.12);
 
@@ -53,37 +54,38 @@
   --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 8px 24px -12px rgba(0, 0, 0, 0.6);
   --shadow-2: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 60px -24px rgba(0, 0, 0, 0.75);
 
-  --topbar-bg: rgba(13, 13, 11, 0.82);
-  --stage-1: #17160f;
-  --stage-glow: rgba(240, 168, 58, 0.07);
-  --btn-primary-hover: #f6b955;
+  --topbar-bg: rgba(10, 14, 20, 0.82);
+  --stage-1: #0f1a27;
+  --stage-glow: rgba(135, 206, 250, 0.09);
+  --btn-primary-hover: #a8dcfc;
   --scrim: rgba(0, 0, 0, 0.5);
 
   color-scheme: dark;
 }
 
-/* Light: warm paper ground, deeper saffron so it holds 4.5:1 as text. */
+/* Light: bright sky ground; --accent is a deeper blue for text, --accent-fill keeps the light sky blue. */
 :root[data-theme='light'] {
-  --bg: #f6f3ec;
-  --bg-2: #efebe2;
-  --surface: #fffdf8;
-  --surface-2: #f2eee5;
-  --surface-3: #e5dfd2;
-  --line: #e4ded1;
-  --line-2: #cfc7b6;
+  --bg: #f3f8fc;
+  --bg-2: #eaf2f8;
+  --surface: #ffffff;
+  --surface-2: #eef5fa;
+  --surface-3: #dce9f3;
+  --line: #dbe6ef;
+  --line-2: #c3d4e2;
 
-  --ink: #1b1a16;
-  --ink-2: #3b3831;
-  --muted: #625d52;
-  --faint: #7d776b;
+  --ink: #0f1b26;
+  --ink-2: #2c3d4d;
+  --muted: #4f6377;
+  --faint: #66798c;
 
-  --accent: #a8650a;
-  --accent-ink: #ffffff;
-  --accent-soft: rgba(168, 101, 10, 0.1);
-  --accent-line: rgba(168, 101, 10, 0.4);
+  --accent: #0b6ea8;
+  --accent-ink: #04121c;
+  --accent-fill: #87cefa;
+  --accent-soft: rgba(56, 160, 220, 0.12);
+  --accent-line: rgba(11, 110, 168, 0.35);
 
-  --primary-model: #2f5bc4;
-  --primary-soft: rgba(47, 91, 196, 0.09);
+  --primary-model: #0b6ea8;
+  --primary-soft: rgba(56, 160, 220, 0.12);
   --backup: #8f6200;
   --backup-soft: rgba(176, 124, 10, 0.12);
   --ok: #1d7f4e;
@@ -92,13 +94,13 @@
   --crit: #c2362c;
   --crit-soft: rgba(194, 54, 44, 0.09);
 
-  --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 6px 20px -12px rgba(60, 45, 20, 0.22);
-  --shadow-2: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 24px 60px -28px rgba(60, 45, 20, 0.3);
-  --topbar-bg: rgba(246, 243, 236, 0.85);
-  --stage-1: #fbf8f1;
-  --stage-glow: rgba(168, 101, 10, 0.08);
-  --btn-primary-hover: #93580a;
-  --scrim: rgba(30, 25, 15, 0.3);
+  --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 6px 20px -12px rgba(20, 60, 100, 0.2);
+  --shadow-2: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 24px 60px -28px rgba(20, 60, 100, 0.28);
+  --topbar-bg: rgba(243, 248, 252, 0.85);
+  --stage-1: #ffffff;
+  --stage-glow: rgba(135, 206, 250, 0.22);
+  --btn-primary-hover: #a8dcfc;
+  --scrim: rgba(10, 30, 50, 0.28);
 
   color-scheme: light;
 }
@@ -125,7 +127,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: var(--accent); color: var(--accent-ink); }
+::selection { background: var(--accent-fill); color: var(--accent-ink); }
 * { caret-color: var(--accent); }
 
 ::-webkit-scrollbar { width: 10px; height: 10px; }
@@ -184,9 +186,9 @@ img, svg, canvas { display: block; }
 .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 .btn svg { width: 16px; height: 16px; }
 .btn-primary {
-  --btn-bg: var(--accent); --btn-fg: var(--accent-ink); --btn-line: transparent;
+  --btn-bg: var(--accent-fill); --btn-fg: var(--accent-ink); --btn-line: transparent;
   font-weight: 600;
-  box-shadow: 0 10px 30px -12px var(--accent-line);
+  box-shadow: 0 10px 30px -12px rgba(135, 206, 250, 0.55);
 }
 .btn-primary:hover { --btn-bg: var(--btn-primary-hover); border-color: transparent; }
 .btn-ghost { --btn-bg: transparent; --btn-line: transparent; }
@@ -277,5 +279,5 @@ textarea.input { height: auto; padding: 10px 12px; line-height: 1.55; resize: ve
 .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .voice-orb:not(:has(canvas))::before {
   content: ''; position: absolute; inset: 18%; border-radius: 50%;
-  border: 1.5px solid var(--accent); box-shadow: 0 0 60px -10px rgba(240, 168, 58, 0.6) inset;
+  border: 1.5px solid var(--accent); box-shadow: 0 0 60px -10px rgba(135, 206, 250, 0.6) inset;
 }

@@ -2,7 +2,14 @@ import { AlertTriangle, ArrowRight, Banknote, MessageSquareReply, Pause, Play, S
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Delta, PageHead } from '../../components/bits'
+import { SplineSlot } from '../../components/MediaSlots'
 import VoiceOrb from '../../components/VoiceOrb'
+import Aurora from '../../components/vendor/Aurora'
+import { BorderBeam } from '../../components/vendor/BorderBeam'
+import { NumberTicker } from '../../components/vendor/NumberTicker'
+import SpotlightCard from '../../components/vendor/SpotlightCard'
+import { useReducedMotion } from '../../lib/hooks'
+import { useTheme } from '../../lib/theme'
 import { BRIEF, STARTUPS } from '../../data/startups'
 
 function briefScript() {
@@ -18,6 +25,8 @@ function briefScript() {
 }
 
 export default function Brief() {
+  const theme = useTheme()
+  const reduced = useReducedMotion()
   const [speaking, setSpeaking] = useState(false)
   const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window
 
@@ -40,8 +49,15 @@ export default function Brief() {
       <PageHead title="Morning brief" sub={`${BRIEF.date} · sent to Telegram at 08:00`} />
 
       <section className="brief-hero">
-        <VoiceOrb level={speaking ? 1 : 0.12} size={132} label="Jarvis" />
-        <div>
+        <div className="brief-aurora" aria-hidden>
+          <Aurora
+            colorStops={theme === 'light' ? ['#bfe6ff', '#87cefa', '#d9f1ff'] : ['#1d4f7a', '#87cefa', '#2a6d9e']}
+            amplitude={0.9} blend={0.6} speed={0.6} lightMode={theme === 'light'} paused={reduced} opacity={theme === 'light' ? 0.55 : 0.6}
+          />
+        </div>
+        <BorderBeam size={160} duration={10} />
+        <SplineSlot className="brief-spline" fallback={<VoiceOrb level={speaking ? 1 : 0.12} size={132} label="Jarvis" />} />
+        <div className="brief-hero-copy">
           <h2>One new entry, two funding events, a red flag and two replies waiting.</h2>
           <p>{BRIEF.stats.changed} of the top 500 changed since yesterday. Nothing has been sent on your behalf; two drafts wait for approval.</p>
           <div className="cta-row">
@@ -55,10 +71,21 @@ export default function Brief() {
       </section>
 
       <dl className="brief-stats">
-        <div><dt>Startups tracked</dt><dd className="num">{BRIEF.stats.tracked.toLocaleString('en-IN')}</dd></div>
-        <div><dt>Posts rated this week</dt><dd className="num">{BRIEF.stats.rated.toLocaleString('en-IN')}</dd></div>
-        <div><dt>Top 500 changes</dt><dd className="num">{BRIEF.stats.changed}</dd></div>
-        <div><dt>Instant alerts</dt><dd className="num">{BRIEF.stats.alerts}</dd></div>
+        {[
+          ['Startups tracked', BRIEF.stats.tracked], ['Posts rated this week', BRIEF.stats.rated],
+          ['Top 500 changes', BRIEF.stats.changed], ['Instant alerts', BRIEF.stats.alerts],
+        ].map(([label, v], i) => (
+          <SpotlightCard
+            key={label as string}
+            theme={theme}
+            spotlightColor={theme === 'light' ? 'rgba(56, 160, 220, 0.35)' : 'rgba(135, 206, 250, 0.3)'}
+            className="stat-card"
+            style={{ ['--spotlight-card-surface' as string]: 'var(--surface)', ['--spotlight-card-border' as string]: 'var(--line)', ['--spotlight-card-shadow' as string]: 'var(--shadow-1)' }}
+          >
+            <dt>{label}</dt>
+            <dd className="num"><NumberTicker value={v as number} delay={i * 0.08} /></dd>
+          </SpotlightCard>
+        ))}
       </dl>
 
       <div className="brief-grid">

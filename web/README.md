@@ -16,6 +16,12 @@ npm run dev
 - OGL: Jarvis's voice orb (a single fragment shader)
 - GSAP (sieve tweening, counters), Motion (page and component transitions), Lenis (smooth scroll)
 - Web Speech API for voice input and the spoken brief, where the browser supports it
+- Poly Haven "sky" HDRI (CC0) via `@pmndrs/assets` for image-based lighting, with no network fetch
+- React Bits (Aurora, SpotlightCard), Magic UI (NumberTicker, BorderBeam) and Motion Primitives (TextShimmer) in `src/components/vendor/`, with licences
+- Lottie (`lottie-react`) for the approval check, Anime.js for the score-history line draw
+- Optional Spline and Rive slots (`src/components/MediaSlots.tsx`): set `VITE_SPLINE_SCENE` or `VITE_RIVE_JARVIS` to a scene or `.riv` URL; the built-in visual shows otherwise
+
+Palette: light sky blue in both themes. Tokens are in `src/index.css`. Credits: `src/assets/CREDITS.md`.
 
 3D scenes load only when near the viewport, use fewer particles and no post-processing on phones, and fall back to flat views when WebGL is missing or reduced motion is on.
 

@@ -1,0 +1,22 @@
+/* Plain-CSS ports of Magic UI BorderBeam and Motion Primitives TextShimmer */
+.border-beam {
+  pointer-events: none; position: absolute; inset: 0; border-radius: inherit;
+  border: var(--border-beam-width) solid transparent;
+  -webkit-mask: linear-gradient(transparent, transparent) padding-box, linear-gradient(#000, #000) border-box;
+  mask: linear-gradient(transparent, transparent) padding-box, linear-gradient(#000, #000) border-box;
+  -webkit-mask-composite: source-in, xor; mask-composite: intersect;
+}
+.border-beam__dot {
+  position: absolute; aspect-ratio: 1;
+  background: linear-gradient(to left, var(--color-from), var(--color-to), transparent);
+}
+@media (prefers-reduced-motion: reduce) { .border-beam__dot { display: none; } }
+
+.text-shimmer {
+  position: relative; display: inline-block;
+  color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-size: 250% 100%, auto; background-repeat: no-repeat, padding-box;
+  --base-color: var(--muted); --base-gradient-color: var(--ink);
+  background-image: linear-gradient(90deg, #0000 calc(50% - var(--spread)), var(--base-gradient-color), #0000 calc(50% + var(--spread))), linear-gradient(var(--base-color), var(--base-color));
+}
+.number-ticker { display: inline-block; font-variant-numeric: tabular-nums; }

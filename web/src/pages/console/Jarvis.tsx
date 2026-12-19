@@ -2,7 +2,10 @@ import { ArrowUp, Check, Loader2, Mic, MicOff, Volume2, VolumeX } from 'lucide-r
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { RiveSlot } from '../../components/MediaSlots'
 import VoiceOrb from '../../components/VoiceOrb'
+import { BorderBeam } from '../../components/vendor/BorderBeam'
+import { TextShimmer } from '../../components/vendor/TextShimmer'
 import { WEIGHTS } from '../../data/plan'
 import { BRIEF, rankOf, STARTUPS, type Startup } from '../../data/startups'
 import { useGateway } from '../../lib/gateway'
@@ -220,9 +223,9 @@ export default function Jarvis() {
               </motion.div>
             ))}
           </AnimatePresence>
-          {busy && <div className="msg jarvis muted"><Loader2 className="spin" size={16} style={{ display: 'inline', verticalAlign: -3 }} /> Working…</div>}
+          {busy && <div className="msg jarvis muted"><TextShimmer>Searching your database…</TextShimmer></div>}
         </div>
-        <form className="composer" onSubmit={(e) => { e.preventDefault(); ask(input) }}>
+        <form className="composer" style={{ position: 'relative' }} onSubmit={(e) => { e.preventDefault(); ask(input) }}>
           <button type="button" className={`btn mic-btn ${listening ? 'is-on' : ''}`} onClick={toggleMic} disabled={!SRClass} aria-pressed={listening} aria-label={SRClass ? (listening ? 'Stop listening' : 'Speak your question') : 'Voice input is not supported in this browser'} title={SRClass ? '' : 'Voice input needs Chrome, Edge or Safari'}>
             {listening ? <MicOff /> : <Mic />}
           </button>
@@ -232,12 +235,13 @@ export default function Jarvis() {
             {voiceOut ? <Volume2 /> : <VolumeX />}
           </button>
           <button type="submit" className="btn btn-primary" disabled={!input.trim() || busy} aria-label="Send"><ArrowUp /></button>
+          {busy && <BorderBeam size={90} duration={2.4} borderWidth={1.5} />}
         </form>
       </section>
 
       <aside className="jarvis-side">
         <div className="panel orb-card">
-          <VoiceOrb level={level} size={160} />
+          <RiveSlot fallback={<VoiceOrb level={level} size={160} />} />
           <b>{listening ? 'Listening' : speaking ? 'Speaking' : busy ? 'Thinking' : 'Ready'}</b>
           <span className="muted" style={{ fontSize: 12.5 }}>via LLM gateway · {gw.activeModel.name}</span>
         </div>

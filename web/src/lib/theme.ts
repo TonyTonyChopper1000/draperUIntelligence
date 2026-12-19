@@ -10,7 +10,7 @@ function current(): Theme {
 
 export function setTheme(t: Theme) {
   document.documentElement.dataset.theme = t
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t === 'light' ? '#f6f3ec' : '#0d0d0b')
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t === 'light' ? '#f3f8fc' : '#0a0e14')
   try { localStorage.setItem(KEY, t) } catch { /* private mode */ }
   listeners.forEach((l) => l())
 }

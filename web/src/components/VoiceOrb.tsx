@@ -46,11 +46,11 @@ const fragment = /* glsl */ `
     float bands = 0.5 + 0.5 * sin(d * 34.0 - t * 5.0 + n * 4.0);
     bands *= smoothstep(R, 0.0, d) * (0.25 + uLevel * 0.55);
 
-    vec3 saffron = mix(vec3(0.94, 0.66, 0.23), vec3(0.78, 0.47, 0.06), uLight);
-    vec3 paper = mix(vec3(0.94, 0.91, 0.85), vec3(0.42, 0.25, 0.03), uLight);
-    vec3 col = saffron * (body * 0.18 + bands * 0.55) + mix(saffron, paper, 0.5) * shell * (0.8 + uLevel * 0.6);
+    vec3 sky = mix(vec3(0.53, 0.81, 0.98), vec3(0.13, 0.56, 0.84), uLight);
+    vec3 paper = mix(vec3(0.9, 0.95, 0.99), vec3(0.02, 0.24, 0.4), uLight);
+    vec3 col = sky * (body * 0.18 + bands * 0.55) + mix(sky, paper, 0.5) * shell * (0.8 + uLevel * 0.6);
     float glow = exp(-pow(max(d - R, 0.0) * 5.0, 2.0)) * (0.25 + uLevel * 0.5);
-    col += saffron * glow * 0.6;
+    col += sky * glow * 0.6;
     float alpha = clamp(body * 0.35 + shell + bands + glow * 0.8, 0.0, 1.0);
     gl_FragColor = vec4(col, alpha);
   }
