@@ -36,6 +36,11 @@ def judge(startup: dict, p: dict) -> dict:
         reason = "A red flag must be resolved before a cheque: " + (startup["flags"][0] if startup.get("flags") else "a claimed figure is contradicted") + "."
     elif fundamentals is None and key in ("invest", "track"):
         key, label, reason = "track", "Track: score fundamentals", "Screened on public activity only. Add DPIIT and MCA data to score fundamentals before any cheque."
+    elif startup.get("fundamentals_coverage") is not None and (startup["percentiles"] or {}).get("legal") is None and key in ("invest", "track"):
+        missing = [CATEGORY_LABEL[c] for c, v in (startup["percentiles"] or {}).items() if v is None]
+        key, label = "track", "Track: verify MCA"
+        reason = (f"Fundamentals {round(startup['fundamentals_coverage'] * 100)}% scored from public articles. "
+                  f"Not yet scored: {', '.join(missing)}. Add MCA status, filings and DPIIT recognition before any cheque.")
     elif key == "pass" and confidence < 0.4:
         key, label, reason = "watch", "Watch: little public signal", f"Only {round(confidence * 100)}% of activity sources had data; too little to rule it out."
     elif key == "invest" and confidence < 0.6:
@@ -64,21 +69,25 @@ def judge(startup: dict, p: dict) -> dict:
     if p["quiet_days"] is not None and p["quiet_days"] > 30:
         cons.append(f"Quiet for {p['quiet_days']} days across every channel")
     # 2. fundamentals, from the weekly score
-    pct = startup.get("percentiles") or {}
+    pct = {k: v for k, v in (startup.get("percentiles") or {}).items() if v is not None}
+    fev = startup.get("fundamentals_evidence") or {}
+    cohort = "this month's funded startups" if startup.get("fundamentals_coverage") is not None else "same-sector, same-age peers"
     # social and momentum already appear above from fresh activity data; don't repeat them
     covered = {c.key for c in p["components"] if c.has_data} & {"social", "momentum"}
     for k, v in sorted(((k, v) for k, v in pct.items() if k not in covered), key=lambda kv: -kv[1])[:3]:
         if v >= 85:
-            pros.append(f"Strong {CATEGORY_LABEL[k]} against same-sector, same-age peers (percentile {v})")
+            pros.append((f"Strong {CATEGORY_LABEL[k]} (score {v})" if k in ("fit", "legal") else f"Strong {CATEGORY_LABEL[k]} against {cohort} (percentile {v})") + (f": {fev[k]}" if fev.get(k) else ""))
     for k, v in sorted(pct.items(), key=lambda kv: kv[1])[:3]:
         if v < 65:
-            cons.append(f"Weak {CATEGORY_LABEL[k]} (percentile {v})")
+            cons.append((f"Weak {CATEGORY_LABEL[k]} (score {v})" if k in ("fit", "legal") else f"Weak {CATEGORY_LABEL[k]} (percentile {v})") + (f": {fev[k]}" if fev.get(k) else ""))
     full = [f for f in startup["founders"] if f.get("fullTime")]
     if not startup["founders"]:
         cons.append("Founder commitment not checked yet (needs LinkedIn or MCA director data)")
-    elif len(full) == len(startup["founders"]):
+    elif any(f.get("fullTime") is None for f in startup["founders"]):
+        cons.append(f"Full-time status of {', '.join(f['name'] for f in startup['founders'])} not verified (needs LinkedIn or MCA director data)")
+    elif all(f.get("fullTime") is not None for f in startup["founders"]) and len(full) == len(startup["founders"]):
         pros.append(f"All {len(full)} founders full-time")
-    else:
+    elif any(f.get("fullTime") is False for f in startup["founders"]):
         cons.insert(0, f"Not all founders full-time: {', '.join(f['name'] for f in startup['founders'] if not f.get('fullTime'))}")
     for pen in startup.get("penalties", []):
         cons.append(f"{pen['reason']} (−{pen['points']} points)")
@@ -101,8 +110,8 @@ def judge(startup: dict, p: dict) -> dict:
         "watch": "Needs sustained hiring and product activity for two months to reach Track.",
         "pass": "Revisit only if a red flag is cleared or traction shows up in filings.",
     }[key]
-    if fundamentals is None:
-        nxt = "Look up its DPIIT recognition and MCA filings, then rescore with fundamentals."
+    if fundamentals is None or label == "Track: verify MCA":
+        nxt = "Pull its MCA master data and filings (status, directors, revenue) and check DPIIT recognition, then rescore."
 
     return {
         "verdict": key,
@@ -110,7 +119,7 @@ def judge(startup: dict, p: dict) -> dict:
         "reason": reason,
         "investability": round(score, 1),
         "confidence": round(confidence, 2),
-        "pros": pros[:6],
-        "cons": cons[:6],
+        "pros": pros[:7],
+        "cons": cons[:7],
         "next_step": nxt,
     }

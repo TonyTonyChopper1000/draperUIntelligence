@@ -15,6 +15,11 @@ from . import __version__, sample
 from .formula import BLEND, PULSE_WEIGHTS, pulse
 from .verdict import judge
 
+DEFAULT_WEIGHTS = [{"key": k, "name": n, "weight": w} for k, n, w in (
+    ("team", "Team and founder commitment", 20), ("traction", "Traction", 20), ("social", "Social and digital activity", 15),
+    ("momentum", "Momentum", 15), ("market", "Market", 10), ("legal", "Legal and compliance health", 10),
+    ("product", "Product and IP", 5), ("fit", "Fit for you", 5))]
+
 
 def cmd_sample(a):
     kb = json.load(open(a.kb))
@@ -36,6 +41,18 @@ def cmd_discover(a):
     print(f"{len(kb['startups'])} startups discovered -> {a.out}")
     for s in kb["startups"]:
         print(f"  {s['last_funding']}  {s['name']:<24} {s['sector']:<16} {s['last_round'] or '':<14} {s['last_amount'] or ''}")
+
+
+def cmd_fundamentals(a):
+    from .discover import usd_millions
+    from .fundamentals import score
+    kb = json.load(open(a.kb))
+    kb = score(kb, mca_path=a.mca, usd_of=usd_millions)
+    json.dump(kb, open(a.out, "w"), indent=1, ensure_ascii=False)
+    for s in kb["startups"]:
+        f = s["fundamentals"]
+        print(f"  {s['name']:<26} fundamentals {f if f is not None else '  n/a':>5}  coverage {round(s['fundamentals_coverage'] * 100):>3}%  "
+              f"founders {len(s['founders'])}  articles {len(s['articles'])}")
 
 
 def cmd_collect(a):
@@ -109,6 +126,12 @@ def cmd_score(a):
             "provenance": rec.get("provenance", sig.get("provenance")),
             "stage": s.get("last_round") or s.get("stage"), "last_amount": s.get("last_amount"), "last_funding": s.get("last_funding"),
             "sources": (s.get("discovered_from") or [])[:3], "jobs_board": rec.get("jobs_board"),
+            "fundamentals_coverage": s.get("fundamentals_coverage"),
+            "fundamentals_detail": [{"key": c["key"], "name": c["name"], "weight": c["weight"], "percentile": (s.get("percentiles") or {}).get(c["key"]),
+                                     "evidence": (s.get("fundamentals_evidence") or {}).get(c["key"]), "quote": (s.get("fundamentals_quotes") or {}).get(c["key"])}
+                                    for c in kb.get("weights") or DEFAULT_WEIGHTS] if s.get("percentiles") else None,
+            "articles": s.get("articles") or [], "founders": s.get("founders") or [], "founded": s.get("founded"),
+            "lead_investors": s.get("lead_investors") or [], "revenue_cr": s.get("revenue_cr"), "customers": s.get("customers"),
             "news_sample": [{k: n.get(k) for k in ("date", "title", "url", "kind")} for n in sorted(rec.get("news") or [], key=lambda n: n["date"], reverse=True)[:4]] if rec.get("provenance") == "collected" else [],
             **v,
         })
@@ -136,6 +159,11 @@ def main(argv=None):
     p.add_argument("--limit", type=int, default=40)
     p.add_argument("--today", default=date.today().isoformat())
     p.set_defaults(fn=cmd_discover)
+    p = sub.add_parser("fundamentals", help="score the plan's 8 categories from public articles (+ optional MCA/DPIIT CSV)")
+    p.add_argument("--kb", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--mca", help="CSV: id,cin,status,incorporated,last_filing,filings_on_time,dpiit,gst_active")
+    p.set_defaults(fn=cmd_fundamentals)
     for name, fn in (("sample", cmd_sample), ("collect", cmd_collect), ("score", cmd_score)):
         p = sub.add_parser(name)
         p.add_argument("--kb", required=True)

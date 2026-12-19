@@ -533,3 +533,18 @@ input[type='range'] { accent-color: var(--accent); width: 100%; }
 .drawer-verdict .score-split { min-width: 0; }
 .drawer-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 14px 24px; border-top: 1px solid var(--line); background: var(--bg-2); flex-wrap: wrap; }
 @media (max-width: 560px) { .drawer-verdict { grid-template-columns: 1fr; } .drawer-body .pros-cons { grid-template-columns: 1fr; } }
+
+.fund-bars { display: grid; gap: 2px; }
+.fb-row { display: grid; grid-template-columns: 190px 140px 34px 1fr; gap: 14px; align-items: start; padding: 8px 0; font-size: 13.5px; border-bottom: 1px solid var(--line); }
+.fb-row .pb-track { margin-top: 6px; }
+.fb-row.is-empty .fb-name { color: var(--muted); }
+.fb-ev { font-size: 12.5px; color: var(--ink-2); }
+.fb-quote { display: block; margin-top: 4px; color: var(--muted); font-style: italic; quotes: "“" "”"; }
+.article-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.article-list li { display: grid; grid-template-columns: 86px 1fr auto; gap: 8px; font-size: 13.5px; }
+.article-list a { color: var(--ink-2); text-decoration-color: var(--line-2); }
+.article-list a:hover { color: var(--accent); }
+@media (max-width: 1100px) { .fb-row { grid-template-columns: 150px 1fr 30px; } .fb-ev { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .article-list li { grid-template-columns: 1fr; gap: 0; } }
+.drawer .fb-row { grid-template-columns: 170px 1fr 30px; }
+.drawer .fb-ev { grid-column: 1 / -1; }

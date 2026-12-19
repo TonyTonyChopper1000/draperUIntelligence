@@ -68,6 +68,32 @@ class Formula(unittest.TestCase):
                 self.assertTrue(0 <= c.score <= 100, (s["id"], c.key))
 
 
+class Fundamentals(unittest.TestCase):
+    TEXT = ("Bengaluru-based Acme Robotics has raised $6 Mn in its seed round led by Accel. Founded in 2023 by Priya Rao and "
+            "Karan Mehta, Acme Robotics builds warehouse robots. Cofounder and CEO Priya Rao, a former Amazon engineer, said the "
+            "startup's revenue stood at ₹12 Cr in FY26. Acme Robotics serves 40 enterprises and has filed two patents. "
+            "Meesho cofounder Vidit Aatrey also invested. The startup closed FY26 with a revenue of ₹900 Cr.")
+
+    def test_extracts_facts_with_evidence(self):
+        from pulse.fundamentals import extract
+        f = extract("Acme Robotics", [(self.TEXT, False)])
+        self.assertEqual(f["founded"], 2023)
+        self.assertEqual(f["city"], "Bengaluru")
+        self.assertIn("Priya Rao", f["founders"])
+        self.assertNotIn("Vidit Aatrey", f["founders"])  # another company's cofounder
+        self.assertEqual(f["customers"], 40)
+        self.assertTrue(f["patents"])
+        self.assertIn("accel", f["investors"])
+        self.assertNotEqual(f["revenue_cr"], 900)  # "the startup" in a non-primary article is not Acme
+
+    def test_partial_fundamentals_cap_at_track(self):
+        s = startup(fundamentals=92, fundamentals_coverage=0.6,
+                    percentiles={"team": 90, "traction": 95, "social": None, "momentum": 90, "market": None, "legal": None, "product": 80, "fit": 100})
+        v = judge(s, pulse(Verdicts().strong(), TODAY, [1, 2, 3]))
+        self.assertEqual(v["label"], "Track: verify MCA")
+        self.assertIn("legal and compliance health", v["reason"])
+
+
 class Verdicts(unittest.TestCase):
     def strong(self):
         return {"jobs": [{"posted": ago(i * 9 + 1), "department": "Engineering"} for i in range(9)],

@@ -554,14 +554,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTFveEpDQl80blJZdXJQblhjaFlObDdueFJUMXFZN2FwRGJwSC1jLXBIUTJVaTlJcGNHVEltcTdKX0ZINWRwc3NSUHd3X1gySW1CZ2VRaXFxNENDZTN1aFRiakpWX0U4OGpOcS14V2NVc3dpamt1Ri0tSjdWNS1SQjRReTBVelBXenF0cnFNYU9OVnR2dGhjTA?oc=5",
      "tier": 2,
      "kind": "funding"
-    },
-    {
-     "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-     "source": "Vinaykumar Rai",
-     "date": "2026-12-18",
-     "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-     "tier": 2,
-     "kind": "funding"
     }
    ],
    "funding": {
@@ -1494,14 +1486,6 @@
      "kind": "funding"
     },
     {
-     "title": "Dynolt Raises $5M for EV Charging and Storage R&D - https://www.mvapulse.com/",
-     "source": "https://www.mvapulse.com/",
-     "date": "2026-12-19",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01blptN2REaGtINUxKOHRWeDdCVXJOWno0b3UzckgwZHhpNm4zZ1JKSy1WUmt6aE5nRjEtaExMeDJGMmt1VEN5My1jcHIxajBmRzFzYjNUb2FvbGl6ZTFnclRWYkMyczJweE01cU9vN3VCUDMzRlZhV3VndXoxUQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
      "title": "Dynolt Raises $5 Mn In Pre-Series A Round - Bharat Fast",
      "source": "Bharat Fast",
      "date": "2026-12-16",
@@ -1880,6 +1864,298 @@
    "provenance": "collected",
    "jobs_board": null
   },
+  "makers-hive": {
+   "jobs": [],
+   "posts": [],
+   "github": null,
+   "product": {},
+   "website": null,
+   "news": [
+    {
+     "title": "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global - ET Entrepreneur",
+     "source": "ET Entrepreneur",
+     "date": "2026-12-16",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDJ5TGI0MmZOQTYzUnBWMVFkTEk0SGx2b2hqdWh2cFlieGNSN2JkSzFtUTdZcFg1eHZnRFh0R0xWUzFfelZOUjduaHFOSEpzZ2FtY05vMVlLaUEtOW9BME1YMk02SmlzczlMN3ZaOGJxQ0EtZ1JNem1pTmg4N1VSNExOLU5qT3hUSk9vc3F5ZlFYamNwQllQS3FfbThTd2xaaTQ1WGphV05od0dlY3ZZSk44aGp5NlhaMG5OTkRSS0hLaURRVXhLLVBmR3RKMUZyMTQyUk5nZDJCVVBEaGNtNFBETU8wdnE50gHuAUFVX3lxTE5ESU4yZjJKckliN0pTamRwckNMNlVBRlZXV2l6NE96UXVSSHFQWkJWMUxyTVhqYm9MbGdsSjRYSk45bXVPemJpcDRvODJtV1JFZWtkS193TXpXMWRCNnJBelN6TGpzSlRWU01jS1NKNS1EeWRTOUZkSG1rUW5ySXdrVXQ2RkRqejE5M1pXX3pGLWg0SjBUWjJZU3llb3dpOERhbDEyd08wUy0yN3RVMUg3OXFUUUpqZ2JvVC00aFFBaDA0ZTJMWnFKc1NEai14QVNzZElWb0dOQ0p6aW1LY3h5TlBoR2NCTUUxc3hJbHc?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Makers Hive raises $1.2M to take India's KalArm bionic hand global - Dealroom",
+     "source": "Dealroom",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlVOQkt4cUZkRlRMMk5OeE92UjFVbjQ0cVJWQVM0QlhTWmlhQk1vWWhZRXd5Y2NLV0dGZEltdVdDNHFRUHJxeWdjZDR6V2FHd3RzaUxhVXl6RkJzMlNvZ1dLb1F6aEFQRnp3SUFfc0pJNC1ESHAzU3Q2M1ZJelY3TXgzLVZOMy0xWV9GNVNxeVJDdUtQTHpXdEwzSFM0ZWRL?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "With affordable bionic arm, Hyderabad startup Makers Hive on a mission to enhance human potential - The New Indian Express",
+     "source": "The New Indian Express",
+     "date": "2021-05-22",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTTRqRmtMTFJ0clg2MUxpR0lYWDNWLW5YeTdtcTBGTDlGdGtYLUhJM3VxU3BVLUhVM29pa2R0Q1d5WFc0MmpiajJldzNrQ2hvSTJpU0ZLODJYM3BwYTJERUJRQkdmdjZSR1NfMTZET1EyVGR4N3pBMDluSlZ1OE9jVmVLWGt2UXBVMGhzR0hEUDA5cm9TT1hXWk8xeHI5ZE8tQlhodEs0OXdOakxjTU1DRElneGtrRG1VNENHb2xQRmtYOXgyNE95ZUNTODRGeldoendUc2M3OUZVdW1UYU1LaFhJQUVUeEItVW9aVUVHNV9wQlY40gGCAkFVX3lxTE5LaTE1a3Y0cDBBTm5TTXlrSTRuUnIxUy1VbzlCbmlGOVBHekpLVFF3YS1hZ29QZHpsX3h0QlBXaXN6TFVUejJDdlV5Z2hTV2JkNGdBTVBNMzcyLVZ0UVh1VmFod242S1ZfNUF6cDc3bDdQWXNMal9aUDgtM0ZHQ3dkTGdHVjFsbXBDM3NycTFKcTZvOV9jUkRxTjlGeVBwYV9PZjNPZ0F3dy0wYkZWaDFzaHNIbTNHMHlDTjg2R2hOY1Y4a1NtZEhPYkxjUFZzQXVHdHgyUDlDNlpmQkdmdHZTenpxWlBjb2lCVGMzUmRZRW5aLXJGbXZXVGZkVGlSUEo1QQ?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "[Funding alert] Makers Hive raises $9M from Starfish Growth Partners, Investpad - YourStory.com",
+     "source": "YourStory.com",
+     "date": "2021-01-27",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDdjbjBQSUc0VHRwc2pVWFVQYldHZ3JoY3pSTm5TOTU0Zk9rVmd2eF83WVBGZm5OREZNWEJ3Umk4SGlxa1ZrTi04VVdJMUp6UG1RakVxc18yZkhINHRfQi14bV9JZ3B5VHlpMVJzZ0h3cHB3dkVteUxDWVU5Z1lXSEZZb2VkUnc?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-12-16"
+   },
+   "provenance": "collected",
+   "jobs_board": null
+  },
+  "kara": {
+   "jobs": [],
+   "posts": [],
+   "github": null,
+   "product": {},
+   "website": null,
+   "news": [
+    {
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds - TechCrunch",
+     "source": "TechCrunch",
+     "date": "2026-12-14",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTY1YjZHNnBCUXhQZnl5bUotM2p6UExOaGgtU09Ob29LakNpc25aaVBvV1M2cVoxckVDLXBkQ2RGS25tM3J3UURIbXlNLWN2NEp3cEhKMGtwQ2c5dmg3X0xmdXFET1d4djh1RWF5QWh1SkRrOUM4eGxJVGVHT2FmLXJLZUdjUFpWc0JETm8xVmt0TmhMZG0w?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "YC-backed Kara raises $8.2 mn to develop diamond-based chips - The Times of India",
+     "source": "The Times of India",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcmN2RmdRZ2UyZW9faEFBZDJ2V1I1ZjZBbk5PM0NoWks5UFpkUHVZZlZ3TnlZSTZNd1dzRUtWZ192OFNEM1Z1bzBjdmpmZUtuWWUwdlM2T3BQa0xDYjBKcWZuSjhEbFVmbnRFQkhrNG81VXBMeGM4V0Jyd2stbV9fUzJqT2t3TmhDVW1kS1ZaT2ZHR3pNbzh5bTBEVVBCaTdfTGVJZ3BlZktxRkJQcURycUF6Qi1IYXJtN0wtM2VONGZja1pWMjlTR2NnQjRlT0pDUnZjcEpjZ0wyMVAtbmfSAeMBQVVfeXFMTmR5eG1hM1ViTWJVS0lERmhOMHd2SVNCdGZRbmVYNUZqNHJ1WGt3aFlGdndTWDlFVFF4a3dFcFlYNHNGQVRvdWlVQWNTYTJTY0liSDk1RlYwQWZmU2dUMS02b2NpSFZNOEFsZG1wOXUtOGJZMVhrV2swWFJOOXV2WXZXZXlob04tVlBmOEw3cnBzOHZqYmVPVU1yUFcyQnVMOXdSNWw5cm85aVU1NzhDTWZPYnpxS3hYWUVSTEhrQU1KUmFuVGxLSHlVeHMwb3M1dXN3YjlOQmpPWHBhQkM1TURKV2s?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital - Entrackr",
+     "source": "Entrackr",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUhMTEJJTnBMV2ZtVDBVbTdsa1BUY2lsRU9OaXhsbm52ZHFnenI1ZUplY3hyckJsUlUyemstd192UWNFcUhSQ3hYbm5FeVB3OG5Gb2FZTDNHcjNTTFc5elR1VEhBZXlieC1jeWFqMTVTQkpFcXA2cDZuM1c1R21lN19nWTFtcWtEVjBhTHBBblg1WlY3VW5CczZkM180Z2FGZExvSU94YlNhZHFzR3hZU196TkPSAbQBQVVfeXFMTnFITExCSU5wTFdmbVQwVW03bGtQVGNpbEVPTml4bG5udmRxZ3pyNWVKZWN4cnJCbFJVMnprLXdfdlFjRXFIUkN4WG5uRXlQdzhuRm9hWUwzR3IzU0xXOXpUdVRIQWV5YngtY3lhajE1U0JKRXFwNnA2bjNXNUdtZTdfZ1kxbXFrRFYwYUxwQW5YNVpWN1VuQnM2ZDNfNGdhRmRMb0lPeGJTYWRxc0d4WVNfek5D?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond - Indian Startup News",
+     "source": "Indian Startup News",
+     "date": "2026-12-16",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlhjWHFCQVVReURsdzU4UTEwN1RhMmpOQXJVcHB1Q2xUTlpwMFExSGFPU3VrV0RBN2MxaFNaRzlvNzZHNjNXb193OXRwaV9peEc0Nm4wWlVJQTBwbXJ2LWRGWW1YTGk5bmI1N3NNUmtobDNkZ1A0cExqZTEtUU9vUjZORlVTSWdxWE1mNkhhOGtodXpDUkFDZ0E4YXpVbjRBbnlHMmNMTU10d0VJdVRJeER4TTd4akVtNmNn0gG7AUFVX3lxTFBKWGNYcUJBVVF5RGx3NThRMTA3VGEyak5BclVwcHVDbFROWnAwUTFIYU9TdWtXREE3YzFoU1pHOW83Nkc2M1dvX3c5dHBpX2l4RzQ2bjBaVUlBMHBtcnYtZEZZbVhMaTluYjU3c01Sa2hsM2RnUDRwTGplMS1RT29SNk5GVVNJZ3FYTWY2SGE4a2h1ekNSQUNnQThhelVuNEFueUcyY0xNTXR3RUl1VEl4RHhNN3hqRW02Y2c?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technologies - Indian Startup Times",
+     "source": "Indian Startup Times",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWhyallhek9LeHlya1ZZREF2M2xYSTVmYjJWSFc1TkwyUnZMR21wNDl6Q3ZRaUxwcS13Z0ZGaTlzOG5VcTNDaDhOSnVKai11bVJFTC0xRHBWcjJxNGwtcTlCNmxVdE1RM3pFVzVqNnBNLWZrVHdXNTB3aXNvTHc2b1JMd1U1VTBabE44WkJHeWFfOHZUdEJaYi1ya3JtLTFucUR4aHFYdXRna2NWZFlEenlPNmM1aTJWMnNaQzBDXzM5NHk2aFd5TmZPRzdwSGZOdnc?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology - ascendants.in",
+     "source": "ascendants.in",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2JXcGlzMW40ZUx5cDVYdDhFWWNHemcyU1NPMmEwNDEtcXJheUI1NXZnbjlTRWoyMjF3NVBacmtCakMzXy1obElUaE9FS09INWNYcEF3RE5vTnl4bkYyblVJN2tyVVNkbGZDN3pSSW9qNDFTeE96R01iMEtYdHE1c0E2Q1JYWG15S3VsbDJLR254Mm8zaGJuVUNqaDF1Nng2YVE?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara Secures $8.2 Million Seed Round to Cool AI Chips With Lab-Grown Diamonds - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85ZU5MbWZWcEdTTnVfZWhUYklKbE8xWTFVUUN3ODdYQV82MmRDbzhRX1M0U3ZPVE0tMVZDQ094cDBpcC1wRmdzcGxwNkM0ZmU1U1VjZEdrOW04WkhYYUNGQllRbzZKQTVmejZWdjhMTjUwVjBGOWc?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara raises seed round from Tekedia, Rebel Fund, YC for diamond chips - Dealroom",
+     "source": "Dealroom",
+     "date": "2026-11-18",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYy1ZUnY5b2ltLU95MGlIWjRpRlA3N1B6VGRkOHRObkJjaTN5UmlzRFduQnQ0ejRHOE50YlNZbnliUjZlakJWUUNqTzdqWGNuX3ZVMWxTbTUwMVI4UWQydFpFYkt5ZGFfY1lLRTIza2NfZjN2NGpjSjRKemNwaGhYalBVNnNRREJzTml1dnVEN1VDU1lKd1RtazRiVjNOY1NocjlN?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Y Combinator backed Kara raises $8.2M in seed funding - YourStory.com",
+     "source": "YourStory.com",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XclVNVUU2c1pFRGpDWG9VQ0JmczFjM3lpbThHS0FuQlRZMENHVkhkWE12RWZZbGp5YmFOTU0tNTRlR1B5MWdPLXBYSmdyUzB2T3ZFRktlTWdSUldiRUNfU2ZLZndmM0cwTmVCUzFiMUZveWtBazVacU9XWGhZcWs?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "Miami martech startup Kara acquired by proptech company VisuWall - Refresh Miami",
+     "source": "Refresh Miami",
+     "date": "2021-04-29",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmF4SUdxa2xTX3dodWFaTGNuRXkwdjhvT3QyYjRXS3VSV0ZrYVZ3LVItUENBX0psdDFGSVBTc1kwY0xQTWlVcnpPRDF4UkJnVEhPQlFRaXlTdC16SEdsdXJhWG5LRk56MGtGRWJ6NjNseUtUdzBaUGhGMVNRV0dETExVU01oa2w4RHpOSXRNRlI1SFRDX1AyWWY3TQ?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Y Combinator-Backed Kara Raises $8.2 Million in Seed Round Led by Initialized Capital - SiliconIndia",
+     "source": "SiliconIndia",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSVdiSnVyUm1fTGtkMm82Y0hlcE56WEd0bzVCWlY3LTdoRTE5aWdyVUJWQnk5Umw1c05LaXlIU0ptVmg5SXJ4Y24ta080ZU1Pbmt5ekFDRlJBMnM5cW5QX0ZHaVpmeXFpZ2hCSjBpd2hMejV5R01vUjFJbE5EejZGREpPcEVmMjJvUnc0VDFNZVFxN3lkcFI4Y3hMM0lwRDB5UDRKUEtMTW9fNnF6UlRtX0g4WDlKUEN3Ymo5RGt2UFZ1R3otbWdmUTR0WEFHX0wyZU1wdkJjbXFRYkhOQXkzeFgzSEhKZw?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara Technologies, a Kiwi startup helping deaf people with sign language, raises NZ$1.3 million Seed round - Startup Daily",
+     "source": "Startup Daily",
+     "date": "2022-11-14",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdFpZR21vbDRoQUxtWGJPWjJndHhCbTQtMVU0WmJaY2ZEd2wyNWhuVkdtUG5Ha1lrNlJKTzVqa2JoMm9neERNSE95dEZnaGVISHBYLTViczVzVUEwQ0dRV25SeGNjWGtzRGM3OWw0Z0hSYXFNQXFIbk5mNzJaYl9KWUtSME1YSXNrRHJ1cXBLTkZFSk9NVDBHTmN6dTFudHRYckJYRVhyaE1jMlZXWHVTWGFyOUpIZFkyd0p4Z3hRMU1RcVZ5dzcxRmlJTjRfQlZEWmVEM2g3R2dOMV9OUlh6VA?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds - Dealroom",
+     "source": "Dealroom",
+     "date": "2026-12-14",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeXAwYUxJNGZVMDhZZEF5YmxTN0NvMWRQWlNLNWFRLVFtVUJ3a2RwOGdYWGUtZDU4ZGdSenVRZ1VXd0tXVmVTYThka1RCa0l6NDVsUU9iWk8wcEZPU0x5YTNBaDA4S0dPUWlNMGpHeUhzb2sybWZVc1pGcUhONGpYRUJFYlg5eUN5ZXlUR2xCQWo2cjdFZXc?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House - Unite.AI",
+     "source": "Unite.AI",
+     "date": "2026-12-14",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVktNd0VLQkhXXzlRMGtDdVdqcnpmQ2xVQzFJLWxRUkRXUXVwY1l2b0NmekRhNEdjQnJtZkFtNlZXNi1ia0ktMjdxX1RlaElfd2oxMWRrUU9aQ0tuZk1lb0pza0hoSFJoS09oMnBxdlZldHM1UDlPVUE2clBMa081cHNSTC1YcDUyNDlWYnJLaDRrcGM?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara raises US$8.2 million to make diamond a practical semiconductor material - EEHerald",
+     "source": "EEHerald",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1R5b3lXSjZFVC01bXBLbU13SWNXNDgtT1MyTWlKLU9WUnAwdS1jQjBBUUJiUVdQQWRDMUlnaUxjelFDTElQenlSYzIybWdKYV9TLUNtaUtqTDlyMUFEY29vMGhjWlhTbzNjRzRyZkh5bFFDZkRiRE9aLURkQ1k0MWloMFBON0ZkRGpwZnZ6c3JmcnRoOFBWS0R4TE1UUTJ4OU5v?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Danish startup Kara Connect has raised capital from a Icelandic fund - ArcticStartup - ArcticStartup",
+     "source": "ArcticStartup",
+     "date": "2022-05-05",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RNENzb3hpdG5lUVV6RTlHd2p6RTZJUWtYSlp3dWp0c1l6WWlnb2lTNF8xZGp2UDZxb0o2N2R2UDYwTVVBam52Q1FRdmhDZmVNRjIxbXlTRFZWS3BKcDdpU9IBYEFVX3lxTE9RNENzb3hpdG5lUVV6RTlHd2p6RTZJUWtYSlp3dWp0c1l6WWlnb2lTNF8xZGp2UDZxb0o2N2R2UDYwTVVBam52Q1FRdmhDZmVNRjIxbXlTRFZWS3BKcDdpUw?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara raises $8.2M seed led by Initialized to cool AI chips with lab-grown diamond - Next Unicorn Ventures",
+     "source": "Next Unicorn Ventures",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFl1Rmp3ek1iQjVYM0ZCMzJLdWpVVGt2YnYtRjhKVmNLN0JfcFhISFpsMk5jV19XM3FISVgzdDNYZ25QU3NmeU1WdFhoSlY1SWw4M0RkTDJLNjFJeExqZ2ZCZl80NlRQZWhja0hDUkJNaVRzb1hDXzVkYV9aNWlhVXlqV2VHUjVqSFQ2Z3d4NzY?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Work hard and learn as you go \u2013 Move Athleisure\u2019s Kara Baker reflects on steering a startup to success - The Business Press",
+     "source": "The Business Press",
+     "date": "2021-07-14",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDBkQTRVU2h6YWc4RklKdW5HOF9fc2lJanVXN2FFWURaeXdEbV9tdUdKbUhQU0VCS0pja2hXa3RJa01VX0VPaTZrVnBtczk0dEFIYTBpZzhhdkZjaE1RRXZJdzFoY3RNR0g2WVJWTDdLVXJIT1paZ0lxd3l2QmRyaTVtd1JWYk1nSkZDVjBsVzJueEc1YlNGRG9TRWhEdGFweGIwbTdZRm91SEpYTnlwRWgyR2RTU0RTV3RhUEdRaHBGMjZVVTFFRkxYTjhhdmVackd3X1VB?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Kara Raises $8.2 Million to Bring Diamond Cooling Technology to AI Chips - Tekedia",
+     "source": "Tekedia",
+     "date": "2026-12-14",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUkyb1NPLW42Q2l1RXlnOHBzNUFfWS1LLWpWX1Z2eTA0RC02WHQzSTl5Rlp0VkdpcTRDaEMwWVRSZTdETWpGbkRoLV94RDlHSWs2UEc2TURsQW5aZVNXMHBHSVBQQ09HYnJMRXI0UlVwZHdPRFBYdldmcDNXR1A5LVRXcDBveTNwWEN1Z0V1QlQ1Vms3QlhNRmVibmc?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "GoDaddy Acquires Merchant \"Finder\" Startup Locu for $70 Million - Kara Swisher - News - WSJ",
+     "source": "WSJ",
+     "date": "2013-08-19",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnItaXlmNnRINEJ0Y3J5NkhFQnNheWk2UVNuVkMtVHotbE1YbWhWemt2NnpqUWxLQUs5VHhvRy02OXE3NnBKbDlTNnZwOU93S3h5aTZrZDlCUDE5eHZoZlJOX01KU3RPcHhUZlpCWFFCUXVMNVdyYU1XdldlTm8yVzMzSkhoaU1vbFVzWDZvdmd3WnhMN0huSA?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Startup Life: Kara Arissa Tan of Zhen on modernising bird\u2019s nest, sustainability and personal wellness - Prestige Online Singapore",
+     "source": "Prestige Online Singapore",
+     "date": "2021-02-23",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0ZHcmhwelVQTThheEQ1QkRORDl4N3lHb2JpMnlIcTlOSXhEZnEzRWlGOW40andaRXpoNFFjbHJCS0tYSEx6OFZzQzM5SnVmVTRYUkpIMEQzTkJ1aFlkcVpMX2EzV29SSjQzeWJNc2pLSVpQV0cxcTVvLVRMZFBqNEFjbEwzNjJxaGFVYnJQRjVBTFlPOWZrVWxYTGYwMWIxTkp0ZkNJTUhSNUhWQ2JBZzFLaWNxRGptQ0M4alZveGpsbHV3dU9WUjZFMnN2VHA2enNkVFNsYnnSAd4BQVVfeXFMUHRteDNGd3JGZXNYV2lqajl3TkpZUTdZYkRqSGtzWGJEVVk5Uk5OVktMd3lDZVl2OWxLOXlVd09xX3JsN0t3OUFCMTdxYnpKb3R0MG9aMUh6TGY4TGUxU3I1WVFQU1BsR3duZVdTVF9EbjZ4X0hVOWZCeWxIOVR5N1NkNlg1d3U4NjR6b3RYSlJpd0VYeVBFeEcweG5hRE9SRjVrdXhWQ0h1X3lqR3FHTUdzdWxfQ0lmeEhEMXFURF9xSzZpNm1XajJqbTBUSy1Ec2NqVktTR2lhUDVtbFZB?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Kara develops diamond cooling for AI chips - KarloBag.eu",
+     "source": "KarloBag.eu",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDd1Vm1hYklvWWpJaGwya1pVaXdNN0NxWWhJTXBEMWxtOVVYU1JEZlZ6RGtMb3cyNTlqQ2g1NlBVdldFa18zbzlMaER2cl9pa1I2ZWFwWUZ4WkE3V3VMOF80by1MR2tFMk9QZXc5QUxJZXZla2dNS1lZS2txUUJ6WGI0dTJWSFV3QUloRGpod1lOb244dFZwbllnOHpOZU92RWltdmljS1lOOGpkWF9oTlZtV2JLeGUtWXlkVHZB?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Former Yahoo Ad Exec Michael Katz Gets $3M for Mobile Data Startup - Kara Swisher - Mobile - WSJ",
+     "source": "WSJ",
+     "date": "2013-10-15",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlhLNkpRRFlSWnZJZXJYU3NiNDhzaXVxMjJSTUdnOE16bk5sbHVDMng5YjlXemlsT293X2V5ZW9VdGd0MkhndXlBM3VfSmFsd2lsczBxWUp5T01zbVhzTXBJUWxaNExGaGJ2WFdYLTJLby1fQ1JxZGxtQ01Pb3VWRERCNFQ1NXhXbzd6bnNDZWNtdXlBRzY2ZW1ieGUtNGM?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "American Marathoner Kara Goucher Leaves Nike, Signs With Seattle Startup Oiselle - WSJ",
+     "source": "WSJ",
+     "date": "2014-03-20",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDaldmRVYxZ2pTNGZJRmRQQWd2STNpSWtES0ZIREFqTk4wX1p6bVVfM3dDeE1tVXdoajJaeUxTMkQ4azdseUNJNUxUR0tuWFE4VnNGekpFaERmQk1rd29NNVNsRE1UTlRDSkJJWVJxeTdmZXpyUGVvWWw4Rzc?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Nigerian startup founder Tunde Kara\u2019s Vendease raises $3.2-million seed round - Billionaires.Africa",
+     "source": "Billionaires.Africa",
+     "date": "2021-10-26",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNREJUWlR3dXoyRDREYlI3Q0pEQllEUWhkdnFiVTlhbk9VcUNSYW1YdUJwb0k3Z3pDYzdKQWxpQ2ZLWlctSFpjLU9aMlZrUmJWa2NHSkpXVkpta3dfWVRPNTctZVMtRjNiVzlkY2hJYXUxblFXYlRWbEo1S2VsVl9rbnZJb3ExSjJEcXdSeDNCc3dvT1dSR0NWSXVxN1cxOUdBTmNMczJkU3lQaDg3Q2JvYlh3VjcybzNHMEE4?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara Raises $8.2 Million for Diamond AI Chip Cooling - JournalArta",
+     "source": "JournalArta",
+     "date": "2026-12-14",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORklOcWZncXpjWlBBaVhvTzZBa2l5VnhjdEdlUXY0QWhmcmJTME9nZy1hWm05b2djQW1DVU9xaUIyUjFnQ2taVjhHeUpWSGk3VkVyVG1KdTh1dW9hTFdTeTJNNHFRWVljOUVFRUdYcTV5cm4wcUpEbER4T1Q1MThOcFYtN3o?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara, ASTRM Intelligence Labs, Humanizetech.ai, four others raise early-stage funding - HT Syndication",
+     "source": "HT Syndication",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZFFpZDNvM1dRVk1fa0NfT3hkVWtmbnVSbHdQbWZHUi10X3NSLTFETmV1SHMyd0x5RjA3eUEtZkkwWkJNRm5vZ29BRjg5Y2dKalRMb3dDNUs1UmhKdzc5RkdTelZaMy1BOHRpcm1mSUV5d2dJZndYbkdmcVBSZkNvN0hicFFIMVFtX19tc1plSkhZRjVkdmFkQWo0b2hsdGlqY29BQ1hqNGlVY1RkYklQdE1LeGhoTnE2VTdOMDdGejNwVXV1LVczYXJkMWFmbnhsY0JzS2c3TklVZm1Wb1E?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News & Alerts",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFkwY2VCT3hraDNCOUItalVPXzBuSmhoeHFxU3dFc19LbmdXZ3J5UFVqR1p5R3JXb2xLZVQtVUhvS2RlVlc5YXBMSjluVlk0ZFkxR05ILTRjLU9YWExkOVktTExad0txcDF3clR6WFFFTTE5Tm94TThlWFNZVU5sbjFobGVNeTBIcEliM2stc25Pd0lFSFZ0N1lVTUZaNkZZZmFoWnNpMDRpeld5ck1SN0ZSLWUtdS1QVVJ2YWxvSQ?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "Y Combinator-backed Kara raises $8.2 million for diamond semiconductor technology - electronics.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSjJ0SE4xLVlZWXNNdGlCWFhvdXczSjhmdzR1ajhQNDI2XzJmRXdhRWkyNUp2N0VtRGFRSFRFUlVwMnROZmRNUHptdGVhNi03RXVodmRHSHd5LVQ2QzMtSVN4YmJsOURsVFhMSU5tZGxJdWs2VkhSRWR6eHBHbUFCZnBkbENPQm5rV0hQVXZuU3ZoSDhqRWlqbzRWd3RSM1UtQUNzN3RMWmZYV2tEUzBCNG5hYjQwUW5YenJmQ3FkT3NsVWlsRU1oUFVmQ3Y3dHRtUlE0TERyR0pFaEpSM0xraDR3ZHBMSUtQbjZSYm5xbVppQTDSAfgBQVVfeXFMTXl0ZWw5VTdBQ1ktYVNrcFdITGVIR1lFdnljd0pmRkVBZGdMd0J3dlQ0SUxyeEllSGJLRDJtb3VpT2NBazR2VTU2X1lqaVQ2YklfV3RlQl95WGQ5VFdrLWJqSGFtRzJBbUtZb1EtTzZ2dVVLME52OWtWVUVUdzNSLS1FLTBYNDFXdmNLMFhfSTRZY2ItMTNRaFFCREg1TFd2Q21zS3V1SzBFREVXNFQyRlBrV2hBOU9KUDhvU045UkFudXhlejhtRVBySWxtUWtIUU1hc0JOamhOaVRVcGp4d1BDNmZ5WVVCUkJHbmVMMnpYWFNVWWtPS0U?oc=5",
+     "source": "electronics.economictimes.indiatimes.com",
+     "tier": 1,
+     "kind": "funding"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-12-16"
+   },
+   "provenance": "collected",
+   "jobs_board": null
+  },
   "solara": {
    "jobs": [],
    "posts": [],
@@ -2148,8 +2424,8 @@
      "kind": "funding"
     },
     {
-     "title": "AgentPhone Raises $4.5 Million to Build AI Agent Communications - www.tokenpost.com",
-     "source": "www.tokenpost.com",
+     "title": "AgentPhone Raises $4.5 Million to Build AI Agent Communications - tokenpost.com",
+     "source": "tokenpost.com",
      "date": "2026-12-10",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11eVJSQVZ0UTAzcWR0T0RCRVQ1TWgtc1FNVC10a1luckc1YVhhTUNxMjBGVzBJV1FtcU9LTHNpdHdoVTZTOF9OM3ZMLTU5MnNPV2RrS0Q5UEM?oc=5",
      "tier": 2,
@@ -2514,20 +2790,20 @@
      "kind": "funding"
     },
     {
-     "title": "Accel set to lead $12 million round in AI fintech Oolka - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2026-03-12",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnBmZl9KLXhoVGJxRkttVWU4MHVDZm11Q2VTZUJfQ1A4cElRY2tzODZuWlZNb3JUTTRVU2ZXbERpN0Q1M0s2dGxpdVpWWExmVWhiRXkwYmFYUzkydXBDNk9wYWZRUDk1Q2hDbHpMMEFLQTVOckpSMGZscGVycjhZNTJiZXp6RDl0Y1N5LTY2X2V4TnJxaUk3Q2VocDF4bHVwTjFkR1MxN0kwQ2ZQeFRwUnpJdjgwX3RkaDJLOExn0gHDAUFVX3lxTE5jcHJvY0twZ3N4Y01mNmpMa25JOTZYUDB6N291S3J6SGNMV2owRnp3TXNqdUxBYXNDRnZHX0V4UFdnVExXTl85ZkRJQWJvWjVnWDhpU25VdGF6N1FFVC1sOFV4LWhuYlpYZFN2eW1iUGFtbDFlQVlzOE9WVUJhQ3dScTdEYlZCM1gwV1VENk1ZcTQ3eXRKQm91QkdmcHRpMTFtRVltR3RUYUhhUFhRTXVVQnpaUU5naklmZ1VPbFF0cWlkZw?oc=5",
-     "tier": 1,
-     "kind": "other"
-    },
-    {
      "title": "Oolka \u2014 Funding, Revenue & Investors (2026) - Inc42",
      "source": "Inc42",
      "date": "2025-08-06",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nQzV6NE5iMEJWYmtacUNZNmxHbTR2d3Z6WXFVNzk1ME5ieGpuU3I3eHY1Y3d1YkRRQzVqS3ZDeEJHWkU1azJZ?oc=5",
      "tier": 1,
      "kind": "funding"
+    },
+    {
+     "title": "Accel set to lead $12 million round in AI fintech Oolka - The Economic Times",
+     "source": "The Economic Times",
+     "date": "2026-03-12",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnBmZl9KLXhoVGJxRkttVWU4MHVDZm11Q2VTZUJfQ1A4cElRY2tzODZuWlZNb3JUTTRVU2ZXbERpN0Q1M0s2dGxpdVpWWExmVWhiRXkwYmFYUzkydXBDNk9wYWZRUDk1Q2hDbHpMMEFLQTVOckpSMGZscGVycjhZNTJiZXp6RDl0Y1N5LTY2X2V4TnJxaUk3Q2VocDF4bHVwTjFkR1MxN0kwQ2ZQeFRwUnpJdjgwX3RkaDJLOExn0gHDAUFVX3lxTE5jcHJvY0twZ3N4Y01mNmpMa25JOTZYUDB6N291S3J6SGNMV2owRnp3TXNqdUxBYXNDRnZHX0V4UFdnVExXTl85ZkRJQWJvWjVnWDhpU25VdGF6N1FFVC1sOFV4LWhuYlpYZFN2eW1iUGFtbDFlQVlzOE9WVUJhQ3dScTdEYlZCM1gwV1VENk1ZcTQ3eXRKQm91QkdmcHRpMTFtRVltR3RUYUhhUFhRTXVVQnpaUU5naklmZ1VPbFF0cWlkZw?oc=5",
+     "tier": 1,
+     "kind": "other"
     },
     {
      "title": "AI-powered fintech Oolka raises $7 million from Lightspeed India, Z47, others - The Economic Times",
@@ -2966,172 +3242,20 @@
    "website": null,
    "news": [
     {
-     "title": "D2C Lunchbox Brand Basil Raises \u20b960 Cr To Expand Into New Categories - Inc42",
-     "source": "Inc42",
      "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDdEaHJMS3pKVGc4bVNZZ2lpS1NtcUtXZFFSbEZxUUFmWTd3SmV4eTJfZDBERzFWeTZ6cmJYM1pLRFJRSlZDakRyTmN4OXZ4MHJDY19GZVZaSlVYMnpac3RUN2U0Njd4VUdJTUR2SmFVRTVDdUNSZlRSVXh4bEV1ZTlEU2VvQ3RRWlZLMXpXUGdCdEhRWE9kV1MtVlI4S3gwUHc?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Kids\u2019 lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures - Entrackr",
-     "source": "Entrackr",
-     "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "From lunchboxes to bags: Basil raises \u20b960 crore to expand kids' lifestyle business - CNBC TV18",
-     "source": "CNBC TV18",
-     "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQktwM0ZsYUtzeGxTeUJpSy1tellUNGV3eGhSakdxUkp4U05fQTNxN0ZhRFBFVmZCQU9NQk1HMWF0MzJzOUx4emFwa3E5NmlPczNIWHFfT1B0REM2czBVWmwwd3lyZnUydnFQX0pCc2tPWjZrN0k2ZXhUZ1dKSG9sc2pobUx0aXQ2RnVZQjJzYUZ4SXRUYk5HWWxjcEZWUTRuTm1OOWFoRmJfSlhkdlh0a0JCWlNtOFZQdGM5R082SnBoX255Snczb2doRXNEM1hnbXfSAdcBQVVfeXFMTUNSQVd0cy1rS3FUaHgwRnozY2piZ01hVUQ0cC1hS1BTcjdhRmd0ZDZsc2lQcV9BeUlXRFRFQmN2MXFCcWJ6ZTY0VmtpdnFZWlJ5QkVkSWxKOUtCZDlMRE1FdkJMTnpaT2xSTXYzVWpFV0h4UGZFVU1lWFkzdVJqSGNPX1RRa1M1ZzJ3WmdvWWFLY3dFdUI1c01DQ1U3SHB1U2g0anZOZkFMZVFUQlZWLXBGZ3pmZTYtZGFSS1NOb0U2OGtHc1ZYSklPWXk5bDBlMnpIbC1ORzg?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Health raises $1.5 million in pre-Series A round to expand clean beverage retail network - ET Retail",
-     "source": "ET Retail",
-     "date": "2026-03-11",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbFhqWFNjV0w4eHdwSGg1Q3ExY1B4b0tjcklhSUdldmxZaEJwa1VUMVZ1WENRRTJtU0RkMkU1TDZOY3Q5bTRBRko2R0R4Ny14Q0hMdE9qaEdvN1VON2VHeDdJQkZwbEdsMERwUm9Ob0xwREZHaVhuR3JXcmQ5WFNrdzg4dTU1OEk5aFdSeWxLRDkwbFlqd1M1X3Jmdzh2TmlFd3V5Q3hqblVkTWg1eU9ERC1lc3lLY2lESE5Hd25uLXUwRHMyWHdSM1Z2eVZ5R1FpS1pHNnp6RmxzOUl2MlV0ODZ3Yl9mN0tQbXNzLUhlbWZ1UGJhamx1STJiZlAta3BlM3NudUJGOV9RM1ZjcnBXb2RGaDlBTTN4REVoakUwdk9tdFV0ZHZJM2tpMFBaUdIBswJBVV95cUxPYXh2ME5hOHpqRzU5U3o1N3pCb3dhUmJlOVFZcXp0NTBUOXludC1oNVE2QWsxZFkySnVuOXpoR3dOTkFZVVpIQ2xvUlRNSFl3THV6MXI2SEdnT2U0bUZhQmlVU3RXZ3B3QlAtbGRlZWpuMnc2dXJQS0dSTW56UXJySEJDM0ZRM2JmTjYybEtfWE9YZk1aZUtCcUNoOTY0enhPaFdTcFFQSnRBTTFWbVhSblEtSUFLZWo3RTF0UGhPMlNPcjd1eG5IajRpTjQtSWhVRVpIYm8xb0FqR1Z0cmItV1F2T0VpVFpiZFFtZDVBcTNwVHZxYm4wSU9MY3ZGdFEtclNST3BRTURhd1BlNU8wWVRJOVhBNno0ZWpZTE5faVdDcy1lLTIzWHEzV0lWNXpka3NZ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Health and Zoff Foods Raise Fresh Funds - Entrepreneur India",
-     "source": "Entrepreneur India",
-     "date": "2026-03-11",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlNDUDJaM2xDUnE1MlE4NGUzMHhuMzZrM2dWVG1aZ2ZLRmRKMGE1b3pPX05jXzlYeHVfZWF4TG5VVHZHZHQwUFhfTUFaV1NMTE9sQnQ3N2NKdWEtYXNuR2xNSmJEb2lMOTlvOUZ0TjIxbWNpSVhraGQyd1V3TjJYMzY2VEZyT285S05Ga0ZTQ3h1RlNpZFN1bUlSRF9nZDA?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Kids\u2019 essentials brand Basil raises $2 million in round led by Prime Venture Partners - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2026-02-24",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaTlETXB4bl9fUzFJYzRTZzZSUDZXNE91ZF9KdE91bXpoLS1OZ0YtQWJpaWZ0WEtIZTV2SlFvVG1VZFhJMXpnQ1BvUUdHWE0taEN0U3NxZnJxeW03Vm9PSTAyU1J6N2RzY1JCVUg2WE1lc1VRRWVlSUpBTHh0VGtMbVowbXpCUmwxOHZMaWVpaW9NNFdEYlFXNGdTbl9CWDVGLVJvOFNUS1FpYXdYVTdPNGp5UkY2OTVXYlBJU1k4Qlo0RGhpZlNabDJQOVhnUGhnWHVncHVjQ3ZXbmJJdGZIWEk4WVHSAeoBQVVfeXFMT2RYWWlvbnRWYkZIZnFvSFNSWVRIM09oMWVldXIzMGVrdnBUOXlJTGN4OGNMX1h6TXN5U191b3A5S3Y1aXZaQXhRRzlZb1pJbGxqV0I4cWJtOERvLS1vOXBVVnRWb3FLZE5kYnN6VXdUYTMxNTY2bmswc1RsNUw1QVh3TUhsYmVQR3JEdWxQbGlqWGZ1NkZYbmp0V0dmd0otNkFNTDFyTm1SZmVQanhkYUFNY1NZSWdLaTZzY0VwVkw4UDQ2NThuU28tSVVuY25Wa3dYY1plaWppdENiWmxxb01jMDRaU2kxaGRB?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Health Raises $1.5 Million to Expand Beverage Retail Network - Siliconindia",
-     "source": "Siliconindia",
-     "date": "2026-03-23",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbUhmZ1ZxYjJNWEFVb2N6UVktUlN1NHZrcFkwTmpsTmZmaFJ5ejMxVWxuZlV3TzZkVlpNMDZEY0FxbWJPNlJHNDZfMmRuZTN2dFlfcktwdkNGYXllaUlYSmVRcXhhd0NOeTlHZjZsWVE3U2xWLUZxclJ1VGFGVUVHdXVRTFNhZ2RuSGJxMFlEZVh6aEZ1MkRNMU95VE84eUlBRk1RTHRVTk0zbjVQelYtalhZY1Q5QlBoQWJ0eHhhV1h4VnF2RmV3T015U2tGUQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "D2C brand Basil raises $2 Mn in pre-Series A led by Prime Venture Partners - Entrackr",
-     "source": "Entrackr",
-     "date": "2026-02-24",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelVYV3hKRDZmNjFXaGpIVHhTVEhmeDhEcWo2ek5JUzJDb2ZIdWlESl93T0FuV25Bckx4dktsbVBIRnRiZEpuc2hVaTZpc2toZmRZWDd0T3o1Rml2djQ5ajNjWDY4c3RxZUZZSGg1NER0XzhlTnNQSjRJcThtVFlsaFdyYlpSdG1zcDQ5VUFIdVBsMkwzS3hjRW1SMUNxR0w0SEpNdnF1UW00ZE5yc3o3SjBn0gGyAUFVX3lxTFB6VVhXeEpENmY2MVdoakhUeFNUSGZ4OERxajZ6TklTMkNvZkh1aURKX3dPQW5XbkFyTHh2S2xtUEhGdGJkSm5zaFVpNmlza2hmZFlYN3RPejVGaXZ2NDlqM2NYNjhzdHFlRllIaDU0RHRfOGVOc1BKNElxOG1UWWxoV3JiWlJ0bXNwNDlVQUh1UGwyTDNLeGNFbVIxQ3FHTDRISk12cXVRbTRkTnJzejdKMGc?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Health Raises $1.5 Million Pre-Series A to Expand Automated Beverage Retail Network - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-03-13",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks2Y19NY3RRLWN4OWFmSmsxVW1JUjhwR3BjTEJSekU5T0ZrbHlTSF8xSkdTdUZ5OVRmNHoybzViM1J0TzhsYkU3NFRhUjlpRmR0cm1UTUhSMDg0V2pXeVppN3dMOEhvdy1aandlYzZiVmMtQUV0anhaLU80NkdJWVF6NGZLcVMwZ0RSTVpoRHpjeFo1NWxPaHpkQXh4dEwyZHZxU0E0UHFpdm5WekVLcDh4eFd4cnNVSEV1SzU5X0RGWngwX2lmYnpYeUNGTFk1?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Consumer Houseware startup, Basil raises Rs 3.6 crore seed funding from IIMA Ventures and Appreciate Capital - Business Standard",
-     "source": "Business Standard",
-     "date": "2024-02-19",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTWszSVoyMllkV3ZuOHRRSzlBdzFONjVCb1hoWVZjN2NMMXhJU3BmcHpwZnR3XzlreDlYMUZ0YXE1LWFsWWhQaUFORmVha3JISkFPSVpwc2NsUGtqdWI5SmF2TU4yQWhJMnZLeDNiUHNCTXhNVm1FYVUwMWRIR0VoYy11Tm9Sd0ZKZ2VpMzRUX1FJMEJleHAxNVh6d3Z5NDAtdUdnM2VfeXl1MklWUWNIRk00c2pTY1JhRFAxYklvVWJFcmdOdTEwbnZFLUd6dWEwLS1lVjlEX1B0TTAwRDRnb05hOGxMOFFoUHp6cTF3MW8xd01MdEVSMmNEVjRYbWx2ZDZlbXB2ZXREcDlVSlBad2VwLVBrbmPSAZwCQVVfeXFMUFFZUjlYTWZHQU1hRnhrLXJWdld2SDR5SkJHbWxnTjkxeEtMbWdtV0xLMjlUZTFDc3pHS3VKVGxOaThrckNfTWNEZm4wenpsdGdVWEcyRzlEdk5aMWRtcDhTVXoyaENpUFRuRlRTek1oN3NlLW9qRVUteXVnTkNYV3pLU1lrZmp5R3JGV3N3VHNtY09iNEt0a2ZLd1g5amZ5WXNKamtJYzQzNHZDV2pFd2hXeXVFQTJiNVVEeVZQMlVrNzBWc2JoMHRDdmhuQVdNVVdZeW81UWlkTE9FQ0pmbk9jSXJHbTZoREpaSEwweXVlY3U1b1Q2blhoUEZYcHl6eWRzeTBOMnQxbXBYd251YlhGaUpiN0ZZRjBMdVg?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
      "title": "Basil raises \u20b960 crore series A led by Vertex Ventures SEA & India - ET Entrepreneur",
-     "source": "ET Entrepreneur",
-     "date": "2026-12-09",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUG9RMjRuNEJ4cVdVUUhldDRsei10OGNpUlp3YXJ5MHBWcUJCbXh3OGF0ODVBYlFESHhfdVVNY2JGc2RDZGg3VGx6Z0xtRnNvVFFMQ2hSa284N2EtV1o1eXB6MWRjMzB6RkZHTnczZlhERjVUZ1B2UFc4VXVPaVpRLU03blBxSHE5RldPbHdSVWhBaU5pOWE3amthX1RrbWxaYzkxUUlxVTM1YlNuYkZNeWVUMVJrRWxhbTI0anA3RFVhT2xFVElLNHo2MG5KRmdEZkHSAdcBQVVfeXFMTUJzN1R1M2kwdERuTG5wZzdLUWhiOXJyQ3Z0eUFveU5lZDdpRWdhOFpEYXZiRE5YTVBadVp5dFlpYUtTZ0U3OUw2dGY3eHRfa0E4OEp3S0tKYzU3SGNnckNVRUlDMm9mcDZWVDZKamZzR0o0UGp1R1NhbW9PLWVlcHphc0U3NS1Mak43ZjRpYzIwLTJ5THJFbm9Xb3pyZU9kTVhnYWRZUklLMlRjRmp4ZFlveVF5RUJyZ0E4am5JR1RtRW5vMXlrVldzVEp0MFNVOEhjU1hIVXM?oc=5",
-     "tier": 2,
+     "source": "ET Entrepreneur",
+     "tier": 1,
      "kind": "funding"
     },
     {
-     "title": "How Basil Alliance Is Redefining India's Premium AlcoBev Market with Global Brands and Australian Whisky - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-07-24",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGZjbmlMY0xET2ZhMGxBZnAzS01UUHJaZVNuaWVUdWtwQ01TaGdkYWU4YXVxNG1uRmFWVnljckNVU09TTjk3d2FFbXZQU3EwUGJKX3lUR3Y1YVRPNEVXTkl3MldNbmFOSE9za3NGeDh6ZHVvdGgyM3g0MWJtSnF6aFFPcDRxajBkaUVsWTIyeHhGYkN3S3B5aWFuUTJLbFZzajh0S0JqTUxodVV2Y2QzYk1DQlhreS1RWTZyT1lIRFl5ZHFZYnYwNFZTZnRnOWhFOHNDU21aRWhkLW5sS1BPcWV4dlg?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Basil Raises $2 Million Pre-Series A to Expand Kids Essentials Portfolio - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-02-24",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBjWlphT0RZNjE1UWcwcGZueXlhVkk3YzFNLURkZmhTdk80SHVWLUhiMC01bmo2WEVGajd0MnhVUzFHamw3TGdQSnNVT3YwX2g3bEtfb3NqXzJzeVRyLTFtbk5feUtVQmo1RklXT2luMGEzZDZCTTM4cTQ5UWxPbHAwQzYybE5sRmFqRGpnbUhlUmJkbWdWR1BxNk5TbWc3bk5pZnNSS1NidUR1WkhSdXRFeDdETzRWZXc?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Consumer houseware startup Basil raises Rs 3.6 crore in seed funding - ET Retail",
-     "source": "ET Retail",
-     "date": "2024-02-19",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQY2tvTGd6anRHalpqY0YxQWNUUEVrWDE0eW9lWVVfa1g5Qm1rcFFrcHBoVm5NTjF5eFVqWC1tOC1ndV8waDNaRjNHLTJldXdoaUdMYndwUFp3WG1YNEx3WVhWbElTaVlSWUIyTXhyc2tPQ1RDWV9tTVFRSlNHU3dGUldqOTduZnhWR1VZRTIyc2ZUMUkxejhITVE3bnV3WVVWaWxHYXg4VTg3MXlsVHYzOHM0T04yS3ZrVjU3V2kzckNmWnNrVEVWbGdEZ2VITm03VzdMeWdBcl9lcG85Mjh2bGV6Y2YxZlFvLTVUcDVCVWthaTTSAfgBQVVfeXFMTTY2SkxVOUtDcjMyR1gtTXk5amRfelJYMDlEWTE5S01HdE1xSEYzMlBUN2lJeHgtNkNvWDQzTzF2dXFhbzA3ZldpcXlHSS12dno1RGF2cTVDc3hlSHRHb2FVa3VYUjI4TzRyT3RyVG4xVlF5ZnVYUHZqOURHMy1lajR3ZWxueXgzSm5vVGw2MXJRWHVVaXl6ZUhVLTRYalMtV2RaOWczQ0RoSk5FcXZrRDBaR0pqUDkzMTZzMXMxcHJhY2FSMTJvN1FXZlpiMjRRRnU2QVcwVkFXQ0otQ0tkY0FUWU1iOHhqSUViUTJtckRXRG9KYTRfdlU?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "D2C brand Basil raises Rs 3.6 Cr in seed round - Entrackr",
+     "date": "2026-12-09",
+     "title": "Kids\u2019 lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5",
      "source": "Entrackr",
-     "date": "2024-02-19",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUI2bXd2YUpVRmNuYnUzUnFYQkVxZm9iVUhBN1dkbVZSX1F4MUU0ZzhEemtZNVd4Y0JQamQyNFRCQWJLejA0NVo3Yy1OUkx5M2hWYVNQMkZIaXhFUnE1M0xDMTNqSW40QlVpVm9GZm5kT2ExdS1xZDhBSTIwY2lUWXdB0gGCAUFVX3lxTE1FQjZtd3ZhSlVGY25idTNScVhCRXFmb2JVSEE3V2RtVlJfUXgxRTRnOER6a1k1V3hjQlBqZDI0VEJBYkt6MDQ1WjdjLU5STHkzaFZhU1AyRkhpeEVScTUzTEMxM2pJbjRCVWlWb0ZmbmRPYTF1LXFkOEFJMjBjaVRZd0E?oc=5",
      "tier": 1,
      "kind": "funding"
-    },
-    {
-     "title": "Basil Health raises $1.5 Mn in pre-Series A round - Entrackr",
-     "source": "Entrackr",
-     "date": "2026-03-10",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2prSy1qWG5tcHJ6NFdjdG5zOVJkY2JNWklISmJqQzktb1Zqbk1ndTFtWlMzVXN1Q0o1djAxamx1OWJyenY0VXFWTmVMQlRaZnhQaFlwSV9rWW92cXpUTE5ZaWkyX0JvQ1Nic3VVOVJzU3lDelg1OWIyWUxJVlEycFVPck9pcGJjY3JfVjAwTdIBjwFBVV95cUxOU2prSy1qWG5tcHJ6NFdjdG5zOVJkY2JNWklISmJqQzktb1Zqbk1ndTFtWlMzVXN1Q0o1djAxamx1OWJyenY0VXFWTmVMQlRaZnhQaFlwSV9rWW92cXpUTE5ZaWkyX0JvQ1Nic3VVOVJzU3lDelg1OWIyWUxJVlEycFVPck9pcGJjY3JfVjAwTQ?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil \u2014 Funding, Revenue & Investors (2026) - Inc42",
-     "source": "Inc42",
-     "date": "2026-06-23",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lOXpqUEN5WnRKbGZlaUZNaWc4X3pObTRfQXhBQXJDUUg3U1lYMV93YlpMeFc4aENaRDV4bE9wQXM1c2lXNVNOSGtR?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Health Raises $1.5Mn to Scale India\u2019s First Automated Fresh Beverage Network - Outlook Business",
-     "source": "Outlook Business",
-     "date": "2026-03-10",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHZITXltZ1Q3ZnRqNnlGQVRTc1YyQzZZY3BjUjNkaUFKeWpGZ29Ud2FWaVJpNFE0Y1NIRnNXcFFoZElySjRfOWx0cDlPd2hlRUU0V3FlWU14Z2dlQ1luaE5YNFA1R1hXQ2ZQOE9NeTdWdTN5YUJ3WVRzMTFOXzJEc0FsWWR0c1d0ZGlWNGoteEZBenRCMFNIMENORlR1NGFPbUpWNGxfV19qV01pOWNEeFR2M3poekdxRzFOaUtn0gHLAUFVX3lxTFBReDhkQUh3Mkk4UGYySk81d05DX3VJLVFheWg1aDZmUG9LcHBqdXZHWkc4aFRsbnA1c3RjckNiWlZGYVg5NGJ5c1BYeGJySGZXcXZNYVJhWk9vbDJkTjZycGVsQW1wcE9TYVVlaVlPeFVoVzZzSXl2Q0dQbFdxZnVwYXdHZ2dzTk82MU5PX1pSMXktbENWYVBEaWJ4VEJJSTMzOXk1VG94LV9tS0hvTEVqemRsRko0OEplYWxyOXdZY0RZbG12Q0pXaUw0?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Exclusive: Basil Systems raises $11.5M to help pharma navigate regulations - Endpoints News",
-     "source": "Endpoints News",
-     "date": "2025-04-29",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONS1Wd193NEtnZmtVbkxHUEF6Qjk5dlJybGYyT1BXTmVyRTFMVmgtay01RFlDcE5QcXpyTWZjSmhONHN3LWVabXpQQXlRNERQUmowQnZXTVFRRi1iLURBbTFsZXNUcDFYVFRyeS1jSkRWa04wQm9pbzkwckNMVEk4TGh6ZnZCLWxWek5MYWJlQQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Basil Alliance raises seed funding to expand AlcoBev portfolio - ET HospitalityWorld",
-     "source": "ET HospitalityWorld",
-     "date": "2025-02-07",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN2l6NjNJUUJlVmE0MThPZU9nNGp1R3NRajBGS240U1dHTXdHVkR4M1JqYmw0a3FoUjFDRVEtRl9OSVhOTFAxaXJMWHVEelA3STFDeTFWcW1BcVVsTDVqSHJRRWRwWHlFaHdUV1N5RFVUdXJWVHhHTHdLc2xHME9TenJUT3FBRnhYSDZTMWlvMG9xbHA2Y1VKTDZoSkdZTW5TSkRXbmFnMnFmdnV1TXNZaXNpeDROeVhZZnpqUEw5WE1JTjFqMU5yV3lvc1hHbDZSYVd3VW1DTjRCV2pLOXppal9mRmVyNmlBLWZVY9IB8gFBVV95cUxPVDZUc1A4ZVl5VmxxX19jVHVSMkxDM2owR0hlUzRSaEtEYWtrSDUxOWlySjM1dVl3RER0LTVNdUhNLS1oNkdUOVJYR1lnT3FxdWxMWElHMVNlNDkwc19NQm1aejF0UWxRaExkWk1zQ0wybG1nb1VDam9PVVdrbnp0cjJwRVlwNzNiY2FxNGQtSHA1U1VWeThqY19RNFJTaUNKc19LeC11OXh1UHpNeTEzYkYyUFdWTTBMUEdKb1o1S3k5d3FpTFFNdFhLNmFUVmlkSXNDZUQwbDZjdkk4WmgwbmwxV2lWd0FWZ1pEMW0wSEEyQQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "A Hydroponics Startup Growing Basil Is Developing Their Own LED Technology - Agritecture",
-     "source": "Agritecture",
-     "date": "2019-09-30",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXNtQ3ZKeDJJeG41RzEyTGJoS1ZvM2M5MUloaEM5Wm1LWEJvR3BnQnBYdi1rNnVyempqTVU2clp6REd3Vkx5RWdBb0VaT3BRMWdaMFktUmI2TUJFY3pJd05qQ0pFWkJxUURDVTlrZXRPckRjMkJfaE1QNG5LLTl3MDlSNExmbDd1WEpyaEhVOTVEQdIBogFBVV95cUxOc2FlQjZUdnhzUlVXMU41ODQ4cWJBbmlPYTRxazVrb0hZSU53MGxxZWh2UEF4UGdGcGVMMlJYSjhNRFN5UFBFVHNZMkREOFV6WEFlSzNmNk1jNVlFZHBhSXBjbml1LXBPMTYxWHNSeVBDcTlzSG9ZanZxYzJfZ09qM0xNd0IyLU9MWlFwQVAwc2pITWlXdjNjS1NCQ0xRVi1jOEE?oc=5",
-     "tier": 2,
-     "kind": "other"
     }
    ],
    "funding": {
@@ -3218,68 +3342,20 @@
    "website": null,
    "news": [
     {
-     "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC - Entrackr",
-     "source": "Entrackr",
      "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzExRTl1ak9JNnBIcjFONGdGRkxNX1VrQkR5TGxaRkdqZXF0Rm9ZUVNVSFdlVC1TMFo0dU1keVM1N19LOE5mRmdmcWE3LVcxUndQRmI5cVdaUjROZlQ5S054eklFRW03QXVqNzJLSGwyeDBHa1gzcHBHY3hRd1hDb25lWkJFVGpfeFB4TWU1ZGlOMkxNVG44Rmk4ZFNqamdlMDln0gGjAUFVX3lxTE5TMTFFOXVqT0k2cEhyMU40Z0ZGTE1fVWtCRHlMbFpGR2plcXRGb1lRU1VIV2VULVMwWjR1TWR5UzU3X0s4TmZGZ2ZxYTctVzFSd1BGYjlxV1pSNE5mVDlLTnh6SUVFbTdBdWo3MktIbDJ4MEdrWDNwcEdjeFF3WENvbmVaQkVUal94UHhNZTVkaU4yTE1UbjhGaThkU2pqZ2UwOWc?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "EarthEn Energy Raises USD 4.2 Mn Seed Funding Led By Transition VC - BW Disrupt",
-     "source": "BW Disrupt",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA2aXBRR2YycGlRYkZPcUp0R3p1MmFsOW9vdEQ1bWREMUFOeDkzUTZzcElIamEtXzFkdVVYS0VLaENuVXhzQUtYMUVTd0s5MGwwT0Q2b1l3c2FDYzEtN1dHaERHTGlpc2hzWjhOVVMzYnc2X3d5REhWQlZ4RlNrRlhWZ0RXdFdTak94alBrT2Uzb05fbUhsZzVTaXFrR3RtNmQzenlYelk0a2s?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
      "title": "EarthEn Energy raises $4.2 million to turn industrial waste heat into usable energy - CNBC TV18",
-     "source": "CNBC TV18",
-     "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblRrZVdmNHpCTkY2ZGY4T1lXSnBGMHpfd3dVSHJHWVR5ZG9nT2RNalVxSHk2UGhsbFhIU3B6STBFSm9kN3ROeVktM1kwN2NRV3NSOGwtd2Z6SmlGdkpDZ3BKLUZ2TC1QU1llMzQzRVE0N2cxUVhGemNXakduZGptOVFoTTY2YlpUaHZXeFpGZWZ0cnJLVnFSZy16UGd0R1RLU3JaSEV2TmVRRE94OW5BQWp1TjTSAboBQVVfeXFMUFgxS1hvRXJTekxZYllnY01UcDllX2R2TzZQOW1pYm1WN20xVHpSWXdZTV9iZXhwV096YVlnQ0NWVDNCUTJQSVQ3c2Q0T1IwTlpxbkdpaW1MX3BGb3BKNmctWEZxWFRZNUQ3TldQbTR5dHFJVWNnWWt4Rl9wUDRGVFJIWWxFQ2dFVG9tVDNVQk5QeGFIUkRoRVlMU2MtTXVKTXdXd1ZpN3VjQ3dsOUc4WkhQaGhxbUF4Y0VB?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "EarthEn Energy raises $4.2 million in round led by Transition VC - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjgycGhtSnVxLS1UVElPczZqbVl3aDFSVUN6YnRhT3Fkand3WWxaVjBSUy1ienJjbUcxLXl4Sy01OEtfVDRFUHQ0Z3ZXTEFJUld4ZloyMUl6eGwtSlNfT25hRkV6eWZhUjZHMGpnZnBva1FQLUd5WXNSWWczV1ZyZ0N5NS1FSDFVME0wQU9RbDA0RXRNenE5ZjlhX3drYnlwT1AwUEREcVFBY1FhSjk0TWZnSzhLM3FEeDlaSWFhUUNvS2lHYl95THVB0gHPAUFVX3lxTE9nZDgwdExDSVV5Um5rVkxVekdHdVBaR2p6enFNdG5TMmxFTTFmb3RqVnk3eUNPS2FNUm8wbjZyN3Zzd3FVQm8wR2w2ME9wdGpoTGphT1c1VWw4aEFxWHQ4LWoyUFJrSElOcmRfM3VvNUs1THp2b3BjVi1GZGItb3A3NWxFNkhTc0FSeFRSaDBLNzN0R3BZZDMzSjhMX3NhZTVaSzk4TnlvM0VFSDBqdlZ5OWZrNlIxb2J3WWQxY0l2a05HQ0F3c0F1dTVBYllMcw?oc=5",
+     "source": "CNBC TV18",
      "tier": 1,
      "kind": "funding"
     },
     {
-     "title": "EarthEn Energy Raises $4.2 Million in Seed Funding Led by Transition VC to Scale Thermal Energy Storage - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPazRTMi0zR0ZyUXhBdmtYNmdxQVNsd0N5dU9aWFR6Zk1KRVVBbklGRXYxd2dObHZ2ZDNKS0JtLXJCRFoyTTBqTjlmX2J4aWRxMmZvaXZsdDl2amptRUtsUlNZbWpmQlRwZ0pQUmVZckRvWHRyT1lubUFxUWF0NE50Q09hSXlmVEJ5eFI5bUxzNGc0OXpYOG5hU3dUaHpFRjdjWmRhUVhseEUwcTFpcWlySnJVLTZyQWtWY0xxVU0xbzl3clFwbEYyUzU2c21Gb0pMbU9WWlhFWkdaNjA?oc=5",
-     "tier": 2,
+     "date": "2026-12-08",
+     "title": "EarthEn Energy raises $4.2 million in round led by Transition VC - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjgycGhtSnVxLS1UVElPczZqbVl3aDFSVUN6YnRhT3Fkand3WWxaVjBSUy1ienJjbUcxLXl4Sy01OEtfVDRFUHQ0Z3ZXTEFJUld4ZloyMUl6eGwtSlNfT25hRkV6eWZhUjZHMGpnZnBva1FQLUd5WXNSWWczV1ZyZ0N5NS1FSDFVME0wQU9RbDA0RXRNenE5ZjlhX3drYnlwT1AwUEREcVFBY1FhSjk0TWZnSzhLM3FEeDlaSWFhUUNvS2lHYl95THVB0gHPAUFVX3lxTE9nZDgwdExDSVV5Um5rVkxVekdHdVBaR2p6enFNdG5TMmxFTTFmb3RqVnk3eUNPS2FNUm8wbjZyN3Zzd3FVQm8wR2w2ME9wdGpoTGphT1c1VWw4aEFxWHQ4LWoyUFJrSElOcmRfM3VvNUs1THp2b3BjVi1GZGItb3A3NWxFNkhTc0FSeFRSaDBLNzN0R3BZZDMzSjhMX3NhZTVaSzk4TnlvM0VFSDBqdlZ5OWZrNlIxb2J3WWQxY0l2a05HQ0F3c0F1dTVBYllMcw?oc=5",
+     "source": "The Economic Times",
+     "tier": 1,
      "kind": "funding"
-    },
-    {
-     "title": "EarthEn Energy Raises $4.2 Million in Seed Funding Led by Transition VC - SiliconIndia",
-     "source": "SiliconIndia",
-     "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3RZb20xdExnaGRzMS1wNWJKczBZVkdTT2pQRlNuOFVvZnVpZGtpX2V6T1JLdGFtTHd1SUtZRnltRDU3VE1iMXpXVzNnREN5RHYwX0pCNmd6NWNzWTdKZGNUUW5MWGZvY08xSVh0TWItOHFvcWZrWjRDa0swWWF6d1dKT0VJYXdHa3RxSllGN2JnZFZobGJJaDRZOXk3ZVVHQl9BRHNzUDFXX2kxeXZrZENVVWJZREpPMzVuQVIxQ0NHRzRZeTVlUDhsd0RnYVZjVDJERA?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "EarthEn Energy launches its breakthrough Heat Battery - Teknovation.biz",
-     "source": "Teknovation.biz",
-     "date": "2025-08-07",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaEx2Q2twT1lsaDkzSEZSbXNJVXVlaXB6aUJreDJxQ2FwUWppSmpxZFJQdkFQaEUzZ3U5RG96cG5BVmhldkR6M1I3S2plckhJTU5ybFEwTWwzSVdHdWpoRl9DbGRlVVJzRzhZVm0tMjg3NU9hWTZlNDZObGFibkU5YWZtM1FaSzhxTWc?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "EarthEn Energy Launches Breakthrough Heat Battery at RE+ Storage to Decarbonize Industrial Heat Processes - PR Newswire",
-     "source": "PR Newswire",
-     "date": "2025-08-01",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeVdLR25rZlJhME04bU1Qd3RqeGU3SjVPOF9NTDdWa1VTQUVYR3dramdEb015aUJMZG1IUG5FYVh6Ynl2RVVSc0lOS2d4bUxXb0MzdnhkX0FkdUlxdVBod29ORXVrM1UzdklSOXZfMW1hUW9uaXVKa1BvOHBYb0xianNSYllMT3hDNWtCVldnSWw2NVZveFNxZTF3Z1JNV0xWdW0xWk1BUjdoTFUwTlRtN2lVSzFSOUhNbl9yZUVFNF81U2l2MWt4bTRxSTFkQ1VVdWdQMGlPUmFwMmhBNFdMRkhXdXFpd0JqWDRheWdLa1c5Zw?oc=5",
-     "tier": 2,
-     "kind": "launch"
     }
    ],
    "funding": {
@@ -3405,14 +3481,6 @@
    "product": {},
    "website": null,
    "news": [
-    {
-     "title": "ARKLE Energy raises Rs 20 Cr in seed round led by Gruhas - Entrackr",
-     "source": "Entrackr",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVdIBmwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVQ?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
     {
      "title": "Battery Startup ARKLE Energy Raises \u20b9200 Million in Seed Funding - Mercomindia.com",
      "source": "Mercomindia.com",
@@ -3776,10 +3844,10 @@
      "kind": "funding"
     },
     {
-     "title": "Why has Samay Raina invested in Trackk? Gen Z-focused investing platform raises $8 million - CNBC TV18",
-     "source": "CNBC TV18",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUVWOTI1ZE5PTnQxTjA5UXJCcXNoZGhiNzFDTVNJeTFoOTRNdGEtc1Z4TGEtbWNJTjdCQ01heW9nYnhWMndSWENvTll1d29yVFFqSjR6bzg0d0xwRXRfbTRtbjEyUkNObjZ4dHBTMjhrOS1kZTVqVVE4UG8wUndTdnR4Zkl6UnFheGp0OTM2b05ZRUtKY2xFQjJ1cF9QWTF3SkUtOE1iNXpxclZ6aEM2TjJRU0RESXlwQnE5S2pwSm5YVlVVbkNkUUFEcTBXMWJoM0ZRVEZDTzZySFnSAeABQVVfeXFMTWhnSHp1TXFMTUc5dmliSEpQQWxONzdCYnlEbXlNQzBhVy1zX19WYlJ6M2ZpX3Y4a3NneHBLelNjZWR0azE3U1NMcnotNTE4TkJOTUR0dmYtWmNERlYyYTdNbGdkWVoxMmpIako0QkVLamxSMERvbER3ZVBsdGxBV2x0QVUyOVlaZFV5Q3l4Nzg3QVJkX0d1clRUWWNURnJhcnlPZTZPaGZzeDlDZjhSTDhWSFY3bDZtM3RWWm1yYlYxeUlMRDMtSlBBX0NqRFBHa2R2UmRnNnd0eVdYNklVM2c?oc=5",
+     "title": "Funding Wrap: Trackk, Curefoods, Oolka raise fresh capital - ET Entrepreneur",
+     "source": "ET Entrepreneur",
+     "date": "2026-12-12",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWhmWlRzZ1B4TWxGSHByNFZMZXFwaXBKNnNvazRmRzlaLWRGQWl4dEUwNHJmMms4b3UySjBQYWhqa0t5RG9KT1h2Tk5UckR2aExmWjB4RFNrTEh4WnFxeTdqeXhCWmRtMnUydmctQ01KVXhKOF9mOTRsZ2x2ZEtaRXNRWkpacEJFVzktRzRHZnpHZXprYkZESFFhMVVmSXpPclg1RHdpQ25lUUJtWDN3UUIwcG1STTEtSWFvbXBBS2NtbnRhNkFZ0gHMAUFVX3lxTFBTRHJKWEpTQTQybkZzZUhnVE1YRmFmNU1wMEdxa0I1OXVUcTdkRmFhNjltbHdQYS1HSF8zSEhmNUNNOVpxUmItQnNnaGs2RkphZzFqWFFMemxWVE5wR3YyQzBpMHpZeFc5Tlk5Q0tzd0VldlE5NVVmVFFLU2EwNFJRemVBc1Zyc19tNXZjVVF5azRDcXUtUnFlN0UtUEJYclo5R1gtMkFsZVBUMHBGX20yb2tlMHF5WURIczJib2NXVWVPZ296aEJYSHU1eA?oc=5",
      "tier": 2,
      "kind": "funding"
     },
@@ -3792,19 +3860,11 @@
      "kind": "funding"
     },
     {
-     "title": "Funding Wrap: Trackk, Curefoods, Oolka raise fresh capital - ET Entrepreneur",
-     "source": "ET Entrepreneur",
-     "date": "2026-12-12",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWhmWlRzZ1B4TWxGSHByNFZMZXFwaXBKNnNvazRmRzlaLWRGQWl4dEUwNHJmMms4b3UySjBQYWhqa0t5RG9KT1h2Tk5UckR2aExmWjB4RFNrTEh4WnFxeTdqeXhCWmRtMnUydmctQ01KVXhKOF9mOTRsZ2x2ZEtaRXNRWkpacEJFVzktRzRHZnpHZXprYkZESFFhMVVmSXpPclg1RHdpQ25lUUJtWDN3UUIwcG1STTEtSWFvbXBBS2NtbnRhNkFZ0gHMAUFVX3lxTFBTRHJKWEpTQTQybkZzZUhnVE1YRmFmNU1wMEdxa0I1OXVUcTdkRmFhNjltbHdQYS1HSF8zSEhmNUNNOVpxUmItQnNnaGs2RkphZzFqWFFMemxWVE5wR3YyQzBpMHpZeFc5Tlk5Q0tzd0VldlE5NVVmVFFLU2EwNFJRemVBc1Zyc19tNXZjVVF5azRDcXUtUnFlN0UtUEJYclo5R1gtMkFsZVBUMHBGX20yb2tlMHF5WURIczJib2NXVWVPZ296aEJYSHU1eA?oc=5",
+     "title": "Why has Samay Raina invested in Trackk? Gen Z-focused investing platform raises $8 million - CNBC TV18",
+     "source": "CNBC TV18",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOUVWOTI1ZE5PTnQxTjA5UXJCcXNoZGhiNzFDTVNJeTFoOTRNdGEtc1Z4TGEtbWNJTjdCQ01heW9nYnhWMndSWENvTll1d29yVFFqSjR6bzg0d0xwRXRfbTRtbjEyUkNObjZ4dHBTMjhrOS1kZTVqVVE4UG8wUndTdnR4Zkl6UnFheGp0OTM2b05ZRUtKY2xFQjJ1cF9QWTF3SkUtOE1iNXpxclZ6aEM2TjJRU0RESXlwQnE5S2pwSm5YVlVVbkNkUUFEcTBXMWJoM0ZRVEZDTzZySFnSAeABQVVfeXFMTWhnSHp1TXFMTUc5dmliSEpQQWxONzdCYnlEbXlNQzBhVy1zX19WYlJ6M2ZpX3Y4a3NneHBLelNjZWR0azE3U1NMcnotNTE4TkJOTUR0dmYtWmNERlYyYTdNbGdkWVoxMmpIako0QkVLamxSMERvbER3ZVBsdGxBV2x0QVUyOVlaZFV5Q3l4Nzg3QVJkX0d1clRUWWNURnJhcnlPZTZPaGZzeDlDZjhSTDhWSFY3bDZtM3RWWm1yYlYxeUlMRDMtSlBBX0NqRFBHa2R2UmRnNnd0eVdYNklVM2c?oc=5",
      "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Gen Z investing startup Trackk raises $3.7 mn from Lightspeed, Info Edge - Business Standard",
-     "source": "Business Standard",
-     "date": "2026-05-19",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaXFvSnJPZDZNSzJzNXlieV9mcTZ0NjRTN2dFbDZrcGtaZ3VHSkt1OVF3eW51dV9RNFg1ajROYlptN2ZqM3hDZ0JfNWcwSWJEdGhjOTB4LUlGT3V4SVlWbzJCbU5yWUNwV3dIMTBCbTlrdkstTm5jVWZhMnkydkJSVlpFbGpGTVZwUExCdUVQenRNbm1mTU9iVlFMc0NaY25NV0Y2X2s4aDFHY2JxMnRNY1UyM3ZVRUgtT3c2MmJNWFhTUjdMa1c2SEROdUtfNmUzOWZMMFZVYkZQeUFR0gHiAUFVX3lxTFAtdUtDSU1qY19TMWtWQ3cxNGNXcDg4SUJMeHJRVDVTT1h3LTJtSnJoX0xKT21QZTNfNmRiQ0ZvWUVraUw4OFFQa1VtT21idXh3c0pUeWUxRHFHZjVXMFY3N3RXWlQ5ejBiaUh0QTZEREZmNzQya2phVzgtbF93YkpaUFhsZFZtdXpKTnlSa1NhTTdPWlJ5WjBRSGJ0bl8xcG5wRzZUanZhNGdJSDFNd2NoTmxEZXFHYnFDNENEYWUwS0tTNy1tczVkbmRsbHNjaDBPN01VWENFNTZjVkRYME94RWc?oc=5",
-     "tier": 1,
      "kind": "funding"
     },
     {
@@ -3824,6 +3884,22 @@
      "kind": "funding"
     },
     {
+     "title": "Gen Z investing startup Trackk raises $3.7 mn from Lightspeed, Info Edge - Business Standard",
+     "source": "Business Standard",
+     "date": "2026-05-19",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaXFvSnJPZDZNSzJzNXlieV9mcTZ0NjRTN2dFbDZrcGtaZ3VHSkt1OVF3eW51dV9RNFg1ajROYlptN2ZqM3hDZ0JfNWcwSWJEdGhjOTB4LUlGT3V4SVlWbzJCbU5yWUNwV3dIMTBCbTlrdkstTm5jVWZhMnkydkJSVlpFbGpGTVZwUExCdUVQenRNbm1mTU9iVlFMc0NaY25NV0Y2X2s4aDFHY2JxMnRNY1UyM3ZVRUgtT3c2MmJNWFhTUjdMa1c2SEROdUtfNmUzOWZMMFZVYkZQeUFR0gHiAUFVX3lxTFAtdUtDSU1qY19TMWtWQ3cxNGNXcDg4SUJMeHJRVDVTT1h3LTJtSnJoX0xKT21QZTNfNmRiQ0ZvWUVraUw4OFFQa1VtT21idXh3c0pUeWUxRHFHZjVXMFY3N3RXWlQ5ejBiaUh0QTZEREZmNzQya2phVzgtbF93YkpaUFhsZFZtdXpKTnlSa1NhTTdPWlJ5WjBRSGJ0bl8xcG5wRzZUanZhNGdJSDFNd2NoTmxEZXFHYnFDNENEYWUwS0tTNy1tczVkbmRsbHNjaDBPN01VWENFNTZjVkRYME94RWc?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "VC firm Z47 leads $8 million Series A round in investing platform Trackk - Zee Business",
+     "source": "Zee Business",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOY0x3Yl9SdjZhWGZleDk2WTFNc3JkSFVxcVl3dUlMZGhjX1p6S3AyZWpsMU5tb0RmOEZOLWo5X2FKWlhkMjF6bkhxS1dIX2JmWW5sNFRRSWcxWnhiYXVtZXg0Z0dad1Y0T3QwcGZnbURXbk5PZ1FacFFTVlFLdDVIT1hmc2xOai1BU0xKeVFHeS03QWVrRVJVN0xnLXRteGstWjY1M0o5Wm8tSGs3SWZfSzdwMkV2MGVMS0VXdFZaX05NOVFvdjdLcktrVjdnNDBVc084YmR1azUzSEpUbWltVnRJZ2JrX21aQm5WM25qNkgtY3dWVEZfbTdxN3hFSlc2Ry1TMlBtcHFydHZOS1J2bU1yeVRUNWo0QnM4OENrVG9mRHA0NF9INzBTS1Y3cnhWdTdiOG9NNVQySVU?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
      "title": "Trackk, agri-startup Ono raise early-stage funds - VCCircle",
      "source": "VCCircle",
      "date": "2026-05-19",
@@ -3840,14 +3916,6 @@
      "kind": "other"
     },
     {
-     "title": "Trackk secures $3.7 million in seed funding led by Lightspeed - PitchOnnet",
-     "source": "PitchOnnet",
-     "date": "2026-05-19",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGhobjJNZG80LUxXbU5SOEdlemNwOUJpMmZKSC1yd1h0aXhLZEZLLXVsNXVmQ1QxUEJudURFaEpQYmllUEUtX2haeUlULUJEcklIaUdIZzB4VnpIY1BsS1ItSjc5TFFyZ1kwaGh3cTdTOUxnSTE5M1BnWXpvV19DUFpOdHFWZWNMYVpQUVlfcmhGN2Zhal9EMkpUZHFGelEzcnhQTjJhWjQ4NE9QckRGVw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
      "title": "Trackk raises $3.7 mn seed funding led by Lightspeed - ET Entrepreneur",
      "source": "ET Entrepreneur",
      "date": "2026-05-20",
@@ -3856,11 +3924,11 @@
      "kind": "funding"
     },
     {
-     "title": "Gen Z investment platform Trackk raises $3.7 million in funding from Lightspeed, Info Edge Ventures - Moneycontrol.com",
-     "source": "Moneycontrol.com",
+     "title": "Trackk secures $3.7 million in seed funding led by Lightspeed - PitchOnnet",
+     "source": "PitchOnnet",
      "date": "2026-05-19",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWkRnOFNxcUt0WFdabU15dnVGd3QzWTdZdmVkb2lyY2lsTDVCRHdDZ1huWHE2QUpFNlJxRzdZVi10cFJhNFlTMF9QcWlKUEdWbm9nZGhfSk9ldzZoV2dIQkhXMHFfNWFKQkhIUmV5d1dBbHJxZjlUSm9sU0FYZHFpYllKOWR6bUhCdHhDTFgyV2xyZ29KRE45bjFfVjJfV1BTdUJ3eEJIYXpMYkpFR3k0cjlrWEQ2V2FJN2s3Z0gtTlVmcE5tR2JuRFhZeU95aDFHVnVDNEppZ0xsbDhoLVJBSnZxcUp0eHV2UlF5VkFENUFxXzdL0gH6AUFVX3lxTE1IWFZSYWZfUlBPNjhDaVlTQTdVVXRTWVlzVHpQODdTS2FnX0Z4Y1RhT09zV0xhSjdycWhPamlSRHdpdjlqdTZlczhvVzFtRkw0b1UzbVBfWDJ3RU9fdGNfcjZkRDVOYTZWV1JDY0JWcDRXdVYtNjl1TVJmV1VJQ0hpZ0Y1bzlLZ2pSYWNUSDF0Y05sM3hkQV9WdlZuQmQ5WVpJSklOVlVJNUg2RXo0b0xXblIzZUZVUTlwbXhFQzhjTHlEWlZsZlc3UkhIUl84Yy1hN1JxOTVzdXdKdWZYLVJHem9xZ01SUFZLOUNHNmZWVDR3bDk5UUNucUE?oc=5",
-     "tier": 1,
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGhobjJNZG80LUxXbU5SOEdlemNwOUJpMmZKSC1yd1h0aXhLZEZLLXVsNXVmQ1QxUEJudURFaEpQYmllUEUtX2haeUlULUJEcklIaUdIZzB4VnpIY1BsS1ItSjc5TFFyZ1kwaGh3cTdTOUxnSTE5M1BnWXpvV19DUFpOdHFWZWNMYVpQUVlfcmhGN2Zhal9EMkpUZHFGelEzcnhQTjJhWjQ4NE9QckRGVw?oc=5",
+     "tier": 2,
      "kind": "funding"
     },
     {
@@ -3868,6 +3936,14 @@
      "source": "Entrackr",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDRzR1dZUVhUa0o5SEZJanlrWnAxQlFnLTh0YndOeUlkZ19pWUt5ZEkxb2NETmdrd3dsTFNFWXNDTlhyNThIVW9BblhCbkxMVFlkbV9TTWdWelVJbHp0UWI0SlljOGpqSnBndzlTQzNXVWV0bkdmZGp1RkpMZ0p1d0RCVlZQQi1BajF5Z1VRcERYMVMtT2lVTNIBmAFBVV95cUxPbDRzR1dZUVhUa0o5SEZJanlrWnAxQlFnLTh0YndOeUlkZ19pWUt5ZEkxb2NETmdrd3dsTFNFWXNDTlhyNThIVW9BblhCbkxMVFlkbV9TTWdWelVJbHp0UWI0SlljOGpqSnBndzlTQzNXVWV0bkdmZGp1RkpMZ0p1d0RCVlZQQi1BajF5Z1VRcERYMVMtT2lVTA?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "Gen Z investment platform Trackk raises $3.7 million in funding from Lightspeed, Info Edge Ventures - Moneycontrol.com",
+     "source": "Moneycontrol.com",
+     "date": "2026-05-19",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWkRnOFNxcUt0WFdabU15dnVGd3QzWTdZdmVkb2lyY2lsTDVCRHdDZ1huWHE2QUpFNlJxRzdZVi10cFJhNFlTMF9QcWlKUEdWbm9nZGhfSk9ldzZoV2dIQkhXMHFfNWFKQkhIUmV5d1dBbHJxZjlUSm9sU0FYZHFpYllKOWR6bUhCdHhDTFgyV2xyZ29KRE45bjFfVjJfV1BTdUJ3eEJIYXpMYkpFR3k0cjlrWEQ2V2FJN2s3Z0gtTlVmcE5tR2JuRFhZeU95aDFHVnVDNEppZ0xsbDhoLVJBSnZxcUp0eHV2UlF5VkFENUFxXzdL0gH6AUFVX3lxTE1IWFZSYWZfUlBPNjhDaVlTQTdVVXRTWVlzVHpQODdTS2FnX0Z4Y1RhT09zV0xhSjdycWhPamlSRHdpdjlqdTZlczhvVzFtRkw0b1UzbVBfWDJ3RU9fdGNfcjZkRDVOYTZWV1JDY0JWcDRXdVYtNjl1TVJmV1VJQ0hpZ0Y1bzlLZ2pSYWNUSDF0Y05sM3hkQV9WdlZuQmQ5WVpJSklOVlVJNUg2RXo0b0xXblIzZUZVUTlwbXhFQzhjTHlEWlZsZlc3UkhIUl84Yy1hN1JxOTVzdXdKdWZYLVJHem9xZ01SUFZLOUNHNmZWVDR3bDk5UUNucUE?oc=5",
      "tier": 1,
      "kind": "funding"
     },
@@ -3896,6 +3972,14 @@
      "kind": "funding"
     },
     {
+     "title": "Trading platform Trackk raises $1 Mn in seed round - Entrackr",
+     "source": "Entrackr",
+     "date": "2025-08-12",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjd2ek9JMktPUW5melNncjFiYnNEY0cyWF9EM1JuMlk1b3I4ZkE0dHliLVkxdVpYZ0dieFdsblhlV2tVV0hJbUFzZWdqbmpCZG12dGl2QkFaOUV0YmhRb1U2VDNsVjdVOFlNbGxTRTN1d0VId3MxZVhCdFAtT1hRQjRfeFprWW1hbDh1RHoxRG3SAZABQVVfeXFMTzI3dnpPSTJLT1FuZnpTZ3IxYmJzRGNHMlhfRDNSbjJZNW9yOGZBNHR5Yi1ZMXVaWGdHYnhXbG5YZVdrVVdISW1Bc2Vnam5qQmRtdnRpdkJBWjlFdGJoUW9VNlQzbFY3VThZTWxsU0UzdXdFSHdzMWVYQnRQLU9YUUI0X3haa1ltYWw4dUR6MURt?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
      "title": "Investment Platform Trackk Raises $8 Million in Series A Round Led by Z47 - SiliconIndia",
      "source": "SiliconIndia",
      "date": "2026-12-07",
@@ -3909,14 +3993,6 @@
      "date": "2026-05-19",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHUtTGJqUmo4cGxqbFR5cVpScV9vS0owRWxWdGlHUzd4WFhoSU9USDNFUWtCMXZNbk16SklUOWZDS09hT21KekRDUV92SlNWTm5CdzRSSy1VVlJ6S1dCRVBaMEhZT0FVU2Z4ZGljank3ME5MZjdacWpGQl8wcl9VR2VUQ3JWQVBrWWNXeXFoVVB4M01TXzd4RE1JRlBzX19B?oc=5",
      "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Trading platform Trackk raises $1 Mn in seed round - Entrackr",
-     "source": "Entrackr",
-     "date": "2025-08-12",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjd2ek9JMktPUW5melNncjFiYnNEY0cyWF9EM1JuMlk1b3I4ZkE0dHliLVkxdVpYZ0dieFdsblhlV2tVV0hJbUFzZWdqbmpCZG12dGl2QkFaOUV0YmhRb1U2VDNsVjdVOFlNbGxTRTN1d0VId3MxZVhCdFAtT1hRQjRfeFprWW1hbDh1RHoxRG3SAZABQVVfeXFMTzI3dnpPSTJLT1FuZnpTZ3IxYmJzRGNHMlhfRDNSbjJZNW9yOGZBNHR5Yi1ZMXVaWGdHYnhXbG5YZVdrVVdISW1Bc2Vnam5qQmRtdnRpdkJBWjlFdGJoUW9VNlQzbFY3VThZTWxsU0UzdXdFSHdzMWVYQnRQLU9YUUI0X3haa1ltYWw4dUR6MURt?oc=5",
-     "tier": 1,
      "kind": "funding"
     },
     {
@@ -3956,14 +4032,6 @@
      "source": "Indianweb2.com",
      "date": "2026-05-19",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaZkczNHlQNEZVOEQtZzgxUTBnVDhydHVxLWZtQnYzcFZxVi1kSk5VOWlvTkFMcEhfVnNMVzNTQzUxWTBuUjhXVWdrMVd3RnI0UWFUQ2E3UnNtTVhRRndwYTlVNHE3MU82c2VUYjJDbTZFSDdWakRMWWJmdw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "VC firm Z47 leads $8 million Series A round in investing platform Trackk - Zee Business",
-     "source": "Zee Business",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOY0x3Yl9SdjZhWGZleDk2WTFNc3JkSFVxcVl3dUlMZGhjX1p6S3AyZWpsMU5tb0RmOEZOLWo5X2FKWlhkMjF6bkhxS1dIX2JmWW5sNFRRSWcxWnhiYXVtZXg0Z0dad1Y0T3QwcGZnbURXbk5PZ1FacFFTVlFLdDVIT1hmc2xOai1BU0xKeVFHeS03QWVrRVJVN0xnLXRteGstWjY1M0o5Wm8tSGs3SWZfSzdwMkV2MGVMS0VXdFZaX05NOVFvdjdLcktrVjdnNDBVc084YmR1azUzSEpUbWltVnRJZ2JrX21aQm5WM25qNkgtY3dWVEZfbTdxN3hFSlc2Ry1TMlBtcHFydHZOS1J2bU1yeVRUNWo0QnM4OENrVG9mRHA0NF9INzBTS1Y3cnhWdTdiOG9NNVQySVU?oc=5",
      "tier": 2,
      "kind": "funding"
     }
@@ -4020,19 +4088,19 @@
      "kind": "funding"
     },
     {
-     "title": "Centre leads Soket AI\u2019s $27 million seed round amid sovereign AI push - Livemint",
-     "source": "Livemint",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN21HX2p1UUo4VXNFUVFWYXBjSlVqNS1EanNYd21sRUlnQWExR3hkWWp1bHM4SWI2UUpvYUdXS0NhN0RPSzdraUg1R1NONmZPRnYySjhjWkJNSklxU3N3bWIyNUFFdVNMODhLRUJPZEJrWmJLMldJei04UkhVRlloY2pvUDkwSXZudHJKYnl6WTJUNzVrbFVUQ21uV0FqQlJIM1lweENqVG5vaHM2NjhLOXVTTEpVaGI4NUhTTGt4a193S0Fpd2xsY2ZYTU1TQdIB0wFBVV95cUxNMDZabHpqVGhqdjIxSTh4SU4xMnNBOUpVV29pV1EyUV9pdmpfTEtjbG16UkNqNnJVYVBvYS1CX3VVcjM5TjVfT2dkZHM3Y3JRdnY0ODhrNXRRNkt6MFhOdnN6S2tKMjN0dUlLdjZuUDdHZEdqZ3Z6ejJVQ2o4c1d3VXptS0JhRGllRXhZUUpjMmlsSTUxc0ZwSlB6Q1ljTUZfS1otVnlKYWFlTXVoOHd6TkFfSFRKZGR3VXRUVDg1dVFFM1QtR0RiUXZlUTZiZzZVRHo4?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
      "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur",
      "source": "ET Entrepreneur",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOFZVTnRqc3ptbHNrbzdObDlNWlZDUFJfMEtaaXpyMVBnNjR5UF94ek9pbTk5QTE2Z1ZmdDlHRk1vSzFhZXpta0lJN3JvckpkUEhiM2hPWEFXQVpkWnJUOXNDT1htei0zYzRCbE5ZSWtEZzlGX1dKcm01cFhac3NUVWV5X1NrYXU0NzktNW1ZNlRzbnNWcER0UWpvYUMwYnZXSzdnUjJqQlRRVGpROFdjcnZXOTZoRjNvLUlOMHVzaTdvR1VvcUtJVHdn0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5",
      "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Centre leads Soket AI\u2019s $27 million seed round amid sovereign AI push - Livemint",
+     "source": "Livemint",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN21HX2p1UUo4VXNFUVFWYXBjSlVqNS1EanNYd21sRUlnQWExR3hkWWp1bHM4SWI2UUpvYUdXS0NhN0RPSzdraUg1R1NONmZPRnYySjhjWkJNSklxU3N3bWIyNUFFdVNMODhLRUJPZEJrWmJLMldJei04UkhVRlloY2pvUDkwSXZudHJKYnl6WTJUNzVrbFVUQ21uV0FqQlJIM1lweENqVG5vaHM2NjhLOXVTTEpVaGI4NUhTTGt4a193S0Fpd2xsY2ZYTU1TQdIB0wFBVV95cUxNMDZabHpqVGhqdjIxSTh4SU4xMnNBOUpVV29pV1EyUV9pdmpfTEtjbG16UkNqNnJVYVBvYS1CX3VVcjM5TjVfT2dkZHM3Y3JRdnY0ODhrNXRRNkt6MFhOdnN6S2tKMjN0dUlLdjZuUDdHZEdqZ3Z6ejJVQ2o4c1d3VXptS0JhRGllRXhZUUpjMmlsSTUxc0ZwSlB6Q1ljTUZfS1otVnlKYWFlTXVoOHd6TkFfSFRKZGR3VXRUVDg1dVFFM1QtR0RiUXZlUTZiZzZVRHo4?oc=5",
+     "tier": 1,
      "kind": "funding"
     },
     {
@@ -4044,27 +4112,11 @@
      "kind": "funding"
     },
     {
-     "title": "Bajaj Finserv and Pennant invest $4 million in Indian AI startup Soket AI - YourStory.com",
-     "source": "YourStory.com",
-     "date": "2026-11-19",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlRUSlNDWnN3MGtYd0hmY1h1bHJfQVc4NWVjS0IySTRwVVVZaXhYOGs1enk3dTJZVUttcVFrbUt3MDlGWkp5YjJsSmNZZGZ1a0dPeHdtcGlNRWhKZC03a2VndWs5cGo1cDQtdExFMWg2SmFIV091NF9zbkR6ZXFYanBiRXpzd04tN1J0RVlIOWlTMkQwQmVIU19fVXF0U19qUkJ5aw?oc=5",
-     "tier": 1,
-     "kind": "other"
-    },
-    {
      "title": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI - Business Standard",
      "source": "Business Standard",
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamRCMmZlU2VjUXZiWlBGakEwR01wVmN0cVdVdnp3X0FId24xc2xNdEJOVVNiNkNUV1FXaHB4WXQ0TmNoWG1nNVNZb1plOEhxSnN1Z1ltZmhBb0plRjZ0X18xM2MtMld5a1NNdE1XSmNuZ2hXclNFYXRFTHBTWEtQb09sLXE2d0pnODV0M09nU2g5a3JRWFVXY0NUNDNtSzZJYnZCOGN5R2tIYmpJaFUzbDFYWS1rbjVucFJsaWZTQ1pRWjk3NWlfanF0dUQ0S21qUlZ6MFNtWkMyVHA2TEHSAeMBQVVfeXFMUDhzTkFHVmtIQ2tHZ0UxZGJfWDREdHlmempISnFlTjczRXYzZUpoWWdnLVhES3VhX1FQOTVGRHFMdU9yVzFBcVZzLS10eWl4RTdhMVhlcGJxVV9QblNOcHdWc2wtU1J5aFNNLUMyNkthTTl3RTFRMHAzOUF1T3lPYU5LQ0hqd29QQWVCdlZhWGJpQlh6RzFGQVM4M1VxM09OemNBbk1oZmQwcFJidkZ5anpyRUp4WjdFaFNMZ0t2SGU2UXhtYk95Q0NHUk5WLWxObGtrVzRHd0ZLTkFkQWxYbWZkRms?oc=5",
      "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "India Leads Soket AI $27M Sovereign AI Seed Round - CASRAI",
-     "source": "CASRAI",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWxKYm45VHo5bHZCVkwtaEg0Q0J4aU5VUURNdGdGMnZ6NFpxNl90WFhwUnRraWRjMVN6eFV1MjRXUkdHWWtYQk9NVFVuZzFaUm9hVE8wQm84N214UUZBX3NWUXhqZE5XR3VmNWpjVkw4MUplNzZOQjl3RTlIalAzTE9iS3h4dWVPR3c?oc=5",
-     "tier": 2,
      "kind": "funding"
     },
     {
@@ -4076,18 +4128,10 @@
      "kind": "funding"
     },
     {
-     "title": "Bajaj Finserv and Pennant Invest $4 Million in Indian AI Startup Soket AI - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-11-19",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFM5SjE2Zy15Y1FFSm5TTU10U2VadVppUDlSVEl5OHpMZ3dYYzYxZ1pIeHY5cFU4N0ttanlxemIzZTE0Z0NrYlBGRzh2U3EyQmNISHNDN3g5dU9mQi1KQV94N2JNTXphYjdRYlZpOFdwZXNFT2tIaGVsVmRidFZ5OUxKOWVnMzZNVThTMGQ2eFAyZDdFS29leTA2RDJuVGY3cFJSY1MwVndSMnU4SHdlanRydw?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission - BW Disrupt",
-     "source": "BW Disrupt",
+     "title": "India Leads Soket AI $27M Sovereign AI Seed Round - CASRAI",
+     "source": "CASRAI",
      "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWxKYm45VHo5bHZCVkwtaEg0Q0J4aU5VUURNdGdGMnZ6NFpxNl90WFhwUnRraWRjMVN6eFV1MjRXUkdHWWtYQk9NVFVuZzFaUm9hVE8wQm84N214UUZBX3NWUXhqZE5XR3VmNWpjVkw4MUplNzZOQjl3RTlIalAzTE9iS3h4dWVPR3c?oc=5",
      "tier": 2,
      "kind": "funding"
     },
@@ -4100,19 +4144,19 @@
      "kind": "funding"
     },
     {
-     "title": "Bajaj Finserv Intelligence, Pennant back AI startup Soket AI with $4 mn - Business Standard",
-     "source": "Business Standard",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUp6bE02TFUxWDBSalplWndJNjNUNUlpLWdHMkJDVTJHb0RyM3o2MFBJaFh6b0JoYUdYRUVMbXBHN1YwdDdpYk4tbHdWNVRxRXlEWWQyQjg1MG5kVWhqWGZzN1dKb0Y5ampEOE1RV2Nscm83YVpJbEljYUpzSHR0aEpQYnlFd0laU0MxNUVTQm9jSE9uZHVDb3cyaVNJcC1ibTlpd1BEeXRIZ3RJUDRPdDVORzRNVlExd3lYUXhFTk16ZVNlZVo2SWZB0gHPAUFVX3lxTE1HM0F5cU40clFUemJCczBUbnNVMzZHUUROci1hTTBNY29NU0pkZU9qX1lYTVFVLVpZVXhPRXRlQkRMS05wZFJJR09ycS1BQ0dBWF9NLUoybWFQNVNXWlRvRXMtNUxlcEltTmR6eTZ3Q0NuY0NDX01EQTlBSFJXamc0UmllWGxuSnVmS2JRZEpPSzl1eVlPeDJwMkhqYTlZVTRUdm1KekVhZ2xIb093QnFHTFlxbTlEeHU1NUJOQ01GU3I5Z2NWY0ZTR0Zpek81aw?oc=5",
-     "tier": 1,
-     "kind": "other"
-    },
-    {
      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model - Inc42",
      "source": "Inc42",
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnI1ZVZiUzVWNGRONzZ5ODBtZEN3NXEtUjUzRzduNU80UUkwYzVRRVBBbDdtNEpybUMxZm5OakdHNEVuRzZqYUd4ZEFNNHdUUmtoSVZ3d1Q5VzNDeEstMm1WNEtWeGhQNkFwTnhISktUMm03ekFvcDZ4Q2xSNUx1QU02MkR6RnFsZGpKNzFyZWc?oc=5",
      "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission - BW Disrupt",
+     "source": "BW Disrupt",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5",
+     "tier": 2,
      "kind": "funding"
     },
     {
@@ -4124,10 +4168,50 @@
      "kind": "funding"
     },
     {
-     "title": "Bajaj Finserv bets $4 million on Indian AI startup Soket AI - TradingView",
-     "source": "TradingView",
+     "title": "Soket AI launches EKA-1, secures $27 million from IndiaAI Mission - TechGig",
+     "source": "TechGig",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOW5sWHFzSVRZT2otYUp0ZkxtYWZZbGFHYlh2LXB1WFQtNmJMWDRTWEF3OXc5d0MtSE1rM3kzWDd5NDJ6SXEyNGhzNmNwOUhOYWpYV0xSWTBjYVlRTi1QT19qaDNHcHFZV1BxRERkYXhWVVpBSWpncGE2UGE1WFc0X1lRT0w2TzlRektId2xYb05oUHhsMm1zU1VrWnBTUVUteHlz0gGoAUFVX3lxTE9KQUMwNU1LdnFoNGZzRHZVX2xWMXZ2VjlOYllQT3BhS1VvYmU1S1I2Yk1iNFZqNjE2SnA3U29yMWFrMEtZeHNhenhfaG5wZGVrZ1d5Z0NtLXloVllpZTNkMDlNSXR2UXR6UnhBdTBjN0txZXlXQ3R4c0ltZFcxaV83M2QxZ1NrRFVfM05yOWU2ZVR3dlhjbWlfRTROR25tcHJBNXRTQWRoQQ?oc=5",
+     "tier": 2,
+     "kind": "launch"
+    },
+    {
+     "title": "Bajaj Finserv and Pennant invest $4 million in Indian AI startup Soket AI - YourStory.com",
+     "source": "YourStory.com",
+     "date": "2026-11-19",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlRUSlNDWnN3MGtYd0hmY1h1bHJfQVc4NWVjS0IySTRwVVVZaXhYOGs1enk3dTJZVUttcVFrbUt3MDlGWkp5YjJsSmNZZGZ1a0dPeHdtcGlNRWhKZC03a2VndWs5cGo1cDQtdExFMWg2SmFIV091NF9zbkR6ZXFYanBiRXpzd04tN1J0RVlIOWlTMkQwQmVIU19fVXF0U19qUkJ5aw?oc=5",
+     "tier": 1,
+     "kind": "other"
+    },
+    {
+     "title": "Bajaj Finserv Intelligence, Pennant back AI startup Soket AI with $4 mn - Business Standard",
+     "source": "Business Standard",
      "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3NGcU1SV0d4UXE2dGRPc1drV2xFd0N6UVBERVQzZ2V2RlhQazlOVGRrdXlyZDdEcEFwai1lNy1IcjZQNl9sU0lWaWJMaVQ5aVZXaFc1R0FfMmVRdWFTWDh2X2VFREl5VlljVW4tUldwSU1qZWZINWlyZllDS0NoNWJLcXpMMGdvSTNzbnNWYkN4MTU1WHphOWJuWEloR0JYdkFEOWpVc3k3eC1lVF9kZEw4NGdadw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUp6bE02TFUxWDBSalplWndJNjNUNUlpLWdHMkJDVTJHb0RyM3o2MFBJaFh6b0JoYUdYRUVMbXBHN1YwdDdpYk4tbHdWNVRxRXlEWWQyQjg1MG5kVWhqWGZzN1dKb0Y5ampEOE1RV2Nscm83YVpJbEljYUpzSHR0aEpQYnlFd0laU0MxNUVTQm9jSE9uZHVDb3cyaVNJcC1ibTlpd1BEeXRIZ3RJUDRPdDVORzRNVlExd3lYUXhFTk16ZVNlZVo2SWZB0gHPAUFVX3lxTE1HM0F5cU40clFUemJCczBUbnNVMzZHUUROci1hTTBNY29NU0pkZU9qX1lYTVFVLVpZVXhPRXRlQkRMS05wZFJJR09ycS1BQ0dBWF9NLUoybWFQNVNXWlRvRXMtNUxlcEltTmR6eTZ3Q0NuY0NDX01EQTlBSFJXamc0UmllWGxuSnVmS2JRZEpPSzl1eVlPeDJwMkhqYTlZVTRUdm1KekVhZ2xIb093QnFHTFlxbTlEeHU1NUJOQ01GU3I5Z2NWY0ZTR0Zpek81aw?oc=5",
+     "tier": 1,
+     "kind": "other"
+    },
+    {
+     "title": "Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A Trillion-Parameter Model - OfficeChai",
+     "source": "OfficeChai",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oeGR5T2VtTGNaNXVVejdVSi1LMmtObXFwNWlrNmhzaHNtZHhNMkJCZGFNN3p2NHdhaXpRaTktLWVjU25MNUtNZ09NMjd4eDA?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Soket AI Secures $27M in IndiaAI Mission-Led Seed Funding - Unite.AI",
+     "source": "Unite.AI",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGxfUnRWSjllanRXNld4OGtGRDVEUWlBVEtMZXdUblBBYjdhMi10T2V1VGVmZGhyS19oWTItOFk1TmJfLXRBR0hpcXpOTzJCQlIzU2p1aUNfWGQ2X1NxdC1McTJTdW5YMmJzNnpiVHlVSU91cmxXbWhBbmlCVVd6VGwzcHA?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Bajaj Finserv and Pennant Invest $4 Million in Indian AI Startup Soket AI - Indian Startup Times",
+     "source": "Indian Startup Times",
+     "date": "2026-11-19",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFM5SjE2Zy15Y1FFSm5TTU10U2VadVppUDlSVEl5OHpMZ3dYYzYxZ1pIeHY5cFU4N0ttanlxemIzZTE0Z0NrYlBGRzh2U3EyQmNISHNDN3g5dU9mQi1KQV94N2JNTXphYjdRYlZpOFdwZXNFT2tIaGVsVmRidFZ5OUxKOWVnMzZNVThTMGQ2eFAyZDdFS29leTA2RDJuVGY3cFJSY1MwVndSMnU4SHdlanRydw?oc=5",
      "tier": 2,
      "kind": "other"
     },
@@ -4148,20 +4232,12 @@
      "kind": "funding"
     },
     {
-     "title": "Soket AI launches EKA-1, secures $27 million from IndiaAI Mission - TechGig",
-     "source": "TechGig",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOW5sWHFzSVRZT2otYUp0ZkxtYWZZbGFHYlh2LXB1WFQtNmJMWDRTWEF3OXc5d0MtSE1rM3kzWDd5NDJ6SXEyNGhzNmNwOUhOYWpYV0xSWTBjYVlRTi1QT19qaDNHcHFZV1BxRERkYXhWVVpBSWpncGE2UGE1WFc0X1lRT0w2TzlRektId2xYb05oUHhsMm1zU1VrWnBTUVUteHlz0gGoAUFVX3lxTE9KQUMwNU1LdnFoNGZzRHZVX2xWMXZ2VjlOYllQT3BhS1VvYmU1S1I2Yk1iNFZqNjE2SnA3U29yMWFrMEtZeHNhenhfaG5wZGVrZ1d5Z0NtLXloVllpZTNkMDlNSXR2UXR6UnhBdTBjN0txZXlXQ3R4c0ltZFcxaV83M2QxZ1NrRFVfM05yOWU2ZVR3dlhjbWlfRTROR25tcHJBNXRTQWRoQQ?oc=5",
+     "title": "Bajaj Finserv bets $4 million on Indian AI startup Soket AI - TradingView",
+     "source": "TradingView",
+     "date": "2026-11-18",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3NGcU1SV0d4UXE2dGRPc1drV2xFd0N6UVBERVQzZ2V2RlhQazlOVGRrdXlyZDdEcEFwai1lNy1IcjZQNl9sU0lWaWJMaVQ5aVZXaFc1R0FfMmVRdWFTWDh2X2VFREl5VlljVW4tUldwSU1qZWZINWlyZllDS0NoNWJLcXpMMGdvSTNzbnNWYkN4MTU1WHphOWJuWEloR0JYdkFEOWpVc3k3eC1lVF9kZEw4NGdadw?oc=5",
      "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Indian Government-Backed Soket AI Launches LOOP Open-Source Harness for Long-Running AI Agents - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-10-07",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc09CQUVJM1V4Mkk1MUREWk9xMUNRdV9adzBmU1U5Y1dSNlJ2TWVfamw3RDFKdkUtTTk1RXFsdElMeGk0eTNMNlNaY25Qbml0U25ndmtBWmQ0U3Y3MGZLbEl2YnpEVnQ5OC1DLXRaV05VVVZmRFlYX0NzYVBjUE5CTmdabGlRQVBsdFlnNkJabVZjUHNFWXpwRmpHbnlHanBaRWZXUUlTTzdvb3ZWWTZ1dVZ5aGRtVlluUmJOUk1hajNYbGo4NTkxU3c4T3phcnpB?oc=5",
-     "tier": 2,
-     "kind": "launch"
+     "kind": "other"
     },
     {
      "title": "Soket AI raises $4 million from Bajaj Finserv, Pennant Technologies - TechGig",
@@ -4180,26 +4256,10 @@
      "kind": "funding"
     },
     {
-     "title": "Soket AI Secures $27M in IndiaAI Mission-Led Seed Funding - Unite.AI",
-     "source": "Unite.AI",
+     "title": "Indian Government Leads Soket AI\u2019s $27 Million Seed Round - TOKENPOST",
+     "source": "TOKENPOST",
      "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGxfUnRWSjllanRXNld4OGtGRDVEUWlBVEtMZXdUblBBYjdhMi10T2V1VGVmZGhyS19oWTItOFk1TmJfLXRBR0hpcXpOTzJCQlIzU2p1aUNfWGQ2X1NxdC1McTJTdW5YMmJzNnpiVHlVSU91cmxXbWhBbmlCVVd6VGwzcHA?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Soket AI Raises $27 Million In Round Led By Govt's IndiaAI Mission As It Looks To Build A Trillion-Parameter Model - OfficeChai",
-     "source": "OfficeChai",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oeGR5T2VtTGNaNXVVejdVSi1LMmtObXFwNWlrNmhzaHNtZHhNMkJCZGFNN3p2NHdhaXpRaTktLWVjU25MNUtNZ09NMjd4eDA?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Soket AI Labs Startup Deep Dive: Funding, Model, Risks - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-09-08",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZEZteklXVUNDWUJWZXUtWWptZHJ1VjdJRlk4QkhWYUNTNUlWWFFMZUdadk5LY2FMMUdNZnYya0ZLU1hqVE51el80N2ZwbU5fd0dQbzl1SzRZdng1TENienQ1YWJKRUFFLVdrVGZ1YkNKNjdmZDZTcldSQlA1SlJVT1NzRQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VYkU0UUtDSEhDMG5ua3hpOXBpaU9fSTE5X3JRR2d0cVQxWjRQcW9GajBucGlGb2Jhd1RlUkxGeE5YRmU3NmlQcUxYeUpWSWJUV29sTXZydzNFRm8?oc=5",
      "tier": 2,
      "kind": "funding"
     },
@@ -4212,20 +4272,12 @@
      "kind": "other"
     },
     {
-     "title": "Soket AI secures $4 million for on-premise LLMs under IndiaAI Mission - TechGig",
-     "source": "TechGig",
-     "date": "2026-11-20",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRm9tRXhLLXBINVVmVDVyb2RxQ2cxRVhhYlV0WEo5TTliNGZPbS03N0M1cnpvQUluM2pYM0kwa1RfU2dkeUd0X1JjLThwM29WYnVVSGRhOEkzeUUyZXBPWEtob3VPSmhoS2pGVTl0eXotbUVBbmlwVlJ4NnRnY1U3OUJLVlRnN1ZySkZlMUVkenluNmI4RkZ1LWQ2SjMyNnFTVXVmZE1FZm5zdnlQTTdiQTl30gG3AUFVX3lxTE5EQ3ZVR2NiQzVmdm85ZHBPeEl4dkhMU08yNjJhanlXUEgtT1U5UWpESnI5TjQ3WlU0alYtZnZ5MWlGSV83c3ExbExZci0waHlRTWM3Ti1lMkpIU0lQSmVkVjN3RXVScldYYUwyUzdIb0pNd2RqUEp2UVYzQWhWUFdjcnFBM2Y2ZE5nd0ZZLVBmOUVtb1hvbGlNN3kyM2MtZFBnV2NjaVRpMnVrN1Z3cGl4bkp4Um4wcw?oc=5",
+     "title": "Indian Government-Backed Soket AI Launches LOOP Open-Source Harness for Long-Running AI Agents - Indian Startup Times",
+     "source": "Indian Startup Times",
+     "date": "2026-10-07",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc09CQUVJM1V4Mkk1MUREWk9xMUNRdV9adzBmU1U5Y1dSNlJ2TWVfamw3RDFKdkUtTTk1RXFsdElMeGk0eTNMNlNaY25Qbml0U25ndmtBWmQ0U3Y3MGZLbEl2YnpEVnQ5OC1DLXRaV05VVVZmRFlYX0NzYVBjUE5CTmdabGlRQVBsdFlnNkJabVZjUHNFWXpwRmpHbnlHanBaRWZXUUlTTzdvb3ZWWTZ1dVZ5aGRtVlluUmJOUk1hajNYbGo4NTkxU3c4T3phcnpB?oc=5",
      "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Indian Government Leads Soket AI\u2019s $27 Million Seed Round - TOKENPOST",
-     "source": "TOKENPOST",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VYkU0UUtDSEhDMG5ua3hpOXBpaU9fSTE5X3JRR2d0cVQxWjRQcW9GajBucGlGb2Jhd1RlUkxGeE5YRmU3NmlQcUxYeUpWSWJUV29sTXZydzNFRm8?oc=5",
-     "tier": 2,
-     "kind": "funding"
+     "kind": "launch"
     },
     {
      "title": "India Backs Soket AI With $27m to Build Homegrown Models, Challenge Foreign AI Dependence - Tekedia",
@@ -4236,9 +4288,25 @@
      "kind": "other"
     },
     {
-     "title": "Soket AI\u2019s Plan to Build 7 Bn Open Source Indic LLM Within 6 months - analyticsindiamag.com",
-     "source": "analyticsindiamag.com",
-     "date": "1970-01-01",
+     "title": "Soket AI Labs Startup Deep Dive: Funding, Model, Risks - Indian Startup Times",
+     "source": "Indian Startup Times",
+     "date": "2026-09-08",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZEZteklXVUNDWUJWZXUtWWptZHJ1VjdJRlk4QkhWYUNTNUlWWFFMZUdadk5LY2FMMUdNZnYya0ZLU1hqVE51el80N2ZwbU5fd0dQbzl1SzRZdng1TENienQ1YWJKRUFFLVdrVGZ1YkNKNjdmZDZTcldSQlA1SlJVT1NzRQ?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Soket AI secures $4 million for on-premise LLMs under IndiaAI Mission - TechGig",
+     "source": "TechGig",
+     "date": "2026-11-20",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRm9tRXhLLXBINVVmVDVyb2RxQ2cxRVhhYlV0WEo5TTliNGZPbS03N0M1cnpvQUluM2pYM0kwa1RfU2dkeUd0X1JjLThwM29WYnVVSGRhOEkzeUUyZXBPWEtob3VPSmhoS2pGVTl0eXotbUVBbmlwVlJ4NnRnY1U3OUJLVlRnN1ZySkZlMUVkenluNmI4RkZ1LWQ2SjMyNnFTVXVmZE1FZm5zdnlQTTdiQTl30gG3AUFVX3lxTE5EQ3ZVR2NiQzVmdm85ZHBPeEl4dkhMU08yNjJhanlXUEgtT1U5UWpESnI5TjQ3WlU0alYtZnZ5MWlGSV83c3ExbExZci0waHlRTWM3Ti1lMkpIU0lQSmVkVjN3RXVScldYYUwyUzdIb0pNd2RqUEp2UVYzQWhWUFdjcnFBM2Y2ZE5nd0ZZLVBmOUVtb1hvbGlNN3kyM2MtZFBnV2NjaVRpMnVrN1Z3cGl4bkp4Um4wcw?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Soket AI\u2019s Plan to Build 7 Bn Open Source Indic LLM Within 6 months - Analytics India Magazine",
+     "source": "Analytics India Magazine",
+     "date": "2025-12-06",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUpEa1JOWUhDNmZSNTFaSWFKb2VCVFdLdk9SQzhwRnFMQkhRSThpdHJRMjkwNDBpZEtleXdkb08yVlpaQ1ZNa2xvdWhjWHBqZGxXbF9Yd3FwT19wV25Ib2FHdGo2M1EwNVlycmtTeWlyck5EV2RhOTBKZEtOMEw3bU5CTnJ4ZjgyWTBOU0Ewd0ZDRDlCMnFHYVlEY2xfM2gyYUJKMUtyTDEtVmlO?oc=5",
      "tier": 2,
      "kind": "other"
@@ -4276,20 +4344,20 @@
      "kind": "other"
     },
     {
-     "title": "Soket AI labs launch Pragna-1B AI model in collaboration with Google Cloud - Business Standard",
-     "source": "Business Standard",
-     "date": "2024-05-15",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcThkWWxieXZ0RXZhalRaaEM0NThad2MxN0FhMk5FSDI2ZTNZaGtiTlJBVll5TFJ0andpT1RHQ3pKVVVDWGgySGZKY2ZBU3dRdnVpSXNNLU52T1g5VmxRRFc0Y2FBSDRkdjFFZTBGV3pCQTBmNDhTVlMwMkRodElfVW0xNGFaaDhnTW53UEszclNmcU5rNFNQTy1tTjE4djA2TzA4ZnJ2Y2ZNMVFPYW1jbGlucnkwc1pCMkxadzVHQTlQNHRHUGVmeFhzMFdPSlFiTHNLc1czU1BOZ1NST1lDNUNVVdIB6AFBVV95cUxQNUNhUmVVT0ZJVmx0QkptdzhYYVBFQW4yXy04aDExZVNaSDl6RTdsaDlWbVNvZnlvWUdJNGUzUk1uODQyblQ4dmNwdkZEVFlHQjh3akFkNmd1eFFwRXVZdFhNdWFvcm9Ua01ULXFULTFHOEZVRTVQclpnR245cDBGR3RSZ3B2eEpLRmtwNzV5M0ZtWnh5S2xPNWJBdkh5TndBakhqamF6OGtRcXAtTE5pRHFabVctM3lYTjlPcDVPUG5qU19qdEpCMU5HNWJjZ2tMb09DNGJqSmpkbEtfWmZrc216eVBpV0s1?oc=5",
-     "tier": 1,
-     "kind": "launch"
-    },
-    {
      "title": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI - LiveChennai",
      "source": "LiveChennai",
      "date": "2026-12-18",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84RHpKMjZ1UTFQWUM5c29hU0ljN2lya01OTFIzU2JWOTB6bUg2cFJycGxaVmJPbjlTVFFvZkF6UHZZNzdSeEljdUhfNGd1NGZrdXBXeWdxTWJsVXB0dWlTT1piWE9BN3pMdTNRTHIwY09wM3dCeDJMT2dOQQ?oc=5",
      "tier": 2,
      "kind": "funding"
+    },
+    {
+     "title": "Soket AI labs launch Pragna-1B AI model in collaboration with Google Cloud - Business Standard",
+     "source": "Business Standard",
+     "date": "2024-05-15",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcThkWWxieXZ0RXZhalRaaEM0NThad2MxN0FhMk5FSDI2ZTNZaGtiTlJBVll5TFJ0andpT1RHQ3pKVVVDWGgySGZKY2ZBU3dRdnVpSXNNLU52T1g5VmxRRFc0Y2FBSDRkdjFFZTBGV3pCQTBmNDhTVlMwMkRodElfVW0xNGFaaDhnTW53UEszclNmcU5rNFNQTy1tTjE4djA2TzA4ZnJ2Y2ZNMVFPYW1jbGlucnkwc1pCMkxadzVHQTlQNHRHUGVmeFhzMFdPSlFiTHNLc1czU1BOZ1NST1lDNUNVVdIB6AFBVV95cUxQNUNhUmVVT0ZJVmx0QkptdzhYYVBFQW4yXy04aDExZVNaSDl6RTdsaDlWbVNvZnlvWUdJNGUzUk1uODQyblQ4dmNwdkZEVFlHQjh3akFkNmd1eFFwRXVZdFhNdWFvcm9Ua01ULXFULTFHOEZVRTVQclpnR245cDBGR3RSZ3B2eEpLRmtwNzV5M0ZtWnh5S2xPNWJBdkh5TndBakhqamF6OGtRcXAtTE5pRHFabVctM3lYTjlPcDVPUG5qU19qdEpCMU5HNWJjZ2tMb09DNGJqSmpkbEtfWmZrc216eVBpV0s1?oc=5",
+     "tier": 1,
+     "kind": "launch"
     },
     {
      "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI - India's News.Net",
@@ -4458,19 +4526,19 @@
      "kind": "funding"
     },
     {
-     "title": "Baaz Bikes offering services to companies like Zomato, Amazon raises $8M from investors - Indian Startup News",
-     "source": "Indian Startup News",
-     "date": "2023-11-21",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWNlN1hRM2xBR1RnWDRLeW9oM2tlMmpFaG9lbVRHVEhNUk5Qb1RKcEFPeEZuS1RTRjRZVEMtTTVZWVRCR0w1RlQ0X1ZEZTg1TXp2U2Z6Q3JIWVlmS2dMaVRFUm43N0MzbHRybEtDcTZTdzVrZ3NHZFkwT1lvV2Rra0htY2taUTZ2VTFfMlFWRjN3NFVSWVpSV0g1Uzl0dVlJX1N0U1QxMl9LTjlk0gGsAUFVX3lxTE0xY2U3WFEzbEFHVGdYNEt5b2gza2UyakVob2VtVEdUSE1STlBvVEpwQU94Rm5LVFNGNFlUQy1NNVlZVEJHTDVGVDRfVkRlODVNenZTZnpDckhZWWZLZ0xpVEVSbjc3QzNsdHJsS0NxNlN3NWtnc0dkWTBPWW9XZGtrSG1ja1pRNnZVMV8yUVZGM3c0VVJZWlJXSDVTOXR1WUlfU3RTVDEyX0tOOWQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
      "title": "[Funding roundup] Cubyts, Baaz, Convin, and TeaMonk raise capital - YourStory.com",
      "source": "YourStory.com",
      "date": "2022-04-27",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTFUemRjYm9UaWx5QTB5WUZGWTYtczZaTWhNVk5xbUlfY3BPb3dzbnRGOGh6elZPeGJ1UERZZ2Z0TjhwUXBaZXR5a2RHUGZBeHFxVWg2V1RxWHlPTTN4MHdvdjYwMXpCbjdOUlVKbi16N2lhWWpzaFBMWjh5cjFXLVgxZ0QtckE?oc=5",
      "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "Baaz Bikes offering services to companies like Zomato, Amazon raises $8M from investors - Indian Startup News",
+     "source": "Indian Startup News",
+     "date": "2023-11-21",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWNlN1hRM2xBR1RnWDRLeW9oM2tlMmpFaG9lbVRHVEhNUk5Qb1RKcEFPeEZuS1RTRjRZVEMtTTVZWVRCR0w1RlQ0X1ZEZTg1TXp2U2Z6Q3JIWVlmS2dMaVRFUm43N0MzbHRybEtDcTZTdzVrZ3NHZFkwT1lvV2Rra0htY2taUTZ2VTFfMlFWRjN3NFVSWVpSV0g1Uzl0dVlJX1N0U1QxMl9LTjlk0gGsAUFVX3lxTE0xY2U3WFEzbEFHVGdYNEt5b2gza2UyakVob2VtVEdUSE1STlBvVEpwQU94Rm5LVFNGNFlUQy1NNVlZVEJHTDVGVDRfVkRlODVNenZTZnpDckhZWWZLZ0xpVEVSbjc3QzNsdHJsS0NxNlN3NWtnc0dkWTBPWW9XZGtrSG1ja1pRNnZVMV8yUVZGM3c0VVJZWlJXSDVTOXR1WUlfU3RTVDEyX0tOOWQ?oc=5",
+     "tier": 2,
      "kind": "funding"
     },
     {
@@ -4742,6 +4810,100 @@
    "provenance": "collected",
    "jobs_board": null
   },
+  "anubal-fusion": {
+   "jobs": [],
+   "posts": [],
+   "github": null,
+   "product": {},
+   "website": null,
+   "news": [
+    {
+     "title": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest - Entrackr",
+     "source": "Entrackr",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLdIBvAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLQ?oc=5",
+     "tier": 1,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion raises \u20b925 crore from Rainmatter, Speciale Invest - ET Entrepreneur",
+     "source": "ET Entrepreneur",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNWZmNWNvNUtkNWVTdTJLNHp5Um5tMXBFTkJFdE9kMEk4WEduZkpmUll6Nm9RZTM5RDdGU0xwZF9lYmZTMzNESVRTY1FwcC0zNGN5bUxVNXVqY2NZd0c5b05YMl9lWEpkTEtnZ3Y3RFZ5N01xdy1tNmhOSjdfdkpyVllRc1ljemxLVDVkNUtLQmtLZDAzY3NGTlcxRTVKVWJXR3cxNGJkY0tKdFBFNEVkR1RJWmNXcURSTVgzeW9kWHNLY2QxbU1vdXpTZndyb1XSAdQBQVVfeXFMT3dOOEdUaDBSQzJhUlZ1VjVwZk90RURQeW9Sc3VQcDJ1MG9CNDVDSnB0aVpFZERwVE1LaUNISzZucXIwUlA2SWVUdXgzYVJManFMZTJKQkpnMW1TTDVEM2twSkxLR21RNVJ6TzNuY3NKMVR3eENZa0lVcU1TNGsyU0tFNHZlQnNTa0xOZGMxeXBvMUtRYzNuZTdHMHN6dG5HdldjUmFqLTBnNVM3OXlhSktnbjh5bTN4d3dVYzhyeGdYRld6YjJxdElsRldGdUktbzJpay0?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion bags \u20b925 crore from Rainmatter, Speciale Invest - BusinessLine",
+     "source": "BusinessLine",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEhmVHJ5TWZKTE93U1ZJc0dVOVRnaGtieEpDWkNYSnpwNUlockE1VVQ4WVRiaUd1cDlWbUVIdm1Qc0lEU0tZNVp6My1jbi13Z2owdDBXMUYySE8zRWdXU2FyM0Y1czJUcGlYNnN2TzB5cjZiNVgxSi1rZENZM1QtWkVENVN4UmxEMjRtcUEzMWVhQU16U3dOU0JMeDlCS01RSk91YnNUNS1Sc0oyYS1sT245a2txSloyMGNYZlVSMkxiZ9IByAFBVV95cUxNREJJZzRQbk0wekJkYlBhUUN3VzhHVThXMEpKRjU2a2lXVWtpQ2E5Szd2NFFxTGxaRVcwZm5HeV9YbkRwRm9QOVhSNnhxb1RRRXNDUUJjdTNSbnY1R0ljbkdXT2FFSm41QnhmN1d6RndaWHFJNTlDX3NXc1NUUm9WcDQ0Tjl5VXhUc3RncHFfNGJGdnl2ZDVzR2wwa3JvMkxJcVNmd3R1X3h0QXd0bjFiQWNEcnlyU3VCTzA3cVFleDRUNXhDbzNUOA?oc=5",
+     "tier": 2,
+     "kind": "other"
+    },
+    {
+     "title": "Anubal Fusion Raises Rs 25 Cr From Rainmatter, Speciale Invest To Advance Fusion Research - BW Disrupt",
+     "source": "BW Disrupt",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlYxXy1RR3lwWFFoRTJzN3V5Q2VoYmdEOUItMF9PVHNUNnQtMlNhaXJCTGJlYkhGWW5NSjQ2bEhiTHBBT3BsTW9YcEJGSWlxSTlueXBRa2tkUEI5U0E1UklrRkR5ZUQ0MllZR3kxbkdKTFNXbTZHMHFDMUNpZkRqY0QzYlBha2RLRnhoeDNoTU9veEpGNlZOWG8wdmlIZEdueS1jQ1BoZXl4UFNuYzlsWTZJU3dRZXZEWjM4T1ZGRmo2djU4WVl2Ug?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion Raises Rs 25 Crore to Advance Laser-Driven Nuclear Fusion Technology - Indian Startup Times",
+     "source": "Indian Startup Times",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGVkUVVBQmVjOWtxYlU5cmJJTGs0OUZRNVBKcVVEWTl2Z0txczRYVTBkeXJvS3JjVlU4RWthMzM2SFlocjVqYUFteDJFVDZfaXRwYWp4Ukp3a3FqWm1SMkZiaEZmVUVTclJMZ0FCZlZzb1hSZVdRemZxVllNU3V5MU50UVQyakNILURZWUtfcnhpSTlZMmhqbHZ2NDltV2hzdlpxMWdGYXE2U0x6Tlg5cmdQWFpQMm5PcFZ6dmpYT2E?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion Raises \u20b925 Crore for Fusion and Laser Tech - TICE News",
+     "source": "TICE News",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdXRteHYyTEtZTUdPSENoNkFKbUZPX2NYMXF3ZzlxOVV5Um81T1pOaU9scUJhMWFRSEtqd3ZFd21IZWRXd0FpRDBxalZoOXU0QU1MNzVyNmJSamRhNG0tSFlkdHRfb04zU1p5a2wtLTZYcEZZTHA4WXRrbm92dy1zZXAtOGpwaV9UdTVCVFE0X25peFZ6YklvLVR5VUhBeDY3OHJleWVaSHRPUUlfSnV2c1BTOUNIM29ZY3U0a043cnAya3lYenhqbTg4cGxqZjJJQXEwZXpZNXdrZXVBdFM2dWJ1ZVczS2RSN3dyT9IB7AFBVV95cUxQdXRteHYyTEtZTUdPSENoNkFKbUZPX2NYMXF3ZzlxOVV5Um81T1pOaU9scUJhMWFRSEtqd3ZFd21IZWRXd0FpRDBxalZoOXU0QU1MNzVyNmJSamRhNG0tSFlkdHRfb04zU1p5a2wtLTZYcEZZTHA4WXRrbm92dy1zZXAtOGpwaV9UdTVCVFE0X25peFZ6YklvLVR5VUhBeDY3OHJleWVaSHRPUUlfSnV2c1BTOUNIM29ZY3U0a043cnAya3lYenhqbTg4cGxqZjJJQXEwZXpZNXdrZXVBdFM2dWJ1ZVczS2RSN3dyTw?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion, India\u2019s First Nuclear Fusion Startup Raises Pre-Seed Investment from Speciale Invest - analyticsindiamag.com",
+     "source": "analyticsindiamag.com",
+     "date": "2024-05-11",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaFRJOEpOb2xDVDEwbnozdUlPSUszOUJIeWxSZldWSlBBMEJFcENHTkxMUDJUVEo0Z0tPc3dHb3VfVVRfQWkwdzl3RkVpRjhZSlQzWHdEb2RhOTh6b1NjT09ya1hCektDYVU3ZkM3Ul9XM3pHc2hEbFYtLUtjQk1VV0dfdDBuQ3JibVh0bmRxanRuaXhndEpiNlBadGVnRzhPTm5DUlV4MUtiS083bmwwbk51VGk3VW1OWnU5YkJMN1NfUzMwZUJ1NnNwY0c0eUNkX3F3ZHpOVUsteEk?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Marut Drones, QubeHealth, Anubal Fusion raise early-stage funding - VCCircle",
+     "source": "VCCircle",
+     "date": "2024-11-05",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWpqQnh3RVFISy1YR2ZMUUtxMkJTaTlLZTlpalZ6Rm1ibGd3Qlp4eTVFTkFSUm1PNFFwZjFDbWdPbWVfZ0xrTkNaZ3NWTTBpVnNTcEFZeGRaOWRaaWxwWjVfejVmYkpqVXplOEhZVWNnejRuNzZENjgtOTVmM2ozRUgycjk0ZHAya2FGeG04YjXSAZgBQVVfeXFMUFlCS2ZHR3lyRUF4YmFuZTU5cWE4bG5xRlhtQVFvZHZHaWlhS1FvbHprOUV6bW1vTURUaFhpYUo4UFFOaDYxTkJzUHVCR0d3Rmt2UE5aXzZscFVaZWg0VkNld2V0S2M1UmVTLXo4Wmhac0w3R2Y3Uk9RdzBkMUVyUURTa04wcTBlZDh3bDQ4NzZIWXIySVVZNkM?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Anubal Fusion secures pre-seed funding from Speciale Invest - MarcaMoney",
+     "source": "MarcaMoney",
+     "date": "2024-11-06",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTMyd1p5dUxIMjlNbkxWaXcxa05DbWhzc216RUxNWTQ1QkhvYkViak0wRG1SUC1mbzVkVXBWVXRSd3NkN2xlU0U4T25uMi1iX1QwcnFjWFZKZDJhdjkzN3RPOU5iTUVUcjB0ZFBNbkJuN21jbDdFR0JLVU1uMUkzcEdLc2pqMlhVSV8wa2YxNHY?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    },
+    {
+     "title": "Laser Fusion Startup Anubal Fusion Raises Rs 25 Cr Led By Rainmatter - Bharat Fast",
+     "source": "Bharat Fast",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORnhxYnF0ZzBFd3REVnBocUF4V1Z2NlVnaTBnMWFwME45bVdHZWhxRnNLWnJnTmJ2YzE5MEVRMU1PbXFXT0dVSFJVOUFZbEh2QjNsdnNEWnBEUnozQ0EwU25Wa3hsQ2FTRG8tMFFMWjE3UUF6UnFkNU96V2JTTmdTSFZEU0xUTUJUc3ZrYVFEbFpKUQ?oc=5",
+     "tier": 2,
+     "kind": "funding"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-12-03"
+   },
+   "provenance": "collected",
+   "jobs_board": null
+  },
   "qua": {
    "jobs": [],
    "posts": [],
@@ -4803,46 +4965,6 @@
    "product": {},
    "website": null,
    "news": [
-    {
-     "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV - YourStory.com",
-     "source": "YourStory.com",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmk1dlJEc1c1YXJ2WG10SUw0aHcxWFhES1EtR2QxZnpOMGxjV2c1SDFrdVYzLW9lcFNoQVR5REtIZV9uZnlsN2xua1o4LVg3WWJkVzllYVhld2FwNEJSSjlqUTdaSUZnaFJnTkIySGVxdDBEYkdOYnRCelhZbTExc0JpcVpfT1doQ1pZd0hUWFg3ODBLRW5ycQ?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Astrobase Space Technologies raises $75 million in Series A funding - Business Standard",
-     "source": "Business Standard",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Astrobase Space Technologies Raises $75 Mn In Series A Funding - bwdisrupt",
-     "source": "bwdisrupt",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVFqUl83N2FRaG9kaVFwdXhmdUVHREJKeEd2QWhWM2ZteGFlQXA5Wm4teXdCbW5nU2Q2Ui1ZSTVlMFBORjZtUUZDTXBmbDMwaURycUJVUmZiU2Q4VmhrRlljNG0zWDNnNHRteXBaR1RSdVphaWl6eU5YVmhydHY1QXNFM0xJbU5jYk9RNi1MWWJ4cVZVbkl6OE9QQXpuanRFbnZIbw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Astrobase Space Technologies Raises $75 Mn In Series A - BW Businessworld",
-     "source": "BW Businessworld",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmVXU01FVTZWZnV6RVUyWTFIelRVUmNFcjF5d09RRmUzdTl4ZnlueUxlOXlwUHppejdMTWxSNHRDZDB1VFpVQWx3dkd0aFoweGZZY0Y4LVhic3BOenpfU3IxaDBtM0tIUGhHRGRXUXFvMDZHcmZJT2JzMEdyVUdNTFJ3QnBmT2hDWlcwc3BYZ2tMR0RsXzV5YzBtZW5zQQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Astrobase Space Technologies Unveils India\u2019s First FFSC Methalox Engine Friday - Tech Times",
-     "source": "Tech Times",
-     "date": "2026-08-05",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2ZwU2tTejl2Nmljb0phV3NCR1E2ZHlncGhjdi1KNFlYMTZBOXUwRVBrUHEyS3ZUeWFDRzFWZW5yc3A5TkEtNXNLQ0d5eGpkQ2V6aHhvM0JKelU3djl3VGZrbHQ4Vi16OG9NcERkZHFWaFA2UGhyQjJnWVg4RnFkTjhocmlHaTBmX1ZYRE1jb3ZYdnhDTkRlZlFfZldBSUxzRklCV2x4dTV0QzJyZVBMTDJ2cXY4dHBlUzFlTXF2dGtpRHRnNmFBTVB0OTI?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
     {
      "date": "2026-12-01",
      "title": "Astrobase raises $75 mn series A funding led by Peak XV - ET Entrepreneur",
@@ -4934,368 +5056,6 @@
      "source": "Entrackr",
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2NHZGktcTZtSGFHN3NzVXhFN20yMHpXY1AxWlRBSEVnS3BJZFQxLThLNm1kVVI0cjVvM2lvWkRMSk0wMi14TlNJTTJXNmJDSWlsdDJaQWx6SGhwMWx1cldPa1h3MS1FSGFpbWNTYlcwRnFyV19IYTBoczlOTGlPWTZ2eHhyb3NmZExrWEMzZEFvZ2l4X3fSAZYBQVVfeXFMT0tjR2RpLXE2bUhhRzdzc1V4RTdtMjB6V2NQMVpUQUhFZ0twSWRUMS04SzZtZFVSNHI1bzNpb1pETEpNMDIteE5TSU0yVzZiQ0lpbHQyWkFsekhocDFsdXJXT2tYdzEtRUhhaW1jU2JXMEZxcldfSGEwaHM5TkxpT1k2dnh4cm9zZmRMa1hDM2RBb2dpeF93?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    }
-   ],
-   "funding": {
-    "last_round_date": "2026-12-01"
-   },
-   "provenance": "collected",
-   "jobs_board": null
-  },
-  "neuralgarage": {
-   "jobs": [],
-   "posts": [],
-   "github": null,
-   "product": {},
-   "website": null,
-   "news": [
-    {
-     "title": "NeuralGarage raises $3 mn in series A round led by Navam Capital, Exfinity Ventures - ET Entrepreneur",
-     "source": "ET Entrepreneur",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlhUcjIwbHNHU0ZYd2VLTEpOZTU0c1FxQWFaQzNmNG5wTzhRS0ZlaXZpNjFVMWs3MTRjWjZiVjVCdEpsWUhlSllpbmYwb2UxTnVqRTVTR1dSUlVmZlBFaDhxSjBHWkJwYXY0a2dCZEF4RWswZ2VEbmNMSkpHd2NHUnR5cEVxVWpiMXN2ZXU0aUl5aldwUlBWVTZvVXo1MzVkTC1FQmNzQUVPQVk0dGZlVlNvVmw5ajJjUUkzV3FfV1VWUm1mcGR6WlJReFNHUmdNUTN5c2dwYVNDX3c3OHgxaXVnelRuSHZvU0HSAe8BQVVfeXFMUDBuRVAzcDFkb1loeEVwSEptWmhqYjlMVFoyNkpHa3VLUmxOcmhfM1kzeWIxOTR4Q1FsNlo3S3NrLWxtWlY2WXN5SEtPcm9rNVlNbTBISmprM1RWRktPYU5aWEczNk1pakRYb0dEQWRlX3ByR2l4NTRteG00ZFQ4YnNsTHBhVEItR0JSdWxKRE1fREFrRHhtejUyM2JFVzhUeGdPOXoxSlYycHZzM196bVROVGlITUFyVVp1aUVBNDBNQi1DdUVHQWg3Z0x6VzFXZ1Z1TU90bFdwTnAxTl85UFRkTjZ5N3lwX0VnUzIwNjQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "AI startup NeuralGarage raises $3 million led by Navam Capital - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbThtS0dPcEE3Y2tlV2lETkVfd2tGbW5fN18wZ0h6Sm5YYzNFRXZlN2VBY3hKNDhyR2JZYzV2MzdldEg2OWZGSXNJR0YwVzVDdTVvZUo1b0hJUDVlVUR3OW5GN2VMYmx6UGRCcnY0by03U3NpVWMySHBwRmpEb3QxY1h0Yjg1N2RZcHJKMDQxUFNEMWRDSGpfVHVkSDJwMnROcS1weHladU9USXNlUURHeDRZNHk5MUoxeE9STzgwT2JRaW9VQy130gHMAUFVX3lxTFBtWDdGUFZaaHhUQ3phbFBkOUc3aE1Yd2c3c1JocnFRbkNHTVBZSkktbzhKWExqcVpwMExEVF9XZzU1elJIT1BhLVJ1N1d0dk5memdBZ202aC1iTC1vRmVURzJtUExoT2ktd3RoTVdJUHloTHlGMjRmRzZxMmhqREZ1S1BXZ3Ffendhd01VQVpxVkxMMEMwT0ZqUXFKcFAzUy1BYWVzQ3BodnJyeU94ZlBTVmZUUVdXVTBiOTJfemJ1Z2VzYjRYaE5EbHgwQw?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "NeuralGarage raises $3 million to take its AI lip-sync and expression-editing models to US studios - Indian Startup News",
-     "source": "Indian Startup News",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUVNoYm54a1V2SVZvbHFOY0NVTzFicGU4eFRRQTc1b3V6dnRFNHZzaWdoZUxGVV9GOFJnQXpBbDdmRXZyN2I3bzBsdmxWcGYwUUFSbXdXN3VuYkd2YjE5dzEyV1dpQV9IN2RXTjdhVkNWY091MTNKb3ZWazkyNGRkeVFmU1lkLVhsUm5WYm9POE1kUmpmTk91ck9mYTEwUnVzZ0hoaXJPTmJ2dmJESzAwbGRKVGhpUnBGLVJtVVJrSGtJN2FVR0FnZUpvWHdDQ1FrcFlYNHVYbDl6dVpv0gHcAUFVX3lxTE9RU2hibnhrVXZJVm9scU5jQ1VPMWJwZTh4VFFBNzVvdXp2dEU0dnNpZ2hlTEZVX0Y4UmdBekFsN2ZFdnI3YjdvMGx2bFZwZjBRQVJtd1c3dW5iR3ZiMTl3MTJXV2lBX0g3ZFdON2FWQ1ZjT3UxM0pvdlZrOTI0ZGR5UWZTWWQtWGxSblZib084TWRSamZOT3VyT2ZhMTBSdXNnSGhpck9OYnZ2YkRLMDBsZEpUaGlScEYtUm1VUmtIa0k3YVVHQWdlSm9Yd0NDUWtwWVg0dVhsOXp1Wm8?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "EzStays, QUA, Away AI, NeuralGarage, Ambak secure early-stage funding - VCCircle",
-     "source": "VCCircle",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZlJ6c2FiTG5mb3NTd0Z3ZjFtY3lYeW5kWUhMdmZGNl9rb1pnRWhlVGxWYllwRklvT0V0U3FEZjQ5UlQ4WU1lbDZIVTlFMVdmQmlTb1FobFk1T0ZYTWdOd1lnZ05xYlhUbVJmVDRzWTA4RnNpUjQ1N1ZURFJncm1TWnFWbWFvNnh4c0docU9WZjhVQk3SAZsBQVVfeXFMTnVQQm9sVjFKNmJFSG0yMldJZXVhcDhZOXdwMFJwdkxVclFiNm12ZUpaWmlYYVh0eE9sLUh3MGlRQkduaVhwRWo4TFQtRWUzREgzczJDVFItR0Rpb2V2T2x0NDBPdGV5UUFKNzdaeGFHYmpsZ0laTGlWT214RnlIRjV4LVd6Q0xWYjR0OHBrejNoNFl0X3ppem0tZGc?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "NeuralGarage Raises $3 Mn in Series A Funding to Expand AI Video Models Across Global Studios - Indian Startup Times",
-     "source": "Indian Startup Times",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWRLelBmMlE0TmlqSm5ZS09sX0o4aHdudThpTHJUXzhpbnBQdG95Tjl5LXp2YzR0V0E2SGY4bEdTcFRydWpPVjB3RWZaeUk3dVRiNG00LUVVbG83R1pPUDBSdU1NZWlKYy1nY25hWTN1LVQtN0lXWmJoOVRHaFUyeXRJUFZTTFdTd1VyUUdPRVlWLVpvOEt0NUJZdXdFVWhhalhnczFVRG9vVEdPc0lyLWRGczZvd2xTbnJmVXRpa3g1ZHdLUFYzXzI1N3BzZw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital - ET Entrepreneur",
-     "source": "ET Entrepreneur",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Navam Capital leads $3 Mn Series A round in NeuralGarage - Entrackr",
-     "source": "Entrackr",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaTNUWFQxMU03NnplQTNxb1p5enBmbWFzaVQ3anM5TTAtUEFhOER4MDFxX21fLTlBRU9rVzZtRG9aRk1TcHJmNElzUXdOYWNJMnNyNU9BakxjWVRISFNfRk9IQUVlR1Bibnp0YkxqTHZvX0xwQlVWMVh2NVZ3Y3RDM2pvZWdOc0Jpb1dkMmI2YmVlV2J6LVo0WS1R0gGaAUFVX3lxTE1pM1RYVDExTTc2emVBM3FvWnl6cGZtYXNpVDdqczlNMC1QQWE4RHgwMXFfbV8tOUFFT2tXNm1Eb1pGTVNwcmY0SXNRd05hY0kyc3I1T0FqTGNZVEhIU19GT0hBRWVHUGJuenRiTGpMdm9fTHBCVVYxWHY1VndjdEMzam9lZ05zQmlvV2QyYjZiZWVXYnotWjRZLVE?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures - BW Disrupt",
-     "source": "BW Disrupt",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2c3LUxYNldBejdEOVd5WVM3dTVacUszaDlNX0xaMEF0U2VCQVo2QUtxRkJtVEVsRVg5d0RQZXI0T0laQWlRcjlBOUtVZ1hRVUNnLVBKRll4Y1I1NElmME9Cd1hBQmpDTC1VUkJIYXJqVlBHS0Rva1lCeUNMOUdoNHRoQUljbEpwZEFDOVFnNU1MSUlVZ1FDVERnWEpoa0h1OHQyUTA2eE15aHhKdFl2Q2Jmbml1c3JCRldOb2p4N3luUQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production - Analytics India Magazine",
-     "source": "Analytics India Magazine",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONG5jMDlWbHFOanFrUTBkQW1XUl9JTDE4VWczNjhHMVlUNWR0Yk1KVmxBSTllWTZpRjZtQmVsRU9uNlZYWUV3VmxZdWt1aV9DMVZ3MG9IS3R4RHRuZXdTbS0zQkJHMzJkMUVkdC1XMEpJenpLbkpSajlULTJxRHN6SzhGWjJudC1keHZVZF9FZkdCOHh2bjlOVFFmNmNZUkIxdFlQX1hNNG9EMHNBYU5Dazl2TDJfZXg5S3c?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "GenAI Startup NeuralGarage qualifies as SXSW Pitch 2025 finalist - MediaBrief",
-     "source": "MediaBrief",
-     "date": "2025-01-22",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkRBdzZVbFk1bjJZVXB5YnB4TEl0bVpndTBmQnM0MzRwRS1LU1dKMVYxQWVIeGNGenBramVndmFHcUliOEdSZkhKMTZEUmE4eFBfR3UyS2I0VW83VHA3d1RUWFJuSy1UZ01vQWtpM3p3eDJhZlVkRlFiUmNjOGVuSk1FRGo2clU3azNsdERuTEhMQQ?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Start-up NeuralGarage raises $1.45 million in seed round - The Hindu",
-     "source": "The Hindu",
-     "date": "2022-11-17",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0daNGg0LVIzMG9ENks2MDdMcFlQLU9fbGdwb2dtNEw1c3c1aTRSRE1jUXBWMGlLcFNCY3BQZHB0SjVhemw2WXZZSFRFTFdRYmFFWVc1QmwtaEl3S3NDN2FybFJzUUsxVVo1NWFyQVRhWVVZUE9LZVBxakxyVGFKcy1FTVNaVXhSeFdlVldKbDNpUHRTSk16RnF5LVJ2aW9YXzkxbndlSi1oSnFCaUHSAbQBQVVfeXFMT3ljQnN5dUprVk1fc2ZjYVhaY1BjODl1Z1lCYWZMWHRKODJ6UG9TRWVzcG1sSjdwUmJtNjRzTXRVQlU1TFd6emY1WFhyY3djVS1QNTlJNThGZDI0YWFVcmFuRkxndVVjemhzMWU4N0QwU2RVRXU2elpFZC1NdmJqOVl3aEw2ZUJNNy1UVzRlQlBETGRUVzFiVnpwaVN4SHNSZWZkTTFrTV9qaURlMU1MWlZWNlFf?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Deep tech start-up NeuralGarage raises $1.45 million in seed funding round - BMI",
-     "source": "BMI",
-     "date": "2022-11-18",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZC1HQ3lNS00zVWp4ZFY2TXhsSFdLV2Npc0g5QV9fd3lTbk51dG80RUJtd1BzWnBCUmJENExoaVR1UTk1OEhOd01UeHRFQTk1VnlzRHVPcUZXTk9VMXN2dks4VlNlVVdTWFcwTnI3YmdKR2lLakMxcUF1N1FtRjlFZXFacW4wT0lkNXVlamgzaW9rYkY5RjhYNm5uak9KRWZUdTk5Qm9nVnExd9IBqgFBVV95cUxQZC1HQ3lNS00zVWp4ZFY2TXhsSFdLV2Npc0g5QV9fd3lTbk51dG80RUJtd1BzWnBCUmJENExoaVR1UTk1OEhOd01UeHRFQTk1VnlzRHVPcUZXTk9VMXN2dks4VlNlVVdTWFcwTnI3YmdKR2lLakMxcUF1N1FtRjlFZXFacW4wT0lkNXVlamgzaW9rYkY5RjhYNm5uak9KRWZUdTk5Qm9nVnExdw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "NeuralGarage Raises $3 Million in Series A Funding - Passionate In Marketing",
-     "source": "Passionate In Marketing",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOGNfRW9kUmxWQldFWmRtOWg5RkdVVmlBeVNUSWE5eUpORWNfODN2OW5yWmtZRmV1eHFPb2EzMHJEeFB1YVVKYTRCa2VKSjdoYnNuc2puT1ZXeGtKcE9VMlFXQ1lIX1JDNmxXWFVYWHRtRl9OQlRoYVk1THVuWHZlX2J1UmZBVHRObE1tcTByVkp0dWpxbEM4aHdFeUZmQmtiNGNMMU9NTkwwUHVZQ3RxYTVjdUNCcUJvdGZaa0ZDS05Dd1JPaG5YU1h1UGRrdGxkajhldjNlMDVhNjRkUnU3TlhYVUxZV3FnRmJNMXJFbXYtVHZyWFVKc2JBTlZoZ2dSenlrc2xXNHQxaTg?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "How NeuralGarage leveraging Generative AI to make dubbed movies feel authentic - Indian Startup News",
-     "source": "Indian Startup News",
-     "date": "2023-12-15",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkxXcVVzaVkxU1pIeGE2QTFrSmRZRFNvcGNQdGZfLWpHc0lxai1DcGFiR3lZUkQwdFVtc3k2NGdYTkZrYlVTa01EQS1KTExxVmZQaUZjMHVaWnhXblg4VTZMN3kyb2pPOUlCem90aHdINEJ2Q3gwbC12ZWI5Q0dGQmxpN3h0bEFZUDdXT01mckN3eUpuX3lyV3l5MjVGQ0FSWElfSkJLdldGVmZ6bm05OWxmREEwTXBBUHJIM0hLYXNEZ9IBwgFBVV95cUxPSkxXcVVzaVkxU1pIeGE2QTFrSmRZRFNvcGNQdGZfLWpHc0lxai1DcGFiR3lZUkQwdFVtc3k2NGdYTkZrYlVTa01EQS1KTExxVmZQaUZjMHVaWnhXblg4VTZMN3kyb2pPOUlCem90aHdINEJ2Q3gwbC12ZWI5Q0dGQmxpN3h0bEFZUDdXT01mckN3eUpuX3lyV3l5MjVGQ0FSWElfSkJLdldGVmZ6bm05OWxmREEwTXBBUHJIM0hLYXNEZw?oc=5",
-     "tier": 2,
-     "kind": "other"
-    }
-   ],
-   "funding": {
-    "last_round_date": "2026-12-01"
-   },
-   "provenance": "collected",
-   "jobs_board": null
-  },
-  "ambak": {
-   "jobs": [],
-   "posts": [],
-   "github": null,
-   "product": {},
-   "website": null,
-   "news": [
-    {
-     "title": "India: Home loan startup Ambak raises $15m funding led by Z47, Quona - DealStreetAsia",
-     "source": "DealStreetAsia",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zNjhtYVZwNUxId3dyR2Q4Ukg1UHhVVTdTNzBVSkJCNzZ2YlB4Y1NqYkVxb2d0WkN4UzVpNDVjREdZZGNXdGtTNW5DZWJIcVA5dExFdUlRS1RGOFZOQ0Z4V3F4S1Z3b1lUODRaMGpB?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Home-loan startup Ambak raises $15M to expand beyond mortgages - Dealroom",
-     "source": "Dealroom",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQzY2dTlqOU0wQUVlSWJkQmQzSXhYS3laTk40dWJVRXo1LWx4MkdiZlRPUm9tb0JGWDBFUXVpRXczRGVXVjFnelozdU9YLWFiQ21PUkNSNlU0WWsxMFBRckJHMjlMMGRfeGxiejhzYnYyTGhBcXRDTmlNTmhpTjVNcDVQQ3ZaZERnaW15NkxCWmRXWFJPSURfYnhwYw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Ambak Raises $15 Mn In Funding Round Co-Led By Z47, Quona Capital - BW Disrupt",
-     "source": "BW Disrupt",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVhxSThZV2FaLTdhVE90VnQ2by1odFd4VmV2Q3E4SEM4c1lkSWJmdzVCblZmcTNHc3dSdXFRRmJIcVdHMHVYOUtaaDlNU3YxY2lmVFM2VUV6TTNuY1NzNWE2MWQ1eGdSOE9xVjd0UlpmMU0weElKMTZZajcteURkUG1meW42Mld3NGtQQnpRcjdzYWR6aEZ5dGl0R0pXS0xYTFBkcE1XOA?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Home loan distribution startup Ambak raises $15 million from Z47, Quona Capital, others - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORzh1SUlydnpDVUNwMTNVOE5vRUVKUEdsOEhta1NfeV9qbk9zekRBd3lhRWZKU0VnSGVGcEd6bWVTcFJJNTRVZktlM1NWOG1DMkpmSkxncmpJSl9fejlocENjRExWdmgzcFBUS2RSYUNwN05pdUxLMDlpTlZoMHpQQVhMeEZmUFF3M1RfMHktTVJ2VXZhQkZBWkEzZWNBcUxHenBzZTFrdElfSU9CY0QwVjRpRW9rUG9oOWtUbDIzMDFMbGNxb2NFVldDSnE3TmF1ZV9VX3VnMm40RGhsdzM2SmNZaHVoU2fSAewBQVVfeXFMUDBSRWdoZGlJS3JzMGowN0NndWJ6c1Awd2lRalZndENyWnRaa0VGZkpyN0RWUzg5bUkzUkUyZUdmM2RXM1BIc05LYTh5NGxVTm5jakd5RjJ1TS1VcHJsc0kwZzU3N1B3NlVOLTRDelUwZFdtel91alVoaUkzcXRRd0cyazItRy15Ung5d2lZR1M0YmEtYjlTVzNRY1RidklKNHZabVVrZXB0OWZkRmc0OVk4VmhyNFpRZm5VQmd2YUwtYmN6aUJYUEtPV1hhSndmUzc5WUFCUU9meUtaZ0pjeThkcXF1N1RxMVQxaHg?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "EzStays, QUA, Away AI, NeuralGarage, Ambak secure early-stage funding - VCCircle",
-     "source": "VCCircle",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZlJ6c2FiTG5mb3NTd0Z3ZjFtY3lYeW5kWUhMdmZGNl9rb1pnRWhlVGxWYllwRklvT0V0U3FEZjQ5UlQ4WU1lbDZIVTlFMVdmQmlTb1FobFk1T0ZYTWdOd1lnZ05xYlhUbVJmVDRzWTA4RnNpUjQ1N1ZURFJncm1TWnFWbWFvNnh4c0docU9WZjhVQk3SAZsBQVVfeXFMTnVQQm9sVjFKNmJFSG0yMldJZXVhcDhZOXdwMFJwdkxVclFiNm12ZUpaWmlYYVh0eE9sLUh3MGlRQkduaVhwRWo4TFQtRWUzREgzczJDVFItR0Rpb2V2T2x0NDBPdGV5UUFKNzdaeGFHYmpsZ0laTGlWT214RnlIRjV4LVd6Q0xWYjR0OHBrejNoNFl0X3ppem0tZGc?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital - YourStory.com",
-     "source": "YourStory.com",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlhMdW41ZTItVV9KLWtIWmdfVVN6dmlSdmowNEdacHU0cWFZb0Z3ckVkdkhWSHNobGRNT2NabTZiaHZubkpETFI4R08yVzMxU0NNOFNFblgwdkptLXcyZTZqajV2TXpkSjhrM18ydzRFYTFEb29XSzdiYVhSNkZsOFo3SWg3N3JiWEdOVUxrTDFpUnVyRzRFbUZGWmx6VTlu?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities - Inc42",
-     "source": "Inc42",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbUVUekotNXlBUjZZOURSNWE3T29KSVpLZjVHSVZRTXg5d1gxMkhlM3E4VjMtenJTeXVPQzVvd0dBbWFISGVERHZSZENLSXRkWjRsN0ZkeXFCQTVrcXlwTV9qa1MwQW1VeTNHMTFQV0FFaF9yZVFsVEotSFN5Uks0LUl1amxjcTVxWlA4TUs3aXR4eGlTMHdqVEhDckZxam5DMHBkakxXWDF1TGFmVXAzOGxCcFVqRDEyWVhlYTFyUktHUHhtMkY0UGtlc2RzTEZhU3MzMmVNRzJGXzBEYy1IZXpNVXhwWEJETV9yUVYtRXA1a1MwQ2EzT3BIZUxzVXg1NHpDN3ZxNnBDU3hpUTVnRDlWS2RBMmJBRVIweQ?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Exclusive: Ambak starts Series A round with Rs 69 Cr funding led by Peak XV and Z47 - Entrackr",
-     "source": "Entrackr",
-     "date": "2025-12-02",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVY0T2sxbWFhMC1tU1JOTmZidW05Zl90SjJtZkRQdE9TRG5EUVNVZTB4UXVYaEFsQTRvOVA3bWFlTzdtU0hKNTRvTVhwemIyUkktMGliZzdIVEpQZzFBZzRUNnFheVJEOTduLUhLSm1xSVBUVGRyZXctQkhHT19scXIzYVF0djBReHhfMVUyNjR6M0pKdDRNSXM1RUlfS183Mzk1QnJFT1hYNUkyQ1l4dGFMNkdBdDZaODRIYmdiTdIBvwFBVV95cUxNVVY0T2sxbWFhMC1tU1JOTmZidW05Zl90SjJtZkRQdE9TRG5EUVNVZTB4UXVYaEFsQTRvOVA3bWFlTzdtU0hKNTRvTVhwemIyUkktMGliZzdIVEpQZzFBZzRUNnFheVJEOTduLUhLSm1xSVBUVGRyZXctQkhHT19scXIzYVF0djBReHhfMVUyNjR6M0pKdDRNSXM1RUlfS183Mzk1QnJFT1hYNUkyQ1l4dGFMNkdBdDZaODRIYmdiTQ?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Ambak Raises USD 15 Mn in Series A Funding - Entrepreneur India",
-     "source": "Entrepreneur India",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmRHRTNidVZrWEtMRmliMm9PZmdscGJuTXlrcGVmUnpDM2lXSVRneUdzWTFwZVd2RUQ2YTBDVG85alNzWERHemxhdmNELXY0azRLRDJTaFMxZFpSUm9pOWxRbGlUTlhmN1hhUWo1OU0wQ2JSTXdVWk0xQl9WRy12ZDFPZnlhTFhUREtzTVk4MjRTcnlGN0NRWjVBaw?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Fintech startup Ambak raises $7 million led by Peak XV, to expand home loan marketplace - Moneycontrol.com",
-     "source": "Moneycontrol.com",
-     "date": "2025-01-28",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUlrRmRfYkJOem1DbjU4MWV5SjBFMnE0WTh1MDNKaktuOG03NHhpQXhPd2Vkb1phcmJWNGZ3Nl9ialUzZHpISUtiZVBnQ2ljUmw1d2hFZXl2NmJOeTdNNlhUdy1wajdCZGV0ZTl3U2l6SWRXUHVaRlJ2eUd2N3NJTVcyYXJRTV9VMm9XQnJpWjN4ZTFQb1ZnaGpLdkhCYWdEcFo2WWJCbEQyZmJYS2o2ek1Oang3dGZXSkJnM1h4LXhCNzR1cjNGbTR0YU1jNHhuTjMwaFFCanFYeUgtUXdoWXpmc1TSAeoBQVVfeXFMT2RZRUF1T0lhVXJQczVkLUJGMm9DS1Zic0pTRjZCTnlkZ3pUUm5JOHVkV0k5NTh2ZnlXUUcyX0F2YUxLUFVISFVGT0pleEMzNzZCZzBVZjJmVUlvQ0lvdmJkVDcwNXg0V3I3WDVpQ2JLSUt2ZzhmVFpURDR6OHdqbnNNVDJ6LUlkMnN6TUtCa1FuSE1iZ25vaE5fZmFDYjlldFNGcVJmMW1Pb0xObTM1YnlUalBCVk84UWxsV3RyMGZhalZGME5aeW5iOE5tT2lyNXY1eTM4RVNuVkJXay12LVhpUVBtQWswb3VB?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Fintech firm Ambak raises $7 million in seed and pre-series A round - Business Standard",
-     "source": "Business Standard",
-     "date": "2025-01-28",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZWh5NVBfRVZqY1JZV3ZtN3h1bXYyYndyUmFDeDF6QWl0OGcxMW1oN09HSmxNaEZaVFdoQktBbEJtQVZubklFQ29rM3lrVi1yQ0hCQjJIa0RiY1RHa3V0UUh4WWFiQXNoRy1fVlhMQVpBMEJjXzREcFZBV2Fycnh4eVdBWk5WWG14ZnZmejFNVmtKMzg5Tm5VMm9SbW90b0d5RnFubFhGNGowV1R0MTJFUlVnb3lsVHFVV1lBaG1QQS0tMUEyN3Jfa2JNbHRya05OelNxQWFRMNIB3AFBVV95cUxNLXpDX29sLU9kTmttNWs5T3NPT2pTb1ZKTDNyVl9hdmlvV3JtLUljVHhPWEoyWHhndm9DNld6TWo3d3dhRFlmby1ZUzd3blRsLS1HSEduTFpJeWZCekdkSlhYMTcwTW1CWDdGdjRpVHRhcVdfWkgyNUY5SlZrNXl4M0FnQ0U3cWZGOUtyVlEtMko1LWE4eWJ6QVNVQ2xiQ2RSMnpLb3NZcFVrYmhhQ19JRHRZQUpJZlpyMTVuY3JibFBoendqVHgzekljSTJqM0cxWGxJQ29qc2NqSEgz?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Ambak, a fintech marketplace for home loans, raises $7 million from investors - Indian Startup News",
-     "source": "Indian Startup News",
-     "date": "2025-01-28",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWhHcGIxUzZXX0M0S3hDb1hFREtVSXpaSzlSUDlaZWNMTGxJVjZpaGZXX053UF9wb3NSMFRwbTZsUVY1NE1RR2s1VHB1M1ZKRVY1OVprdzFqdGdDSklYTHBCWGxWd1ZKVmEzUklzQktoVTN2SWI4YU1NSXRYZWRIc2xCUnpVbjIyUHlnRnJ3ZDJZeUwtWmJhV29YMU4zQjJ3NmhPbm5OZTJuczdHTTI0Y1RvYzl5bk5Lalo0WU02TjlRQdIBwgFBVV95cUxPSWhHcGIxUzZXX0M0S3hDb1hFREtVSXpaSzlSUDlaZWNMTGxJVjZpaGZXX053UF9wb3NSMFRwbTZsUVY1NE1RR2s1VHB1M1ZKRVY1OVprdzFqdGdDSklYTHBCWGxWd1ZKVmEzUklzQktoVTN2SWI4YU1NSXRYZWRIc2xCUnpVbjIyUHlnRnJ3ZDJZeUwtWmJhV29YMU4zQjJ3NmhPbm5OZTJuczdHTTI0Y1RvYzl5bk5Lalo0WU02TjlRQQ?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Home loan startup Ambak raises $7 Mn led by Peak XV - Entrackr",
-     "source": "Entrackr",
-     "date": "2025-01-28",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTEzdjNXcXIyR3NkRmhXYTZsdzYtRDQ5dGpJbjNIZ2pPY00wSVlPRDhPTTJTT0R6WTJOUHpSLUZZcGF6ZFZFWVd2bjJfRmFHSjJyQ0hpU3RmVEhYSlhNQ0hrZ2hUMXctMWp2cThVLUNCOHViRDdfM29qNlZZdlJieE1fd1VoaHc1bHpaanRjRGNOd9IBkgFBVV95cUxNZTEzdjNXcXIyR3NkRmhXYTZsdzYtRDQ5dGpJbjNIZ2pPY00wSVlPRDhPTTJTT0R6WTJOUHpSLUZZcGF6ZFZFWVd2bjJfRmFHSjJyQ0hpU3RmVEhYSlhNQ0hrZ2hUMXctMWp2cThVLUNCOHViRDdfM29qNlZZdlJieE1fd1VoaHc1bHpaanRjRGNOdw?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    },
-    {
-     "title": "Fintech startup Ambak raises $7 million in round led by Peak XV\u2019s Surge - The Economic Times",
-     "source": "The Economic Times",
-     "date": "2025-01-28",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmlKOE1IR0E0X0xtMzRQR2t3VzUzUlY3RVhGbXNBWVZBWTlEeUxfMVAyMlRrSWc5OExCbTFGOXk1cV9oX3RZdnFBWmRKYmJzNksyTnAxYnlDVFYwa3ZxbGpBQjgyaXltSnhUenhJQVFvUzl1R09kbE9ZNm1oYUhSaUUwc1NNbHhQbFFVLTVDYTAwZnFQazdaWlZQNHBhRXd4WmRNM2xfaTNTcnFNdkU5YXNOVUpuclFtUjQ1Z09TQ2x2ajVpck9Fb3RzWmFZem9Md1HSAdcBQVVfeXFMTU5HYmR3LWZuYzFwWUYtUWwtTWwxRW1yM1BRaENDYzhiQTBja1VKLUJYVVhDVVpSdkMxTjJvbWJNdE5lRGZ4T3VKNzU2Q0ZfUWhzd00zem1saklrMU1OOHo2cTRMcjZ2ZjNRWU9waEU2MkhqRWg2X2sxbVVYZXVDWlhGNlhqVERtUVpiZl9paWxJT2lORV9WZ2g3V1ZlWnRuVkRVOWlmanEySDZIU2hIelc2SUEtb0lPX2VQNVpxZTZ1X0pLSEo4WWNub2N4S29BUm85S3paRGs?oc=5",
-     "tier": 1,
-     "kind": "funding"
-    }
-   ],
-   "funding": {
-    "last_round_date": "2026-12-01"
-   },
-   "provenance": "collected",
-   "jobs_board": null
-  },
-  "shalimar-paints": {
-   "jobs": [],
-   "posts": [],
-   "github": null,
-   "product": {},
-   "website": null,
-   "news": [
-    {
-     "title": "Shalimar Paints Launches Hero Titan X16, Zero Damp Titan X16 - Realty Plus Magazine",
-     "source": "Realty Plus Magazine",
-     "date": "2026-09-22",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObWtZMEg3VkhvdE5UTXZkSmFIb3d1QzY5djQwVEltdlluR1BpeldFN1l6LWdVQTVuaTZSdWRqcFBnT19FclNoZjlTQVQ5WDVXM0JDaWFfNi0wZkFaSHFRdjI5c0pvV1plYVozcEZZQUlXYm05MzJaSnI5WjRWNzVtRi1STGoyUWNxNmFndF91UU5ZbXNIdEtjaFBuZFNVSUFLVUdGNXp3WlF5R0o2YW11SA?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints launches premium Xtra Tough Hi-Sheen - Construction World",
-     "source": "Construction World",
-     "date": "2026-07-14",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclVZNDRfN2xuN0FiT19CTVlOM3I5U1FzWlRnbHdBX013VGQyb293QzZKV1MzX0liQWdPUGpaNGNrNmRwZFcxRENELUVpNWhiaTVLeDZmZFl6RUtST2R4eXhpOFhxQkszQmRSaGJ1NXdseVloUFhmWkw1ZkowcUU4cFdRdS16QThwRExhVjFHcWRNSnJFeXBVdFd1M3R1RGNTd1ZaRWFOLXhtR1Vpa3NEd1VUbkJqQnhUY1ZTMkxfaw?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints Raises the Bar on Exterior Protection with Hero Titan X16 and Zero Damp Titan X16 - Passionate In Marketing",
-     "source": "Passionate In Marketing",
-     "date": "2026-09-21",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEV3UkpoZ014bUdGZWZGclRqLU84QkxpQWJJTTR5d2hQRkFIRW1HMTNwVGVEeHN1XzE1bmthRHpkWWlrcElCZ3dLaEhOOVI0RWhSWGtkampkVGI0NDg5ZEJlVFc3Y1FjVFpHOE1ORFJDNU5HMWRzdHhCU3FNdVFtNUpfazRHU3JuZzJqUXUxQkFJNFlUUk5YdVFvYUEtNF9FNUtTZWYtLTRZZ1J5cEpBQlBvcmRscnlVdUhfSzVtdEtqLXNPM0tRS0pkV1lOaXF1bnc?oc=5",
-     "tier": 2,
-     "kind": "funding"
-    },
-    {
-     "title": "Shalimar Paints Launches Prastavana for Painter Wellbeing - The CSR Universe",
-     "source": "The CSR Universe",
-     "date": "2026-10-22",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWY1WGhUSDMtU1ZYRkdrbHpWTmdpWWliWmFabVFlSVlwS2IteVoxVi1CQ2FCeVJBZDZuZjg5TkQyaWVDMEtpaHhfMjVrU3g0MFpMU2Y1Wm9pYmxxel81dXN2TnlNaUtwdnpHMmhGbm5fbVhBMi1DcFNPRjNkdkVLdGlGWThRcnc0LVk5SXFmU1EwZHZPcWtBVg?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints strengthens retail portfolio, eyes residential and commercial projects - ET Retail",
-     "source": "ET Retail",
-     "date": "2025-09-22",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORnVrc0doMTFaaFhiNzVGOUVyOV83YTdJN3RKMUpMQkwzZUR5b1ZyQk1fY0p4TE5JUnpWX2dfTVpadGNxd3VGLXlBbkt0bUFuZ3RnR0c0RGZSUnRrMU9UUmtXRW15Q0R3UjBJRUVJM1hITVRTSmp6M0FMaUlhSVpQZmhHVkR4TXcyaHdsT2tqNkFUakxNOTZrZHh0UEdqLUNsSVU0SGVoRnZ5eXVacTBiTXlQVUh4N0RQUU5kc2RUQkxHTXh1dUZMRmtfTEpNR19WT2Fmd3BrTmZHRFNSdXNscFNPV2RJeXJReHNneTQ0Ul9CWFp0emfSAfsBQVVfeXFMTlBXUEJGRHNyS1JoRlIxM3RTdHF4SDhtS3lvMXMwZFYza2lQRnJ2cm5taDJhSDkzUjlUYXhEMXJyeGIzZGpRTS1NMkVQb21hTDdvME9kZTNwM1h2MUlpYVJ6ZUJCRTR2MW5qMGpfVEdOdlRzY1FPVzBSQ05ibnVDZXdMMmV2YnJZU2ZLcF9XVnJnUnZ4QjJMVldxSXN1VWRTV3pYNnBKODczVG1ydGJxVEIyODk1andBdmtKWFowS2NlZVBzTFNMV3RRQWwxRFh5aFBXdGNuRTl0MVh6dmNnbjFXY0I3cnYxdms2cmdhZTJ5TjFYaXZ0MV9NRnM?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Shalimar Paints steps up its game with Hero Floor Shield launch - Indian Television Dot Com",
-     "source": "Indian Television Dot Com",
-     "date": "2025-10-16",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGYwNDFJUTdVN0Zra2JOUzZ1Y1phaDZMcnhWYlRTTXdaNkJCSlJ4d2VjLXU5Mk9WNUJ2Vmt6Q2VlbXEwWVFpTUtBakpmZVdhSDNpa2dud05GMHdOcmVjS0t2Z0lmaXdtTkJnUHg0dllfdklmeXo1SUZ0andKbjVVR2VwdEtwZGZiRVd3TmlDeUlKZUQxNTB2Vm1pS3Vpd3c4MmxmOEtBUQ?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints' new campaign looks at weddings through home walls - afaqs!",
-     "source": "afaqs!",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUTA5Nktrc0V5OUFpdTNRWkFDZ1doOUFPQXpHcDZQZVNmR0txYkVBcFo5dGlET1lvdHV2ajZvODlXT1hTb052NElpdzB3cmtaWVdWVE95M2xHSmhNVzJTQmhzTDg1anFQcW9LbmFwci12S2dHS1NrSVVYYTI4Y2RyU2FpTGpmWWEzdklfSTdkVld6OC1UY3c3U0tTNDRfQjlCSnFvcnc2cEd5eURHUFk4VFdGUQ?oc=5",
-     "tier": 2,
-     "kind": "other"
-    },
-    {
-     "title": "Shalimar Paints Launches New Durable Luxury Interior and Exterior Range - Construction World",
-     "source": "Construction World",
-     "date": "2025-11-27",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHRralcwdUpWN3VhSklFZnQwVzRHTm1fd1lWUEF2eUV1X2h2b1pvbjdqLXJlN0plYS13ekZnVDkwcjdWVXA4WVVQYk01YkVjNnZXRlpOVnlzZEtvVHpnNk1FR0RyUVo2YVZYX3NjSHZiUVZubVRfZ0xPdC1RMTdWbnlrRTdEblRWdnh0cjlOWXBwQmtxUHdQakc3ZUhMWWdzMDQ0LWVnOFNpU0VxRTAzbnI0cnNZaTF5M3NBbzJKeUQtejZ1bzVOb09ZeDRSZw?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints launches new products for modern homes - Manufacturing Today India",
-     "source": "Manufacturing Today India",
-     "date": "2025-09-22",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iOHVlMjRxUzB6THNoaWFIZEFsMzJjd3FTWm0yOGZZRVBXZGpGbDJQcjdGdTBHaklQeUNHSlhIY1RmTnFHTTRFTDRTQjJBU3VtUndGVHdmcnJzQW9PdlRtU3ptbFBoZVpEY3FiWjUwdEdkaklrUGE4?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "title": "Shalimar Paints appoints Davinder Dogra as CFO - cfo.economictimes.indiatimes.com",
-     "source": "cfo.economictimes.indiatimes.com",
-     "date": "2023-07-01",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaGRKRW4zZDRvUnM0bEJxeXNRbHBWa1VieHVRNmZOZ0dvMlh6QUlIdDQ3Nk94b016em5YR0pkQ1pTbzdjclpFSm9mR1BpU0EyNWU2dDd1TWI5Qi0wOVZBMnN5YzUtNmw3Umtxb3Y5YkRtN0xwQmF0ZFJTZ1BwOUlSbEpTdllkbVlqMG9aOXBXUmMxSTBrbWRDV2xyOTJNbF81ay1IMFJPRjUyVHQ0cTBwZ0M5TdIBuAFBVV95cUxPRUVjXzc0MjFRNWd1b3JGSWFDNVRuWkYzQmJxRDh2OVI4eEJiSktBcWZNbjF3cHM2SWNtbDJRbHJ5WDVZVllyM1licUFwVWxnRUNTV3lsVnlrcGNnVFBRd2NhT1hEMS1SWEFqay02UlR3UXVnd3JSQVE1UnRIZDBXWHdyT2Y3dlJXRHAwMWlQV2pGb00wTlc4ZDlFVS1JX3dnUFk4X0N2QlNoSmlfaEJtZjhEaWdoYWlQ?oc=5",
-     "tier": 1,
-     "kind": "hire"
-    },
-    {
-     "title": "Shalimar Paints has launched its latest campaign, \u2018Har Rang Khoobsurat\u2019 (HRK) - MediaNews4U",
-     "source": "MediaNews4U",
-     "date": "2019-07-20",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0xFOTF0OWNDS0V1T3ZydUxvNXViWDA2UTd1UUR1N3VWallXYVlLNktxY0JoX3JxUVR6bmMxWDFYNm01RjQxNm1CWkN6cDhpbTlCZTRKUzctTlN1b1J4Ukc0b0JRbzJPVTlHU3dUblRHYXlyWUNRa2NZay1vVzlDMGU1QXU0bGV6UG0zdFN4MWExQldkSVctTzZZWmxSdEdNTm5N?oc=5",
-     "tier": 2,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors - ET Retail",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNlBNRXozeGNqbFhGOGlBVHlJMU5DUXVKTmFTZ0dJcjkwejEyMEJKd0NESGtscGY2MzdfOEdhakZFUUo3U2MtVUtDU3BWMXEydGtGNndRYm1HbUd1RTZDUXpqSnR4eU12MUVhNHFhY1NON29PdXFvclZScF9valp2YTQxRGtXaGxpRm8xOHZKcWhIXy1FOWNPSnNhc0Vna3JQY1dkZnA0QUtFZWZHZkFFY3ozZHNaMnNhaGlCTlhBRDl6bzBZbG1xc0dMM2F2aGUxa2tuZVRLR09BUHJZSktQam9idnFxWm40Z3BKbDZrRU1kUjNfWnfSAfsBQVVfeXFMUG5xUkhjVU5GR3ZZRllxZ1hCWWItREhRUWJ2czhJcmR5MW01Q2VSTUY4SnV6TmtXYmhsLWhDem9zVlNuNjlXTzdmZVRLLXEzRFJOUWl0ZVJjd3plVWpGd0xXbVNwd1R1NEVGeVZqd3RIbmRsdE5wdEVUMmdVSU5mcmJGazlYODFkcmFsazBCN2pITGRHVW0wX1lTNEt3N1JiMW1RaHE5WkhrTERJTUdwNThZV0E1T2t2VzBQbEJDU0VmVEh0YUM0WHM3SjNRWVR4MWFQYmJpOEhZZXRCb2N3SWdBMFlLTHY3UWxVd1BvZ2Z3RkxucF80SHA4SGM?oc=5",
-     "source": "ET Retail",
      "tier": 1,
      "kind": "funding"
     }

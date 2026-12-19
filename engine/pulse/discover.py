@@ -78,7 +78,7 @@ def slug(name: str) -> str:
 
 
 EXCLUDE_TITLE = re.compile(
-    r"\bfund\b|\bvc closes|to (?:back|lead|invest in)\b|gdp|ipo\b|deal from|\bbank\b|\borders?\b|\bcontracts?\b|\bpartnership\b|\bmandate\b|\bapproval\b|\bshares?\b|\bstake\b|"
+    r"\bfund\b|\bvc closes|to (?:back|lead|invest in)\b|gdp|ipo\b|deal from|\bbank\b|\borders?\b|\bcontracts?\b|\bpartnership\b|\bmandate\b|\bapproval\b|\bshares?\b|\bstake\b|rights issue|\bqip\b|preferential|\bncds?\b|debentures?|warrants|\bpaints?\b|\bltd\b|"
     r"€|£|\b(european|thai|uk-based|us-based|singapore-based|dubai-based|indonesian|vietnamese)\b", re.I)
 EXCLUDE_NAME = re.compile(r"\b(ventures?|capital|vc|fund|partners|bank|holdings|group|air|airlines|limited|ltd)\b", re.I)
 LATE_ROUND = re.compile(r"series [c-e]", re.I)

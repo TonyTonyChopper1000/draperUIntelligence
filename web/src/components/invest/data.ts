@@ -22,7 +22,7 @@ export function investSummary() {
       { key: 'collect', title: 'Collect activity', value: c.jobs + c.posts + c.news, unit: 'signals', note: `${c.jobs} job postings · ${c.posts} posts · ${c.news} news articles` },
       { key: 'score', title: 'Pulse formula', value: PULSE.verdicts.length + LIVE.verdicts.length, unit: 'scored', note: 'hiring · social · shipping · momentum × integrity × freshness' },
       { key: 'flags', title: 'Red-flag checks', value: [...PULSE.verdicts, ...LIVE.verdicts].filter((v) => v.cons.some((x) => /full-time|contradict|late|ghost/i.test(x))).length, unit: 'flagged', note: 'founders, MCA filings, claims, ghost listings' },
-      { key: 'verdict', title: 'Verdicts', value: kbInvest.length, unit: 'invest-ready', note: `${liveTrack.length} more worth scoring` },
+      { key: 'verdict', title: 'Verdicts', value: kbInvest.length, unit: 'invest-ready', note: `${liveTrack.length} from the news scan need MCA checks` },
     ],
   }
 }

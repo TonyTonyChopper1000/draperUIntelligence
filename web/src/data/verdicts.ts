@@ -15,6 +15,11 @@ export interface Verdict {
   stage?: string | null; last_amount?: string | null; last_funding?: string | null
   sources?: { date: string; title: string; url: string; source: string }[]
   news_sample?: { date: string; title: string; url: string; kind: string }[]
+  fundamentals_coverage?: number | null
+  fundamentals_detail?: { key: string; name: string; weight: number; percentile: number | null; evidence: string | null; quote: string | null }[] | null
+  articles?: { date: string; title: string; url: string; source: string }[]
+  founders?: { name: string; role: string; fullTime: boolean | null; prior: string }[]
+  founded?: number | null; lead_investors?: string[]; revenue_cr?: number | null; customers?: number | null
 }
 export type PulseRun = { engine: string; as_of: string; provenance: string; formula: { pulse: string; investability: string }; verdicts: Verdict[] }
 export const PULSE = raw as unknown as PulseRun

@@ -75,3 +75,28 @@ export function LiveSources({ v }: { v: Verdict }) {
     </div>
   )
 }
+
+export function FundamentalsBars({ v }: { v: Verdict }) {
+  if (!v.fundamentals_detail) return null
+  const articles = v.articles ?? []
+  return (
+    <div className="fund-bars">
+      {v.fundamentals_detail.map((c) => (
+        <div className={`fb-row ${c.percentile === null ? 'is-empty' : ''}`} key={c.key}>
+          <span className="fb-name">{c.name}<small className="faint num"> {c.weight}%</small></span>
+          <span className="pb-track"><i style={{ width: `${c.percentile ?? 0}%` }} /></span>
+          <span className="num pb-val">{c.percentile ?? '—'}</span>
+          <span className="fb-ev">
+            {c.percentile === null
+              ? <span className="faint">{c.key === 'legal' ? 'Not scored: needs MCA status, filings and DPIIT recognition' : c.key === 'market' ? 'Not scored: no public market-size source per startup' : c.key === 'social' ? 'Not scored: needs LinkedIn or X post data' : 'Not scored: nothing found in public articles'}</span>
+              : <>{c.evidence}{c.quote && <q className="fb-quote">{c.quote}</q>}</>}
+          </span>
+        </div>
+      ))}
+      <p className="pb-mult muted">
+        <span>Scored from {articles.length ? `${articles.length} Inc42 article${articles.length === 1 ? '' : 's'}` : 'funding headlines only'} · coverage <b className="num">{Math.round((v.fundamentals_coverage ?? 0) * 100)}%</b></span>
+        <span>Thin evidence is pulled toward 50 until coverage reaches 60%</span>
+      </p>
+    </div>
+  )
+}

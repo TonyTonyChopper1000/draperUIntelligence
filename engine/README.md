@@ -52,6 +52,33 @@ What it can and cannot see:
 - **Mostly news.** Early Indian startups rarely use Greenhouse, Lever or Ashby (they hire on Naukri, LinkedIn, Wellfound, Keka), and LinkedIn and X posts need a licensed provider. Confidence is low (about 20%) until those sources are added, and a startup with little coverage gets **Watch: little public signal**, not Pass.
 - **Names are extracted automatically.** Check each startup's source headlines; an occasional non-Indian company or a misread name can slip through.
 
+## Fundamentals for the live scan
+
+`fundamentals` fills the plan's eight categories for real startups from public articles (Inc42's WordPress API returns full text) and the funding headlines:
+
+| Category | Weight | From | Scored as |
+|---|---|---|---|
+| Team | 20% | named founders and background markers next to them (ex-, former, IIT, IIM, serial founder) | percentile in cohort |
+| Traction | 20% | reported revenue (₹ Cr), customer or user counts, growth multiples | percentile |
+| Social | 15% | post data (LinkedIn or X via a provider) | percentile, usually not scored |
+| Momentum | 15% | latest round size, tier-1 investors, rounds reported | percentile |
+| Market | 10% | — | not scored: no defensible public source per startup |
+| Legal | 10% | `--mca mca.csv` (MCA status, filings on time, DPIIT) | absolute |
+| Product and IP | 5% | product live or launched, patents | percentile |
+| Fit | 5% | your thesis: sector, stage, round size | absolute |
+
+Rules, not a model, extract the facts, and each score keeps the sentence it came from. Guards: another company's founder ("Meesho cofounder X") and "the startup" sentences in articles not primarily about this startup are ignored. A category with no evidence is not scored, and thin evidence is pulled toward 50:
+
+```
+Fundamentals = 50 + (weighted mean of scored categories − 50) × min(1, coverage / 0.60)
+```
+
+Without legal data a startup cannot be Invest: it shows **Track: verify MCA** with the missing categories named. Fill `data/mca.template.csv` (from MCA21, Tofler or by hand) and pass it with `--mca`.
+
+```bash
+python3 -m pulse fundamentals --kb data/knowledge_base.live.json --out data/knowledge_base.live.json [--mca data/mca.csv]
+```
+
 ## Run
 
 ```bash

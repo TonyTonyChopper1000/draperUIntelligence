@@ -34,7 +34,9 @@ export default function InvestAnswer() {
                   <span className="num muted">({p.v.investability.toFixed(1)})</span>{i < shortlist.length - 1 ? ', ' : '. '}
                 </span>
               ))}
-              From this month's funding news, {nextUp.map((p) => p.v.name).join(', ')} look strongest, but I can't score their fundamentals until we add their DPIIT and MCA data.
+              {nextUp.length > 0
+                ? <>From this month's funding news, {nextUp.map((p) => p.v.name).join(' and ')} {nextUp.length === 1 ? 'has' : 'have'} the strongest fundamentals so far. Their legal checks (MCA status, filings, DPIIT) are still missing, so I'd verify those before a meeting.</>
+                : <>Nothing from this month's funding news clears the bar yet; most have too little public evidence.</>}
             </p>
             <div className="kg-wrap">
               <div className="kg-bar">

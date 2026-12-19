@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHead } from '../../components/bits'
-import { LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
+import { FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { LIVE, PULSE, type VerdictKey } from '../../data/verdicts'
 import KnowledgeGraph from '../../components/invest/KnowledgeGraph'
 import StartupDrawer from '../../components/invest/StartupDrawer'
@@ -31,7 +31,7 @@ export default function Verdicts() {
       <PageHead
         title="Verdicts"
         sub={isLive
-          ? <>{LIVE.verdicts.length} real startups funded in the last 45 days, found in public news and scored on public activity. Fundamentals need DPIIT and MCA data, so these are screening verdicts.</>
+          ? <>{LIVE.verdicts.length} real startups funded in the last 45 days, found in public news. Fundamentals are scored from public articles; legal and compliance still need MCA and DPIIT data, so none can reach Invest yet.</>
           : <>The knowledge base, scored on activity and weekly fundamentals. <b>Startups and activity here are sample data.</b></>}
       >
         <button className="btn" onClick={() => setShowFormula((s) => !s)} aria-expanded={showFormula}><Sigma /> The formula</button>
@@ -90,7 +90,7 @@ export default function Verdicts() {
                 <span className="num vr-rank">{v.rank}</span>
                 <span className="vr-name"><b>{v.name}</b><small>{[v.sector, v.city, isLive && v.stage, isLive && v.last_amount].filter(Boolean).join(' · ')}</small></span>
                 <VerdictTag v={v} />
-                <span className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">{isLive ? 'activity score' : 'investability'}</small></span>
+                <span className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">{v.fundamentals === null ? 'activity score' : 'investability'}</small></span>
                 <ScoreSplit v={v} />
                 <ChevronDown className="vr-chev" aria-hidden />
               </button>
@@ -100,6 +100,7 @@ export default function Verdicts() {
                     <div className="vr-inner">
                       {v.reason && <p className="vr-reason">{v.reason}</p>}
                       <ProsCons v={v} />
+                      {isLive && v.fundamentals_detail && <><h4 className="vr-sub">Fundamentals behind the score</h4><FundamentalsBars v={v} /></>}
                       {isLive && <LiveSources v={v} />}
                       <h4 className="vr-sub">Activity behind the Pulse score</h4>
                       <PulseBars v={v} />
