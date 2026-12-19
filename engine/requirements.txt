@@ -1,0 +1,4 @@
+# The formula, collectors and tests use only the standard library.
+# AI verdicts (`python -m pulse ai`) need:
+anthropic>=2.23
+pydantic>=2

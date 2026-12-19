@@ -1,0 +1,5269 @@
+{
+ "as_of": "2026-12-19",
+ "provenance": "SAMPLE: generated, not collected",
+ "startups": {
+  "kisanledger": {
+   "jobs": [
+    {
+     "title": "Android Engineer",
+     "department": "Engineering",
+     "posted": "2026-12-13",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Android Engineer",
+     "department": "Engineering",
+     "posted": "2026-11-02",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Associate PM",
+     "department": "Product",
+     "posted": "2026-11-27",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Product Designer",
+     "department": "Design",
+     "posted": "2026-12-16",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Customer Success Manager",
+     "department": "Customer Success",
+     "posted": "2026-12-15",
+     "closed": "2027-01-09",
+     "source": "sample"
+    },
+    {
+     "title": "Android Engineer",
+     "department": "Engineering",
+     "posted": "2026-11-04",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Account Executive",
+     "department": "Sales",
+     "posted": "2026-09-22",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-09-01",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-24",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.71,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-11",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-05",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.97,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-23",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-02",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": false,
+     "engagement": 5.38,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-06",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-09",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-02",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-26",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.25,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-24",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.95,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-01",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-02",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-22",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": false,
+     "engagement": 6.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-12",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-01",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 4.57,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-29",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-23",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-13",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.49,
+     "source": "sample",
+     "claim": {
+      "figure": "142 FPOs",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-04-25",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.01,
+     "source": "sample",
+     "claim": {
+      "figure": "\u20b91.9 Cr FY25 revenue",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-09-12",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.47,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-16",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-01",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.96,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-18",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": false,
+     "engagement": 4.16,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-02",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-06",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.04,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 4.47,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-23",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.59,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-05",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-07",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.02,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-23",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.4,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-25",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-04",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-05",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-26",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-03",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.31,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-11",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.51,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-10",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-17",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-09",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.09,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-02",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-11",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-04",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.43,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-27",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.16,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.17,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     36,
+     28,
+     33,
+     37,
+     5,
+     10,
+     28,
+     0,
+     6,
+     34,
+     35,
+     26
+    ],
+    "releases_90d": 2,
+    "public_repos": 7
+   },
+   "product": {
+    "last_update": "2026-12-13"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-12-14",
+     "tier": 1,
+     "kind": "launch",
+     "title": "KisanLedger: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-09",
+     "tier": 1,
+     "kind": "other",
+     "title": "KisanLedger: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-16",
+     "tier": 1,
+     "kind": "funding",
+     "title": "KisanLedger: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-08-16"
+   },
+   "provenance": "sample"
+  },
+  "nabzhealth": {
+   "jobs": [
+    {
+     "title": "Product Designer",
+     "department": "Design",
+     "posted": "2026-12-15",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Finance Associate",
+     "department": "Finance",
+     "posted": "2026-10-16",
+     "closed": "2026-11-12",
+     "source": "sample"
+    },
+    {
+     "title": "Product Designer",
+     "department": "Design",
+     "posted": "2026-10-31",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Firmware Engineer",
+     "department": "Engineering",
+     "posted": "2026-11-30",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Finance Associate",
+     "department": "Finance",
+     "posted": "2026-10-02",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Backend Engineer",
+     "department": "Engineering",
+     "posted": "2026-10-08",
+     "closed": "2026-10-20",
+     "source": "sample"
+    },
+    {
+     "title": "Field Sales Lead",
+     "department": "Sales",
+     "posted": "2026-11-16",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Backend Engineer",
+     "department": "Engineering",
+     "posted": "2026-10-27",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Field Operations Associate",
+     "department": "Operations",
+     "posted": "2026-10-03",
+     "closed": "2026-10-14",
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-12-19",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-07",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-20",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 10.07,
+     "source": "sample",
+     "claim": {
+      "figure": "CDSCO Class B licence",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-12-14",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-25",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 9.04,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-12",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-08",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.1,
+     "source": "sample",
+     "claim": {
+      "figure": "Seed extension",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.06,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-20",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.7,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-08",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.32,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-27",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.88,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-16",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 11.25,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-05",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-10",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-03",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.23,
+     "source": "sample"
+    },
+    {
+     "date": "2025-12-31",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.89,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-21",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-11",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.45,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-14",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-18",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-05",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.76,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-18",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.28,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.38,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-28",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 9.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-08",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-30",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-25",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.37,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-07",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.02,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-28",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-04",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.69,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-05",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-24",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-02",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-09",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-30",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-05",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.14,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-08",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 10.75,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-08",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.53,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-09",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.82,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-21",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-03",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 9.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-17",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.51,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-05",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 10.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-26",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 9.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-19",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-13",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-23",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.08,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-18",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 9.75,
+     "source": "sample"
+    },
+    {
+     "date": "2025-12-28",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-30",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-30",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.03,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-17",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.95,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-23",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.37,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-17",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.77,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-14",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 10.59,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-05",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-12",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.53,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-02",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.79,
+     "source": "sample"
+    }
+   ],
+   "github": null,
+   "product": {
+    "last_update": "2026-12-16"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-12-15",
+     "tier": 1,
+     "kind": "funding",
+     "title": "Nabz Health: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "tier": 1,
+     "kind": "launch",
+     "title": "Nabz Health: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-20",
+     "tier": 2,
+     "kind": "other",
+     "title": "Nabz Health: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-12-15"
+   },
+   "provenance": "sample"
+  },
+  "sutradhar": {
+   "jobs": [
+    {
+     "title": "Finance Associate",
+     "department": "Finance",
+     "posted": "2026-11-07",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Analytics Engineer",
+     "department": "Data",
+     "posted": "2026-12-13",
+     "closed": "2026-12-25",
+     "source": "sample"
+    },
+    {
+     "title": "Product Manager",
+     "department": "Product",
+     "posted": "2026-10-10",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "SRE",
+     "department": "Engineering",
+     "posted": "2026-10-25",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-05-16",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-06-19",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-17",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-27",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.88,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-17",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.18,
+     "source": "sample",
+     "claim": {
+      "figure": "1,240 looms",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-09-24",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-19",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-26",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 8.87,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-19",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.31,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-30",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-07",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.51,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-13",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.14,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-09",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.53,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-27",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-10",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.51,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-28",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.12,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-08",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-03",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-10",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 0.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-13",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-19",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.0,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-13",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-21",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-26",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.58,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     9,
+     16,
+     16,
+     16,
+     20,
+     5,
+     16,
+     40,
+     20,
+     16,
+     9,
+     17
+    ],
+    "releases_90d": 3,
+    "public_repos": 7
+   },
+   "product": {
+    "last_update": "2026-12-09"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-10-10",
+     "tier": 2,
+     "kind": "other",
+     "title": "Sutradhar Robotics: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2025-11-14"
+   },
+   "provenance": "sample"
+  },
+  "ghatflow": {
+   "jobs": [
+    {
+     "title": "Account Executive",
+     "department": "Sales",
+     "posted": "2026-12-15",
+     "closed": "2027-01-19",
+     "source": "sample"
+    },
+    {
+     "title": "Data Scientist",
+     "department": "Data",
+     "posted": "2026-12-16",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Android Engineer",
+     "department": "Engineering",
+     "posted": "2026-11-16",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-06-06",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-04-07",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-11-08",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.59,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-20",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-29",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 1.7,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-07",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.23,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-08",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.18,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-19",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.92,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-28",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-26",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.11,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-20",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.1,
+     "source": "sample",
+     "claim": {
+      "figure": "38 M litres/day saved",
+      "status": "unverified"
+     }
+    },
+    {
+     "date": "2026-08-07",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.69,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 0.77,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-17",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-17",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 0.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-05",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.48,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-04",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.69,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-28",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-13",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.07,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-28",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-12",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.59,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-01",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.48,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-09",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-03",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-11",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.1,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.6,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-29",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.86,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-30",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 1.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-28",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-08",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.79,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-13",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-07",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-12",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.11,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     17,
+     18,
+     17,
+     6,
+     0,
+     27,
+     12,
+     28,
+     0,
+     12,
+     35,
+     9
+    ],
+    "releases_90d": 1,
+    "public_repos": 8
+   },
+   "product": {
+    "last_update": "2026-12-01"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-12-01",
+     "tier": 2,
+     "kind": "launch",
+     "title": "GhatFlow: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2025-03-19"
+   },
+   "provenance": "sample"
+  },
+  "pathshalaos": {
+   "jobs": [
+    {
+     "title": "Account Executive",
+     "department": "Sales",
+     "posted": "2026-11-08",
+     "closed": "2026-11-24",
+     "source": "sample"
+    },
+    {
+     "title": "Finance Associate",
+     "department": "Finance",
+     "posted": "2026-12-16",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Firmware Engineer",
+     "department": "Engineering",
+     "posted": "2026-11-22",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Account Executive",
+     "department": "Sales",
+     "posted": "2026-12-03",
+     "closed": "2027-01-08",
+     "source": "sample"
+    },
+    {
+     "title": "Backend Engineer",
+     "department": "Engineering",
+     "posted": "2026-10-22",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-04-03",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-04-08",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-06-16",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-10-04",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.08,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-18",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.12,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-24",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-04",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.25,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-15",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": false,
+     "engagement": 2.76,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-05",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-21",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.16,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-16",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.86,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-17",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-06",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-21",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.47,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-11",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.6,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-21",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-31",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-01",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 2.76,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-07",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-01",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.28,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-03",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-10",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-22",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 2.33,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-02",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.63,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-01",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-03",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.35,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-20",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.88,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-26",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.65,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-20",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-09",
+     "channel": "X",
+     "substance": 2,
+     "original": false,
+     "engagement": 3.19,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-09",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.15,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-04",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.97,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-14",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.98,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-10",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.08,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-30",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.4,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-11",
+     "channel": "Founder LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 2.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-12",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.6,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-27",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.74,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-20",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.14,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-18",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-14",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.86,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-21",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.43,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-20",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-18",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-16",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-17",
+     "channel": "X",
+     "substance": 2,
+     "original": false,
+     "engagement": 2.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-27",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.47,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-09",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-15",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.14,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-22",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 2.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-25",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-01",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.08,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-02",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 2.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-13",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-03",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": false,
+     "engagement": 3.31,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-13",
+     "channel": "X",
+     "substance": 3,
+     "original": false,
+     "engagement": 2.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-18",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 2.49,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.06,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-24",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-24",
+     "channel": "X",
+     "substance": 1,
+     "original": false,
+     "engagement": 3.28,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-30",
+     "channel": "X",
+     "substance": 1,
+     "original": false,
+     "engagement": 1.73,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-03",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 1.94,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-15",
+     "channel": "X",
+     "substance": 3,
+     "original": false,
+     "engagement": 2.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-05",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-07",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 3.63,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-09",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-12",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.12,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-19",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-07",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.89,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-06",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.98,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-06",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.18,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     35,
+     0,
+     9,
+     22,
+     0,
+     0,
+     20,
+     0,
+     40,
+     28,
+     25,
+     23
+    ],
+    "releases_90d": 2,
+    "public_repos": 2
+   },
+   "product": {
+    "last_update": "2026-12-05"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-09-15",
+     "tier": 2,
+     "kind": "other",
+     "title": "PathshalaOS: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2025-07-17"
+   },
+   "provenance": "sample"
+  },
+  "vahanaev": {
+   "jobs": [
+    {
+     "title": "Customer Success Manager",
+     "department": "Customer Success",
+     "posted": "2026-10-27",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Analytics Engineer",
+     "department": "Data",
+     "posted": "2026-12-04",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Associate PM",
+     "department": "Product",
+     "posted": "2026-10-26",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Customer Success Manager",
+     "department": "Customer Success",
+     "posted": "2026-11-01",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Data Scientist",
+     "department": "Data",
+     "posted": "2026-11-12",
+     "closed": "2026-12-15",
+     "source": "sample"
+    },
+    {
+     "title": "Finance Associate",
+     "department": "Finance",
+     "posted": "2026-09-25",
+     "closed": "2026-10-19",
+     "source": "sample"
+    },
+    {
+     "title": "Product Manager",
+     "department": "Product",
+     "posted": "2026-11-11",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Associate PM",
+     "department": "Product",
+     "posted": "2026-10-22",
+     "closed": "2026-11-14",
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-06-09",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-10",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-10",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.71,
+     "source": "sample",
+     "claim": {
+      "figure": "700 packs in a quarter",
+      "status": "supported"
+     }
+    },
+    {
+     "date": "2026-08-22",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-05",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": false,
+     "engagement": 6.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": false,
+     "engagement": 6.18,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-28",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.77,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-06",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.9,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-06",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.28,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-16",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.49,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-06",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-25",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.2,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-14",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.04,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-04",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-22",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.45,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-11",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.92,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-30",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-07",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.07,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-19",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-06",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.96,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-17",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.96,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-13",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-08",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-05",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-16",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-03",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.89,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-30",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-18",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.98,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-21",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-07",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-20",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-15",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.75,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-10",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-06",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-05",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.86,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-17",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.77,
+     "source": "sample"
+    },
+    {
+     "date": "2025-12-30",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.1,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-04",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.23,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-12",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-19",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.07,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-01",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-11",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.38,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-23",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-03",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-01",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-26",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-07",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.82,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-25",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-19",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.07,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-21",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-02",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 4.28,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-24",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-30",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-14",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.2,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-01",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.15,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-13",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.93,
+     "source": "sample"
+    }
+   ],
+   "github": null,
+   "product": {
+    "last_update": "2026-12-10"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-12-13",
+     "tier": 2,
+     "kind": "other",
+     "title": "Vahana Cells: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-30",
+     "tier": 1,
+     "kind": "other",
+     "title": "Vahana Cells: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-02-22"
+   },
+   "provenance": "sample"
+  },
+  "dhaagalabs": {
+   "jobs": [
+    {
+     "title": "Field Sales Lead",
+     "department": "Sales",
+     "posted": "2026-11-14",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Account Executive",
+     "department": "Sales",
+     "posted": "2026-10-27",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-08-21",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-15",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-04",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.06,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 8.06,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-30",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-09",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.49,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-14",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-07",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.18,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-12",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.82,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-06",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-27",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-23",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-25",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-08",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.59,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-28",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-19",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-10",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.49,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-30",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-25",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.95,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-28",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 4.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-12",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-08",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-09",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-26",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 4.12,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-03",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 9.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-03",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-24",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.51,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-03",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-14",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.92,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-24",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.47,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-28",
+     "channel": "Instagram",
+     "substance": 5,
+     "original": true,
+     "engagement": 7.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-18",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.94,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-13",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 8.48,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.6,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-04",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 3.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-06",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-03",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "X",
+     "substance": 1,
+     "original": true,
+     "engagement": 10.02,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-21",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-12",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.82,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-21",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 9.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-14",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-03",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-01",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-16",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.03,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-11",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.66,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-07",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": false,
+     "engagement": 5.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-13",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-26",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-07",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-17",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.82,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-03",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.53,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-29",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-16",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-12",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 6.32,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-20",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.79,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-11",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-18",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-13",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 9.11,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-14",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-06",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.74,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-23",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 5.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-22",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-19",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-26",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 7.19,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-01",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-18",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.57,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-06",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-17",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.23,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-18",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 9.63,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-12",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.7,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-21",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-23",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-25",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.5,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-12",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.45,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-08",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-13",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 5.23,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 4.34,
+     "source": "sample"
+    },
+    {
+     "date": "2025-12-27",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.76,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.29,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-06",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 7.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-25",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.23,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-20",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.39,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-11",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 8.79,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-07",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-11",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-01",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.41,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-20",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.16,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-21",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.72,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-12",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.38,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-21",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 9.08,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-07",
+     "channel": "X",
+     "substance": 3,
+     "original": false,
+     "engagement": 4.58,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-14",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-05",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-30",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.16,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-14",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.48,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-18",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": false,
+     "engagement": 4.37,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-02",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 6.71,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-20",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.12,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-03",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-30",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": false,
+     "engagement": 5.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-03",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-25",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-18",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 4.87,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-18",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 9.7,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-06",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.92,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-12",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.34,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-19",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 8.73,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-05",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 5.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-31",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-15",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 4.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": false,
+     "engagement": 4.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-15",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-10",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 8.18,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-01",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 5.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-13",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.0,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-13",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-13",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-05",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 4.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-04",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.89,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-03",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.21,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-28",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-28",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 6.1,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-25",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": false,
+     "engagement": 10.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-12",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 8.15,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-06",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 5.36,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-27",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": false,
+     "engagement": 6.1,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-09",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.94,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-31",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 9.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-01",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 6.24,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-31",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 6.79,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-03",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 5.42,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-04",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 5.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-23",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 7.15,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-10",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-18",
+     "channel": "X",
+     "substance": 4,
+     "original": false,
+     "engagement": 5.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-14",
+     "channel": "X",
+     "substance": 1,
+     "original": true,
+     "engagement": 5.4,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-10",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 7.61,
+     "source": "sample"
+    }
+   ],
+   "github": null,
+   "product": {
+    "last_update": "2026-11-24"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-11-14",
+     "tier": 2,
+     "kind": "other",
+     "title": "Dhaaga Labs: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2026-04-03"
+   },
+   "provenance": "sample"
+  },
+  "medisetu": {
+   "jobs": [
+    {
+     "title": "Ops Manager",
+     "department": "Operations",
+     "posted": "2026-11-03",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Field Sales Lead",
+     "department": "Sales",
+     "posted": "2026-11-07",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Ops Manager",
+     "department": "Operations",
+     "posted": "2026-11-10",
+     "closed": "2026-12-05",
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-05-06",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-09-27",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 3.32,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-06",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.9,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-15",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-26",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-26",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": false,
+     "engagement": 1.97,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-21",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.67,
+     "source": "sample",
+     "claim": {
+      "figure": "\u20b914 Cr GMV",
+      "status": "unverified"
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "channel": "X",
+     "substance": 1,
+     "original": true,
+     "engagement": 1.87,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-21",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.38,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-13",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-12",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-27",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.89,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-24",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.54,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-14",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 2.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-19",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.44,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-13",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-24",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.33,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-16",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": false,
+     "engagement": 2.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-08",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.35,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-19",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-15",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.37,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-06",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.57,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-06",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.74,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-22",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-15",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.48,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     15,
+     0,
+     0,
+     0,
+     8,
+     0,
+     21,
+     0,
+     9,
+     8,
+     14,
+     0
+    ],
+    "releases_90d": 0,
+    "public_repos": 3
+   },
+   "product": {
+    "last_update": "2026-11-09"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [],
+   "funding": {
+    "last_round_date": "2025-01-18"
+   },
+   "provenance": "sample"
+  },
+  "koshpay": {
+   "jobs": [
+    {
+     "title": "Customer Success Manager",
+     "department": "Customer Success",
+     "posted": "2026-10-13",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Customer Success Manager",
+     "department": "Customer Success",
+     "posted": "2026-10-01",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-05-11",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Business Development Executive",
+     "department": "Sales",
+     "posted": "2026-05-02",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-02-24",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 0.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-17",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 0.95,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-09",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.9,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-16",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 1.11,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-09",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.61,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-23",
+     "channel": "X",
+     "substance": 2,
+     "original": false,
+     "engagement": 0.94,
+     "source": "sample",
+     "claim": {
+      "figure": "\u20b938 Cr loan book",
+      "status": "unverified"
+     }
+    },
+    {
+     "date": "2026-03-13",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.81,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-20",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.04,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-30",
+     "channel": "Founder LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.05,
+     "source": "sample"
+    },
+    {
+     "date": "2026-05-14",
+     "channel": "X",
+     "substance": 2,
+     "original": false,
+     "engagement": 1.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-06",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 0.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-13",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-05",
+     "channel": "X",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-18",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.95,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-02",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-31",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 1.34,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-03",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.98,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-10",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.13,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-08",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.75,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-05",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 1.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-24",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 0.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-15",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": true,
+     "engagement": 0.98,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-27",
+     "channel": "X",
+     "substance": 2,
+     "original": false,
+     "engagement": 1.06,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 0.91,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-07",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.68,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-06",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.84,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-04",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 0.94,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-21",
+     "channel": "LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 1.14,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-09",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-01",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-04",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 0.57,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-03",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.07,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-21",
+     "channel": "Founder LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 0.88,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-03",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.92,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-02",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-09",
+     "channel": "Founder LinkedIn",
+     "substance": 2,
+     "original": false,
+     "engagement": 0.94,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-11",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": false,
+     "engagement": 0.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-19",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 0.78,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-15",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 0.8,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-23",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 0.9,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-28",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 1.03,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-09",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-14",
+     "channel": "Founder LinkedIn",
+     "substance": 1,
+     "original": true,
+     "engagement": 1.34,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-03",
+     "channel": "X",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.19,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-28",
+     "channel": "LinkedIn",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.02,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-15",
+     "channel": "X",
+     "substance": 1,
+     "original": true,
+     "engagement": 0.76,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-06",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 0.56,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-16",
+     "channel": "Instagram",
+     "substance": 1,
+     "original": false,
+     "engagement": 0.99,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     0,
+     0,
+     0,
+     0,
+     33,
+     0,
+     32,
+     16,
+     20,
+     0,
+     0,
+     18
+    ],
+    "releases_90d": 0,
+    "public_repos": 5
+   },
+   "product": {
+    "last_update": "2026-11-16"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-09-30",
+     "tier": 2,
+     "kind": "other",
+     "title": "KoshPay: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": "2025-11-04"
+   },
+   "provenance": "sample"
+  },
+  "orbitkrishi": {
+   "jobs": [
+    {
+     "title": "Product Manager",
+     "department": "Product",
+     "posted": "2026-10-29",
+     "closed": null,
+     "source": "sample"
+    },
+    {
+     "title": "Product Manager",
+     "department": "Product",
+     "posted": "2026-09-23",
+     "closed": null,
+     "source": "sample"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-05-04",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.85,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-17",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 1.93,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-15",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.0,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-20",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.86,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-11",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.33,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-07",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.22,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 2.6,
+     "source": "sample"
+    },
+    {
+     "date": "2026-01-26",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.45,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-02",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.33,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-01",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 1.83,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-15",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-04",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.35,
+     "source": "sample"
+    },
+    {
+     "date": "2026-08-30",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.62,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-06",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.73,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-15",
+     "channel": "LinkedIn",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.55,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-23",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.97,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-27",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.67,
+     "source": "sample"
+    },
+    {
+     "date": "2026-03-31",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.17,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-22",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.11,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-02",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.2,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-23",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.45,
+     "source": "sample"
+    },
+    {
+     "date": "2026-09-24",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.67,
+     "source": "sample"
+    },
+    {
+     "date": "2026-07-21",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.32,
+     "source": "sample"
+    },
+    {
+     "date": "2026-04-16",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.46,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-01",
+     "channel": "Instagram",
+     "substance": 3,
+     "original": true,
+     "engagement": 2.74,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-18",
+     "channel": "X",
+     "substance": 3,
+     "original": true,
+     "engagement": 3.27,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-19",
+     "channel": "LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.65,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-15",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.01,
+     "source": "sample"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 2.52,
+     "source": "sample"
+    },
+    {
+     "date": "2026-12-17",
+     "channel": "Instagram",
+     "substance": 4,
+     "original": true,
+     "engagement": 4.26,
+     "source": "sample"
+    },
+    {
+     "date": "2026-10-06",
+     "channel": "Founder LinkedIn",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.3,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-28",
+     "channel": "Founder LinkedIn",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.19,
+     "source": "sample"
+    },
+    {
+     "date": "2026-02-21",
+     "channel": "X",
+     "substance": 4,
+     "original": true,
+     "engagement": 3.99,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-10",
+     "channel": "Instagram",
+     "substance": 2,
+     "original": true,
+     "engagement": 1.64,
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-23",
+     "channel": "X",
+     "substance": 5,
+     "original": true,
+     "engagement": 3.55,
+     "source": "sample"
+    }
+   ],
+   "github": {
+    "weekly_commits": [
+     0,
+     0,
+     4,
+     31,
+     24,
+     23,
+     21,
+     8,
+     0,
+     22,
+     33,
+     5
+    ],
+    "releases_90d": 1,
+    "public_repos": 5
+   },
+   "product": {
+    "last_update": "2026-12-07"
+   },
+   "website": {
+    "status": 200,
+    "own_domain": true,
+    "parked": false
+   },
+   "news": [
+    {
+     "date": "2026-12-10",
+     "tier": 1,
+     "kind": "launch",
+     "title": "Orbit Krishi: sample headline",
+     "source": "sample"
+    },
+    {
+     "date": "2026-11-19",
+     "tier": 2,
+     "kind": "other",
+     "title": "Orbit Krishi: sample headline",
+     "source": "sample"
+    }
+   ],
+   "funding": {
+    "last_round_date": null
+   },
+   "provenance": "sample"
+  }
+ }
+}

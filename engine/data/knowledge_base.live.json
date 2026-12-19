@@ -1,0 +1,2667 @@
+{
+ "note": "REAL startups discovered from public funding news, 2026-11-04 to 2026-12-19. Fundamentals not scored: needs DPIIT and MCA data.",
+ "provenance": "public-news-scan",
+ "as_of": "2026-12-19",
+ "startups": [
+  {
+   "id": "hylan-power-one",
+   "name": "Hylan Power One",
+   "sector": "Climate & Energy",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 42.7,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 14,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Hylan Power One",
+   "last_funding": "2026-12-19",
+   "last_round": null,
+   "last_amount": "Rs 10 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-19",
+     "title": "Hylan Power One raises Rs 10 crore to build India's own reversible solid oxide cell technology - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb1puaDJhel9rSGdTX0tqV3IxZWVvU1lIZGZLdDY2NE85dEViWW9SSGlEak10Qk5RbHRMWkxwTDBQTHMyenlrTWlzdnVmRlpfWXdFS2d0Y2RWZU9tV2QyNGpfcU5VYU5WSWoyNldQTi1hWFZKSHNEaG5rcW1IOUZUYkJ6ZTdVcV9ZSGM2alF4Sm4tdzNUcUJ5Sk5OWi1zc3FXSWdYVnh4dE5IZzNJb1dCanZDS0hBQjlybUJmQ2Vua0VCODQzVXROd2hDYU41MWo0cjkwQmNPb9IB1wFBVV95cUxNb1puaDJhel9rSGdTX0tqV3IxZWVvU1lIZGZLdDY2NE85dEViWW9SSGlEak10Qk5RbHRMWkxwTDBQTHMyenlrTWlzdnVmRlpfWXdFS2d0Y2RWZU9tV2QyNGpfcU5VYU5WSWoyNldQTi1hWFZKSHNEaG5rcW1IOUZUYkJ6ZTdVcV9ZSGM2alF4Sm4tdzNUcUJ5Sk5OWi1zc3FXSWdYVnh4dE5IZzNJb1dCanZDS0hBQjlybUJmQ2Vua0VCODQzVXROd2hDYU41MWo0cjkwQmNPbw?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 28.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $1.2M",
+    "fit": "sector Climate & Energy in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "savitar",
+   "name": "Savitar Enterprises",
+   "sector": "Climate & Energy",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 57.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 79,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Savitar Enterprises",
+   "last_funding": "2026-12-19",
+   "last_round": null,
+   "last_amount": "$45M",
+   "discovered_from": [
+    {
+     "date": "2026-12-19",
+     "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVm50dFR2dVZLZHA2aVlYQTdmTWhwMlM2VmZNbVlSYWlQQklBVHJRcmRpRkhXWUlmMmp0d1lwNUdfY0pjZVQ0dlJGTF9uVmFxbFFJQnh4dHotYzRpSC12cnpsa2d5QldMWWVNNk93MDQ4U2pic0k4U3hScnJOX2RkOFZYdnhGbWxOZmgxMjBfZzFBWjdKQ1BESTZ4RXNKMWlxNWxhTg?oc=5",
+     "source": "YourStory.com"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks - Livemint",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1JVY2daOFlMVGs0bEZYSVZCNk5MalJFdjZWMzlXb1RyYkh2VjU0a01CMzRSQ3BnLWt6RXhtNFlKM0d3bTl4ZHp4Yi1fX0ZtTm84WFMwdGZQN191QzlubWlPMTFKc0hOajJLbnFyLWFNZ3dEdUNINnFKZzYwYm5LbFB3ZU5UcWRfXzl5cjhSVmxlTWFVdnBvVjFpX1E3MHJqaWx6dF8wYmhHekR3VDVUcUlHdXVyYWdQQlk3Y211cFpfYjdINy1QZ1IyaXh2S0JZN0tJ0gHYAUFVX3lxTE96Y1l0VzdEQm1QU1NNQUs0anFmS3YySGlmY2cxSjZ0WXFnVEQyZlliam1GNnI5cUEyYngwQl9tS25wQzBpTlMyZjFfTVVURk93d21SLUtfOWZEOG9OSHZPNzRlVzFWMUlqV01BLXBCNThZeXRQU0lPZDdwZDhVTXN4Ml9peFhMa1djaEJzdnJnNTlOUlRaYzc2Y0dEdTd0eEs4VkZ5NmFaN0FYZ3BYWkFQaVRNRnhxaXp1Y0RNcWhHV0tQR0J1dnpIbDBSVko3UGxXejVoQWRUdQ?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "fundamentals_unadjusted": 71.8,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $45M",
+    "fit": "sector Climate & Energy in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "incore-semiconductors",
+   "name": "InCore Semiconductors",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": "Chennai",
+   "stage": "Series A",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 62.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 99,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "InCore Semiconductors",
+   "last_funding": "2026-12-18",
+   "last_round": "Series A",
+   "last_amount": null,
+   "discovered_from": [
+    {
+     "date": "2026-12-18",
+     "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio - TechGig",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5",
+     "source": "TechGig"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1ETjlWekU3UkF1TUZXV1NyN2doaVd5ektZc0dsSlVsRzl3Z3F5T2Z5MVZYTWF2M3p3M1B4YVBiSW00ZW5Rb1M2OVV3TlZfeUUxMUk3MjZ0S3Q1c19qLTBBd21oN05XMzRncXJfTWpFNjhOSUlzZWtYUklINEJwZWJnTUo5X2FoRTdUX3pSMEsyNkRPdU1RazV0Qk8tSlZES2s3UGxhQlNfdGJ2Zk1QdExuRU51cnB5UW9aZmxKTjJ5djlvMUlHSkhkT0diTmI1NGE2WVZR0gHWAUFVX3lxTE1GTUROOVZ6RTdSQXVNRldXU3I3Z2hpV3l6S1lzR2xKVWxHOXdncXlPZnkxVlhNYXYzenczUHhhUGJJbTRlblFvUzY5VXdOVl95RTExSTcyNnRLdDVzX2otMEF3bWg3TlczNGdxcl9NakU2OE5JSXNla1hSSUg0QnBlYmdNSjlfYWhFN1RfelIwSzI2RE91TVFrNXRCTy1KVkRLazdQbGFCU190YnZmTVB0TG5FTnVycHlRb1pmbEpOMnl2OW8xSUdKSGRPR2JOYjU0YTZZVlE?oc=5",
+     "source": "Indian Startup News"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEpaMXNQZ1NzTFk4WXNQdlN4U1NCcTJUZVh1Z2I2SFF0X1l3UUZxaEFldVlxajhLa0xGTVhVQWV3UExXTzRuaFJOcy1VS3Z2VzF5V1d1VGY1WTF5d3Y2YVA0ZVVUQkZpM0d5QUlURm96bVdYNnE2bWNPd0JLNEM3NXRzbWgyT3hmV3NEbVZ1TzNTel9hM2JON04tY2thOTdLTGVJcV9VSHQ2QWZRMDB2SE5BVVY0X202M1k40gG7AUFVX3lxTFB0Sloxc1BnU3NMWThZc1B2U3hTU0JxMlRlWHVnYjZIUXRfWXdRRnFoQWV1WXFqOEtrTEZNWFVBZXdQTFdPNG5oUk5zLVVLdnZXMXlXV3VUZjVZMXl3djZhUDRlVVRCRmkzR3lBSVRGb3ptV1g2cTZtY093Qks0Qzc1dHNtaDJPeGZXc0RtVnVPM1N6X2EzYk43Ti1ja2E5N0tMZUlxX1VIdDZBZlEwMHZITkFVVjRfbTYzWTg?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 86.8,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "tier-1 investors: Peak Xv",
+    "fit": "sector Deeptech in thesis"
+   },
+   "fundamentals_quotes": {
+    "momentum": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV - Entrackr"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Peak Xv"
+   ]
+  },
+  {
+   "id": "sugar-fit",
+   "name": "Sugar.fit",
+   "sector": "Healthtech",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": "Series B",
+   "founded": 2021,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 58.8,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 85,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Sugar.fit",
+   "last_funding": "2026-12-18",
+   "last_round": "Series B",
+   "last_amount": "$17m",
+   "discovered_from": [
+    {
+     "date": "2026-12-18",
+     "title": "Indian healthtech startup Sugar.fit raises $17m in series B - Tech in Asia",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRk1CUVVqOFlPTUpKbml2Y3JMUUJxUDhQV2FEWkZjNVNxTjh6cVpXc0FTS1lid3NiRkpPOTBic3pSWFI4alhIWlpKc2F1TkJVczRVTnRaOXA0aUdSVndQM2kxR0tXNFJFaERLa3d5WktQX1N1dzZPYVM1Z2tDMjZrQTVnOU5UZFFTYU9yQw?oc=5",
+     "source": "Tech in Asia"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
+     "source": "YourStory.com"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXFhVWxjNnJGYmZ6OGNoNE95MmZTMUtibkY2TnEtN1hWNklidElQNjhRdU5uaFdQV1VtTWhLM3MxcDNXZmVqLWNpaGhUMFB6YjBWa1I4S09PLUdVWkdJQzBjTlRvSXNEbzNPZUhWcXZkQjFyMjV6WWZsOTQ0RC1Jcm1NUUM3Nko3b1hET2xXVF9keUo4a09xNUNxa3VKQXNF0gGgAUFVX3lxTE1hcWFVbGM2ckZiZno4Y2g0T3kyZlMxS2JuRjZOcS03WFY2SWJ0SVA2OFF1Tm5oV1BXVW1NaEszczFwM1dmZWotY2loaFQwUHpiMFZrUjhLT08tR1VaR0lDMGNOVG9Jc0RvM09lSFZxdmRCMXIyNXpZZmw5NDRELUlybU1RQzc2SjdvWERPbFdUX2R5SjhrT3E1Q3FrdUpBc0U?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 76.2,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $17M",
+    "fit": "sector Healthtech in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "prozo",
+   "name": "Prozo",
+   "sector": "Logistics",
+   "sector_inferred": true,
+   "city": "Gurugram",
+   "stage": null,
+   "founded": 2014,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Nikhil Vora",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Ashvini Jakhar",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Dr Ashvini Jakhar",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 43.3,
+   "percentiles": {
+    "team": 78,
+    "traction": 12,
+    "social": null,
+    "momentum": 51,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 0
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Prozo",
+   "last_funding": "2026-12-18",
+   "last_round": null,
+   "last_amount": "Rs 330 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-18",
+     "title": "Logistics startup Prozo raises Rs 330 crore in funding round led by L Catterton - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWoydVIydUVmZzJDZS1qTVUxVE9mNDlDLTBOSzMzYkpSTWh3S1RuN2d4RTBURjB3QnJOOHdjNjF4NDA0UlJKQmJSY1U4VEtCNjloY1ljWHh5UWRmWXJPMzRwWWRuUE1BQklKOXhueDVrY2FDeDdaOENGaVBlYVdwaS1rWG9jbWg3ZWRCTnkwQzZnNHRqRzJaNG5ZazRqREdqWkl3QmVDS1VrU0FJb3N2UGNPbDg0NkxiRXZKaEtjUUlKZDBMUXJUVnA4dTJNSGZJOS1oMFBTV2RCSmltSFJJNtIB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "fundamentals_unadjusted": 43.3,
+   "fundamentals_coverage": 0.65,
+   "fundamentals_evidence": {
+    "team": "3 named founders (Nikhil Vora, Ashvini Jakhar, Dr Ashvini Jakhar)",
+    "traction": "100 customers or users",
+    "momentum": "latest round ≈ $39.6M",
+    "product": "product live",
+    "fit": "outside your thesis on sector, stage and round size"
+   },
+   "fundamentals_quotes": {
+    "product": "The startup earmarked that capital for expanding its client base, warehousing and logistics network, and technology platform.",
+    "team": "The Mumbai-based VC firm’s founder Nikhil Vora told Inc42 that the fund, expected to be launched in July, includes a greenshoe option, giving fund the right to increase its corpus further.",
+    "traction": "The startup is currently offering supply chain services to nearly 100 brands through its network of 30 omni-channel fulfilment centres spread over 15,00,000 sq ft across 12 locations."
+   },
+   "articles": [
+    {
+     "date": "2026-12-18",
+     "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+     "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2025-12-04",
+     "title": "Stardom Meets Startups: Here Are The Top Celebrity Startup Investors Of 2025",
+     "url": "https://inc42.com/buzz/stardom-meets-startups-here-are-the-top-celebrity-startup-investors-of-2025/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2024-06-14",
+     "title": "Sixth Sense Ventures Plans Fourth Consumer Focused Fund With INR 2,500 Cr Target Corpus",
+     "url": "https://inc42.com/buzz/sixth-sense-ventures-plans-fourth-consumer-focused-fund-with-inr-2500-cr-target-corpus/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2023-02-14",
+     "title": "Supplytech Startup Prozo Raises INR 45 Cr Led By Sixth Sense Ventures",
+     "url": "https://inc42.com/buzz/supplytech-startup-prozo-raises-inr-45-cr-led-by-sixth-sense-ventures/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2022-03-02",
+     "title": "Supplytech Startup Prozo Raises INR 76 Cr To Invest In Technology And Warehouse Expansion",
+     "url": "https://inc42.com/buzz/supplytech-startup-prozo-raises-inr-76-cr-to-invest-in-technology-and-warehouse-expansion/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": 100,
+   "lead_investors": []
+  },
+  {
+   "id": "finova-motors",
+   "name": "Finova Motors",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 50.0,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": null,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Finova Motors",
+   "last_funding": "2026-12-18",
+   "last_round": null,
+   "last_amount": null,
+   "discovered_from": [
+    {
+     "date": "2026-12-18",
+     "title": "Indian space-tech startup Finova Motors raises funding - My Startup World",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaU9LbmtjaUNoQlBwcWdMc3ptT0M2VW5sWmQ3eldaS3M0QXhzRHppdkl6SGRHeVJUTmhFZm5kSDFTWnFneEJLWFJzNWxhblFDZ3JLalFrRUFBemRSMjVMMVo2Z05TWGJGYlFNQUd6SEdqeEZRS3BMNk4tZXUtUkFLTXJOU3JtUnlhaHc?oc=5",
+     "source": "My Startup World"
+    }
+   ],
+   "fundamentals_unadjusted": 50.0,
+   "fundamentals_coverage": 0.05,
+   "fundamentals_evidence": {
+    "fit": "sector Deeptech in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "plutas-ai",
+   "name": "Plutas.ai",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 46.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 35,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Plutas.ai",
+   "last_funding": "2026-12-17",
+   "last_round": "Seed",
+   "last_amount": "Rs 12.5 Cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-17",
+     "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQdIBqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQQ?oc=5",
+     "source": "Entrackr"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Plutas.ai raises ₹12.5 crore in seed funding led by Next Bharat Ventures to build climate insurance infrastructure - Asia Insurance Post",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LTWdSQ3lqU1ZVVUR1bmZIZHlwbkNvMVUwV05qcGZxTFpIN1Mzam1YZjBnRHlhcVJZTTZ4bzBsRjdiTkllRzJvZUxhRUh2LTB0UDVSZVZCNA?oc=5",
+     "source": "Asia Insurance Post"
+    }
+   ],
+   "fundamentals_unadjusted": 38.8,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $1.5M",
+    "fit": "Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "jewelbox",
+   "name": "Jewelbox",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2022,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 36.2,
+   "percentiles": {
+    "team": null,
+    "traction": 38,
+    "social": null,
+    "momentum": 21,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Jewelbox",
+   "last_funding": "2026-12-17",
+   "last_round": null,
+   "last_amount": "$3.9 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-17",
+     "title": "Lab-grown diamond brand Jewelbox raises $3.9 million to grow from 17 to 40 stores - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWEyRjRGdWozbG9Ud3RNZHd0SHhGRmhxanhEdkdJamR0RllIaWtUVWt4eDUyREVMRzlpc3BkR0ZMMmdVM2VDVlU2ckgtT3QyTnlRTm9xSWVzTExpVXlmTEplREgzS3JBLTRiYm9rZ0s4cDNEV1RmajdjTWZBeE5PYTQweHpWLUtCOVN2QVlkUG4wZGREYWhnbmNFV3FkQUZXQmJYQmVUSzE1MFA4V3hmX2xYTVAxWHB5SUw0WXdXam13WkNQ0gHEAUFVX3lxTE5NYTJGNEZ1ajNsb1R3dE1kd3RIeEZGaHFqeER2R0lqZHRGWUhpa1RVa3h4NTJERUxHOWlzcGRHRkwyZ1UzZUNWVTZySC1PdDJOeVFOb3FJZXNMTGlVeWZMSmVESDNLckEtNGJib2tnSzhwM0RXVGZqN2NNZkF4Tk9hNDB4elYtS0I5U3ZBWWRQbjBkZERhaGduY0VXcWRBRldCYlhCZVRLMTUwUDhXeGZfbFhNUDFYcHlJTDRZd1dqbXdaQ1A?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 29.4,
+   "fundamentals_coverage": 0.4,
+   "fundamentals_evidence": {
+    "traction": "150 customers or users",
+    "momentum": "latest round ≈ $3.9M",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "traction": "Jewelbox plans to expand its network from 17 to 40 stores over the next 12-18 months through a mix of company-owned and franchise outlets."
+   },
+   "articles": [
+    {
+     "date": "2026-12-17",
+     "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+     "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-07-10",
+     "title": "Exclusive: Lab-Grown Diamond Brand Jewelbox In Talks To Raise ₹50 Cr",
+     "url": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": 150,
+   "lead_investors": []
+  },
+  {
+   "id": "freefly",
+   "name": "FreeFly",
+   "sector": "Unclassified",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": "Pre-Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 47.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 40,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "FreeFly",
+   "last_funding": "2026-12-16",
+   "last_round": "Pre-Seed",
+   "last_amount": "$2.2 mn",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "FreeFly raises $2.2 mn pre-seed funding led by OTP Ventures, Centre Court Capital - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5",
+     "source": "ET Entrepreneur"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQei1iLW1xNFFVUmJyVm9jUWN0SEFmRzdxUUxlTEdpNmRuT0c1ZUVnbU82S3NDdVptUF9PYzk4ZFVTMzlBNkNuUDhCbm9uajJVWjVYWkFIN1ZJZjdaSjQtOHlHR3AzazZxUjJmWUlDSkF4eGE4QTltZGFkQklLUjQ4dnJ2TzV1c0Z5QmpTTUFPY2tUOTlzaUtTbEFtbVcyY1V0NHViY09pN2tqZ1dzSnAwa2tRZTlMWTlkbVHSAboBQVVfeXFMUHotYi1tcTRRVVJiclZvY1FjdEhBZkc3cVFMZUxHaTZkbk9HNWVFZ21PNktzQ3VabVBfT2M5OGRVUzM5QTZDblA4Qm5vbmoyVVo1WFpBSDdWSWY3Wko0LTh5R0dwM2s2cVIyZllJQ0pBeHhhOEE5bWRhZEJJS1I0OHZydk81dXNGeUJqU01BT2NrVDk5c2lLU2xBbW1XMmNVdDR1YmNPaTdramdXc0pwMGtrUWU5TFk5ZG1R?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 42.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $2.2M",
+    "fit": "Pre-Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "aktoria-robotics",
+   "name": "Aktoria Robotics",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 55.7,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 56,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 100
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Aktoria Robotics",
+   "last_funding": "2026-12-16",
+   "last_round": "Seed",
+   "last_amount": "$6M",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Aktoria Robotics raises $6M in seed round led by Accel - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUENSaXlJVFBUZHlMdWtaMVpvMWtFV2dzQ0wwQktveEtydUtqaHYtUmt2ZU9KQzFUNXBMSEV5YWtsbTZ1YzY5T2Q4a0JBR3VSQ01qU2NtZEZhbGNVTF9MS2tGZnBqaDNuNmpOb0Z2VEMxajFReFc0TGlVWndxRmZ4NlU5d0MwVU90VXc1WA?oc=5",
+     "source": "YourStory.com"
+    }
+   ],
+   "fundamentals_unadjusted": 67.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $6M; tier-1 investors: Accel",
+    "fit": "sector Deeptech in thesis, Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "Aktoria Robotics raises $6M in seed round led by Accel - YourStory.com"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Accel"
+   ]
+  },
+  {
+   "id": "dynolt",
+   "name": "Dynolt",
+   "sector": "Unclassified",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": "Pre-Series A",
+   "founded": 2022,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Rajesh Sura",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Sankar Bora",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Kajal Shah",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 44.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 28,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Dynolt",
+   "last_funding": "2026-12-16",
+   "last_round": "Pre-Series A",
+   "last_amount": "$5 Mn",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS3Npbk1Kdmx1WXhVMnZmUXQ5bm9IOVZnaEhqWG4tLWpGcjZzUVlGRUdfZ3pRbG9yUWpwTUhtdWZTU2xEODIxNjFaMTJJYUx1QWREUXpCdkNJQ05iM3Z6SUJON29meE8xUHQ0N21wdThoVU1iV0hNNEZnMUNPX1FfbTl5SE1STFEtVDBDcmRtbERBQmV3dnNwcWt3VTFGX0w4ZHfSAaIBQVVfeXFMTUtzaW5NSnZsdVl4VTJ2ZlF0OW5vSDlWZ2hIalhuLS1qRnI2c1FZRkVHX2d6UWxvclFqcE1IbXVmU1NsRDgyMTYxWjEySWFMdUFkRFF6QnZDSUNOYjN2eklCTjdvZnhPMVB0NDdtcHU4aFVNYldITTRGZzFDT19RX205eUhNUkxRLVQwQ3JkbWxEQUJld3ZzcHFrd1UxRl9MOGR3?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 33.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $5M",
+    "fit": "Pre-Series A stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "vyomic",
+   "name": "VyomIC",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": null,
+   "founded": 2023,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Vineet Chirania",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Shruti Gochhwal",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 54.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 68,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "VyomIC",
+   "last_funding": "2026-12-16",
+   "last_round": null,
+   "last_amount": "$11.5M",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0RNWjh1V0lBUEhGX2JuSmhJLTV2M3A0aTNaSUVRTDF0b1pXVWpGTjRlZk9lNHJvOTRoZGl2MGtPMXJKWjc4MTZPWjdYUDVncE9fZzU0eFY2OXZMYUc1bGpIQ3duZFZ0T1Mybm9NcXZ3aDE4Q3YycEc2YnJzUWxUaDZjUTZIdEVPZk1pbFJzZElqM2VFQ2pwZW41dGxSU00?oc=5",
+     "source": "YourStory.com"
+    }
+   ],
+   "fundamentals_unadjusted": 63.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $11.5M; tier-1 investors: Rainmatter",
+    "fit": "sector Deeptech in thesis"
+   },
+   "fundamentals_quotes": {
+    "momentum": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter - YourStory.com"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Rainmatter"
+   ]
+  },
+  {
+   "id": "genworks",
+   "name": "GenWorks Health",
+   "sector": "Healthtech",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 58.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 76,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "GenWorks Health",
+   "last_funding": "2026-12-16",
+   "last_round": null,
+   "last_amount": "$7m",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Indian healthtech firm GenWorks raises $7m in equity round - Tech in Asia",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnNtMnl2cWlpanktck1HQjVJSWJPd1ktRGpSOWxQa05YSDJ3SE0taW1kSm9XaWl1QURBVEF0SC1SZHU3M3JMbmJUU3RuaFZWMUlScWtIcGVnUllDX0xtTE5jMlIxYXE0ZmJiSzBEYjRSemdDUGRCT1JZTUg0djJxc1ZfX1VOVkE?oc=5",
+     "source": "Tech in Asia"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity Partners - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RJbkFiQ05vMkdRY2lSUm1kYTdjMGN0SWFzUllGZjcxNDVsRnNsTTR6bGxpZVJZdWRlVlZ0OGUxQ2JraGo1ZTRQbld2b1VvVHpCbS11SW5zSlpoY29MYlZGWVFmYmppVWFVNkhLUVVENFU5RE1kRTZjWmtTRktPNnMyVl94ckdqSHV6RDFTTHNKWlFKMC1kWV9wMWJZVXJRdC1KVVNRLVJ2bWNtdS04?oc=5",
+     "source": "YourStory.com"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "GenWorks Health raises ₹65 Cr funding from existing investors, Wipro GE Healthcare - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXhWNmIxR1kwUkl0cV90cDBCTWFMZXp0MlBodHpWeHJkTEhwVG94b2lGSW1KN2kwNS1yd2pnNGI0UzN0cDhFWEJOa0Q1SEYybnFjN0hFMUpkdGVnNmVsN1VFX1JVNVlTSkpxeUtjeEkxX0RDZGtMRUtFaEVpWi0zbGxPdHNYclFFWjBocjFqUE9BeEdtWVRrNENnbHVud1R2aW9rVE9tV0hTNTJydWNfWFpLaFd3ZUR4c1Q4S3J2M3M3TW5sUVBoYWFTMVFQeVRXLUw2UlBfTUY3cFZLaEFZT1FYeXJ2SU9U0gHuAUFVX3lxTE0xOUtuQ25qV19fTkRSaUJBZU5lZEhYUmxXY3J6VDlXUUdBRURlcUlrTWU5cmIzZUhpV0ZpTERFck1uMlRUUTF5MW9jWEFXclBwTDBpMDZveUVnTkh1X25BdjhOR2dhaDJiMDM1ZVJzVlpfUXIyVmo3dEMyRXk0b20zZ1FxVmE5VzZaQXAtYkE4WFVLd1hoNlZlMUtNMkV2NlpmMTJ5TFEzVkNxcVlBV3cybmFJbDEzSjRHLWVjZ0w5VHN0aVFZaG0xeVZHUHRvMHdtUGc4SEVucmVHeEZRaHZ0ZDlKWEFlb1huUFM2VkE?oc=5",
+     "source": "ET Entrepreneur"
+    }
+   ],
+   "fundamentals_unadjusted": 74.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $7M",
+    "fit": "sector Healthtech in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [
+    {
+     "date": "2026-12-16",
+     "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+     "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "makers-hive",
+   "name": "Makers Hive",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Bridge",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 45.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 14,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 100
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Makers Hive",
+   "last_funding": "2026-12-16",
+   "last_round": "Bridge",
+   "last_amount": "$1.2 mn",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Makers Hive raises $1.2 mn bridge funding to take Indian-made bionic hands global - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDJ5TGI0MmZOQTYzUnBWMVFkTEk0SGx2b2hqdWh2cFlieGNSN2JkSzFtUTdZcFg1eHZnRFh0R0xWUzFfelZOUjduaHFOSEpzZ2FtY05vMVlLaUEtOW9BME1YMk02SmlzczlMN3ZaOGJxQ0EtZ1JNem1pTmg4N1VSNExOLU5qT3hUSk9vc3F5ZlFYamNwQllQS3FfbThTd2xaaTQ1WGphV05od0dlY3ZZSk44aGp5NlhaMG5OTkRSS0hLaURRVXhLLVBmR3RKMUZyMTQyUk5nZDJCVVBEaGNtNFBETU8wdnE50gHuAUFVX3lxTE5ESU4yZjJKckliN0pTamRwckNMNlVBRlZXV2l6NE96UXVSSHFQWkJWMUxyTVhqYm9MbGdsSjRYSk45bXVPemJpcDRvODJtV1JFZWtkS193TXpXMWRCNnJBelN6TGpzSlRWU01jS1NKNS1EeWRTOUZkSG1rUW5ySXdrVXQ2RkRqejE5M1pXX3pGLWg0SjBUWjJZU3llb3dpOERhbDEyd08wUy0yN3RVMUg3OXFUUUpqZ2JvVC00aFFBaDA0ZTJMWnFKc1NEai14QVNzZElWb0dOQ0p6aW1LY3h5TlBoR2NCTUUxc3hJbHc?oc=5",
+     "source": "ET Entrepreneur"
+    }
+   ],
+   "fundamentals_unadjusted": 35.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $1.2M",
+    "fit": "sector Deeptech in thesis, Bridge stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "kara",
+   "name": "Kara",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 54.7,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 62,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Kara",
+   "last_funding": "2026-12-16",
+   "last_round": null,
+   "last_amount": "$8.2 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-16",
+     "title": "Y Combinator-backed Kara raises $8.2 million for diamond semiconductor technology - electronics.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSjJ0SE4xLVlZWXNNdGlCWFhvdXczSjhmdzR1ajhQNDI2XzJmRXdhRWkyNUp2N0VtRGFRSFRFUlVwMnROZmRNUHptdGVhNi03RXVodmRHSHd5LVQ2QzMtSVN4YmJsOURsVFhMSU5tZGxJdWs2VkhSRWR6eHBHbUFCZnBkbENPQm5rV0hQVXZuU3ZoSDhqRWlqbzRWd3RSM1UtQUNzN3RMWmZYV2tEUzBCNG5hYjQwUW5YenJmQ3FkT3NsVWlsRU1oUFVmQ3Y3dHRtUlE0TERyR0pFaEpSM0xraDR3ZHBMSUtQbjZSYm5xbVppQTDSAfgBQVVfeXFMTXl0ZWw5VTdBQ1ktYVNrcFdITGVIR1lFdnljd0pmRkVBZGdMd0J3dlQ0SUxyeEllSGJLRDJtb3VpT2NBazR2VTU2X1lqaVQ2YklfV3RlQl95WGQ5VFdrLWJqSGFtRzJBbUtZb1EtTzZ2dVVLME52OWtWVUVUdzNSLS1FLTBYNDFXdmNLMFhfSTRZY2ItMTNRaFFCREg1TFd2Q21zS3V1SzBFREVXNFQyRlBrV2hBOU9KUDhvU045UkFudXhlejhtRVBySWxtUWtIUU1hc0JOamhOaVRVcGp4d1BDNmZ5WVVCUkJHbmVMMnpYWFNVWWtPS0U?oc=5",
+     "source": "electronics.economictimes.indiatimes.com"
+    }
+   ],
+   "fundamentals_unadjusted": 64.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $8.2M; tier-1 investors: Y Combinator",
+    "fit": "sector Deeptech in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "Y Combinator-backed Kara raises $8.2 million for diamond semiconductor technology - electronics.economictimes.indiatimes.com"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Y Combinator"
+   ]
+  },
+  {
+   "id": "solara",
+   "name": "Solara",
+   "sector": "Climate & Energy",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 59.8,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 89,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Solara",
+   "last_funding": "2026-12-15",
+   "last_round": null,
+   "last_amount": "$27 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-15",
+     "title": "D2C appliances brand Solara raises $27 million funding from Faering Capital - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXpvODQ4TG1GYTdiN1ZOMjMwc0ZnNU9fYXVLY1dXREprc0xldnFPTFFCVTJtR0xfeEpoY0V4b2s5TUQ3WmUwUC1qQkx2R3QteHdlbndOU29WVHN2SXBoUWwyVWNzTlV0dkFlcXRGc1hSaExIU09naVlRTHhzVWp0d0dETmVWM215T193OTRhZnYtSlVHU2tqcnE5eDFVN0llRVNLRlZtWGx3aFFzX240ckVUYnA5STAwdTRhOTRTYnNDMm9NMWZ3MC1ILThrajZhUm02WEpfYl_SAd4BQVVfeXFMTXh5UnJpaEwwV29uMXFJOVR1Y2pMY0t0dFZzWTBTMGVaRGRKd0cxSDlFZTdfNW1HaUg3UWtLT19SMy14S01MeXh4dmlUSE9QMHpHVnJvZ0MxZjJkOHFMdl90elFnVFhxUFRnd1dWS0JJYzBxQjVGV2FqMDVvWjZySk9mSkFxcTJtQWlZMFJRZXNUUzN1SE5mOEZDR081aXN5UFRlNVFJY1RQbGxaZldjRUttMy02VDRVSll3RDI2S2RPWjZJLUItcnNMcTA2UFlVUXdfU1JPT0hTUWdFVWtR?oc=5",
+     "source": "The Economic Times"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmtkd3h3czhiLTM3LVJoR0NzY2czLThNQndYRlA1cmN1dFdnUGhzRkFfRVJDMWJUaUtpNkw5VEltaFNmOFhsQVRYQ3pPdHotUHBjLWxtd3N6UjQxYnMtY3lyXzNHNWpydTZuelhoRUJzVDR4OEtzbDhNZllYMjlBX01jVE91T0JuRG1jUEdCUTAwLWF0Rm8yTzNnWnbSAZwBQVVfeXFMUHJrZHd4d3M4Yi0zNy1SaEdDc2NnMy04TUJ3WEZQNXJjdXRXZ1Boc0ZBX0VSQzFiVGlLaTZMOVRJbWhTZjhYbEFUWEN6T3R6LVBwYy1sbXdzelI0MWJzLWN5cl8zRzVqcnU2bnpYaEVCc1Q0eDhLc2w4TWZZWDI5QV9NY1RPdU9CbkRtY1BHQlEwMC1hdEZvMk8zZ1p2?oc=5",
+     "source": "Entrackr"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "Solara raises Rs 250 crore from Faering Capital, eyes expansion beyond South India - BMI",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVjJuM0t0RndkQ2dSbnJRSk1rZEF4RW04RmtEN3lYazFCakNoTTVyRTNXdUpBd0ZQaExXUTZoYnYxbFBrbVVsTkJMdFk5X01menJNX2dtWWR1ZXpiQms2YUhpSlBITUZUZlQyYl9KamVfSXlHTjJoR2pFOHl3NnAzczhTbDNGLWdZVmlzUDdBNGxKWEU0YTlFUWJxVWYyY0V1X2o4RGdWc01lbGN1Qi1wemZsa0o5a3pOU2oyUkNsZC1OZER6Mk1DR2tpM0FiX1dieWVwb21OSzg3LUZEWkVF0gHfAUFVX3lxTE9WMm4zS3RGd2RDZ1JuclFKTWtkQXhFbThGa0Q3eVhrMUJqQ2hNNXJFM1d1SkF3RlBoTFdRNmhidjFsUGttVWxOQkx0WTlfTWZ6ck1fZ21ZZHVlemJCazZhSGlKUEhNRlRmVDJiX0pqZV9JeUdOMmhHakU4eXc2cDNzOFNsM0YtZ1lWaXNQN0E0bEpYRTRhOUVRYnFVZjJjRXVfajhEZ1ZzTWVsY3VCLXB6ZmxrSjlrek5TajJSQ2xkLU5kRHoyTUNHa2kzQWJfV2J5ZXBvbU5LODctRkRaRUU?oc=5",
+     "source": "BMI"
+    }
+   ],
+   "fundamentals_unadjusted": 79.2,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $27M",
+    "fit": "sector Climate & Energy in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "creme-castle",
+   "name": "Creme Castle",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Series A",
+   "founded": 2009,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 42.0,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 28,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Creme Castle",
+   "last_funding": "2026-12-15",
+   "last_round": "Series A",
+   "last_amount": "USD 5 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-15",
+     "title": "Creme Castle raises USD 5 million in Series A led by Sharrp Ventures - ET Retail",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbVctU2lCXzE4aGpNWXFkSVQxdVUxaXlkeWlhbGpReEJtdVlWQ1JwYnlZTWlrUXYtTVVsVWpkb3ZrY1RVUUhJZ3MzWkZXY1pQalRaUnFRanpvSjBiMkFJSnBhaGhNZkxUamU5VF9jOW9NRUJxZ21ubEVwTUFLc1hlZlpGSHhHVkZCaTJ4WGYtTlZjZVNYUWlNRjI4amo4VXVtZGhVei13TDVCRWJyX2paMjVMZVRDMjhXUVdDSEdPbmRqbFZFNndITFhneWNTOWhuOXhPZnRfbDN6ZlJZOVdiMVhBdFdXQ204YlVWcjJPemZ6QdIB9wFBVV95cUxNUjVHdUdMcGh5eE0zWGhOTnpCNlBMNkUyQXlGMS1xeHRjUmdiX2duVTZjUUl6Y3ltM1hUQy0xbEM5SVVzZWRqTnE0RVZ3S1l6RU05cG9XalBTQVgxYS1BQnRycHlHWkJEaEc1OHRNdWVDZUw1NlFTRWdQQ0JmUE1aX2JVQ25PcEJZZkZOVXFLQkJ2cEkzRk9hYloyN0tCc1ducGdqMUswajBOSzZETDVrRVI0SU5wbXFnM0VRWGRWVFJXM2NQYTdtdjIyM1Z6c21jUnpDMnNfNU9BbHYxcWM5YmlxOGtGNkswRlNlMTVLOGhTQmtBT0xV?oc=5",
+     "source": "ET Retail"
+    }
+   ],
+   "fundamentals_unadjusted": 30.8,
+   "fundamentals_coverage": 0.25,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $5M",
+    "product": "product live",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "product": "The brand sells its products via food delivery and quick commerce platforms, including Zomato, Swiggy and Blinkit, as well as its own website."
+   },
+   "articles": [
+    {
+     "date": "2026-12-15",
+     "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+     "url": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "agentphone",
+   "name": "AgentPhone",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 41.0,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 24,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "AgentPhone",
+   "last_funding": "2026-12-12",
+   "last_round": null,
+   "last_amount": "$4.5 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-12",
+     "title": "Mumbai brothers-founded AgentPhone raises $4.5 million to give AI agents their own phone numbers - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzlqbnEwVTVHZ2JrbnBQVXRZYlhUMGEtSW9nWlgwYVZKd1FoT3lCbG9yb0M0dzhXUjBHNDd2UWl5VDhXamFPVGlLTXIyZXhXcXJ0bFdmc3hySDA5N0U0V1RRemtfUnhTdTczeXNCVWlHREVtZlMxYTI2eVBycnZ0Z1UyZWdHY2xhcjJrQlpySVZCclpscFZuVHF6aTBXNzVYMVhzcGVDWUo2QkJDZkhIc2lkY0NNWlNwYnVPa1VUMDJJQWlhaXlDaGhaLTV2Y25zYTUzV0NQU1HSAdgBQVVfeXFMT1c5am5xMFU1R2dia25wUFV0WWJYVDBhLUlvZ1pYMGFWSndRaE95Qmxvcm9DNHc4V1IwRzQ3dlFpeVQ4V2phT1RpS01yMmV4V3FydGxXZnN4ckgwOTdFNFdUUXprX1J4U3U3M3lzQlVpR0RFbWZTMWEyNnlQcnJ2dGdVMmVnR2NsYXIya0JacklWQnJabHBWblRxemkwVzc1WDFYc3BlQ1lKNkJCQ2ZISHNpZGNDTVpTcGJ1T2tVVDAySUFpYWl5Q2hoWi01dmNuc2E1M1dDUFNR?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 23.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $4.5M",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "oolka",
+   "name": "Oolka",
+   "sector": "Fintech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2024,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Aditya Gupta",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Utkrishta Kumar",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 65.9,
+   "percentiles": {
+    "team": 78,
+    "traction": null,
+    "social": null,
+    "momentum": 93,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 0
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Oolka",
+   "last_funding": "2026-12-12",
+   "last_round": null,
+   "last_amount": "$45 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-12",
+     "title": "Oolka raises $45 million in funding to scale its AI personal finance agent Dhruva - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekZIZ2hRdWJTUi1WejQtZHk3dGVnT3BqMHVFVnBJejNoRkdFS3pIbDVVN3Bid1FiX0ZaclRNV1FCQXdPQWxGMHF4b0xiWUh2NkItZGdMdkxyZHVETnhaZlVqajdrdEdPM1UyamstTmd1bi1oT2QyQ05qM3VsUTE5Rmk1TFRSNV9RdnZiWXNSUllqdkFNaUhDUFpFdWV4a18yTkItZVFwc1dET2RxM0pCLWhjX040U3lxQS1IY3lPN2lIekw3VmfSAcYBQVVfeXFMTXpGSGdoUXViU1ItVno0LWR5N3RlZ09wajB1RVZwSXozaEZHRUt6SGw1VTdwYndRYl9GWnJUTVdRQkF3T0FsRjBxeG9MYllIdjZCLWRnTHZMcmR1RE54WmZVamo3a3RHTzNVMmprLU5ndW4taE9kMkNOajN1bFExOUZpNUxUUjVfUXZ2YllzUlJZanZBTWlIQ1BaRXVleGtfMk5CLWVRcHNXRE9kcTNKQi1oY19ONFN5cUEtSGN5TzdpSHpMN1Zn?oc=5",
+     "source": "Indian Startup News"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Fintech startup Oolka raises $45 mn led by Bessemer - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2E2d1dvX3VscjdrcU9CLVVNRkpacWhfNDBrLWJLX0o0N0dhRWx2eVZobm9uZmJMcFZldTlGQXZhWjB0bktJUGlucnJhelhtYkJLaEZqVF80LUh0SFNueFRqWm41UG5KWWF4NFhBM3dfVzRUMmhVMklseWRrSk9aRnRNOE1tbmRoYUNJQmlGd0lCZTE3R2x5bUp3RkV2LW0wMEdZUUFoOEtuclB2UENIMFloMGZlMXlSbTAzdDF6cXFwMnFjWUtsR0dFMV9LdmNWYUHSAdcBQVVfeXFMTnoxWXN0a2s0cnYydXFRcm1MWnNjZmVNQXQwOElnR2h4Y1ZsRlVyeTZQNUpMTF9TWGkzYURiQVlQeE9kX3dkMXRQSXFjRXBza1gzRjJFV3lCM1pCc3NQeHZXRGZpNWhtZEV5TThVS3BrZ2RvYzlQV0hnRVB0ak5fazN4LVNxZkhHTGdnN2R3ODlQMTdhYm4xbUJvQk5UTk5HYkZQbGhWcjJjNlNjYVRoUjRBbFNSbjJ5U05iWjlKU0hVNThDYjZWa1VCcmI2T01EVFZHX3p5SXc?oc=5",
+     "source": "The Times of India"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Fintech startup Oolka raises $45 million in funding | Accel and Lightspeed also participated | Inshorts - Inshorts",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDY0WWx0bnlRTEl2OUdLemdDS2d1Qmk1elF0czAtMVN5aGRxejNrN1lzanU1aHZqbzhCQUZGbmpKbElYeGhuWWVfbzVBdDBCa1RHbkRBOHRCYUVtSHlUbkx6d1lSZjVHdlF6MUVUS00wSEs5aUp6OFJzRVptUjA1QkF3ZXZ6S24zTHd4ZThCMng1OU1vSkZWRzR30gGfAUFVX3lxTE9nRmN1Q01yMUVzbHg1RTdWejd5NE1UZnlCandoeEEzcC1yYzhRcERHWHBBdEdKNW1MN250ZThHQXJJbVhlVTRNR213T0MwMVo2VkdVVkQtSVBxMDZNZW50cEdKNTVHajN3Vl8yY3hrQ2p0TGdIMXNjM0JzLTFuMDQ1bmF0NExqbVJPUkdHNEpXTW92QUZsanRwWW00Y3BvRQ?oc=5",
+     "source": "Inshorts"
+    }
+   ],
+   "fundamentals_unadjusted": 71.2,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "2 named founders (Aditya Gupta, Utkrishta Kumar)",
+    "momentum": "latest round ≈ $45M; tier-1 investors: Bessemer, Accel, Lightspeed",
+    "product": "product live",
+    "fit": "outside your thesis on sector, stage and round size"
+   },
+   "fundamentals_quotes": {
+    "momentum": "💰 Oolka Nets $45 Mn The personal finance startup has raised about ₹415 Cr in a Series B round led by Bessemer Venture Partners to bolster its AI stack, ramp up hiring, and deepen partnerships with banks and other financial institutions.",
+    "product": "It previously told Inc42 that it earned commissions from distributing credit products through the platform.",
+    "team": "Cofounder and CEO Aditya Gupta told Inc42 that the platform may introduce a paywall on its credit health management feature as demand rises."
+   },
+   "articles": [
+    {
+     "date": "2026-12-11",
+     "title": "OYO’s D-Street Check-In, Quick Commerce In 2026 & More",
+     "url": "https://inc42.com/buzz/oyos-d-street-check-in-quick-commerce-in-2026-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services",
+     "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-04-30",
+     "title": "Credit Management Startup Oolka Bags $14 Mn In Accel-Led Series A Round",
+     "url": "https://inc42.com/buzz/credit-management-startup-oolka-bags-14-mn-in-accel-led-series-a-round/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2025-10-27",
+     "title": "The ‘Instant Help’ Frenzy, PharmEasy’s Bitter Pill & More",
+     "url": "https://inc42.com/buzz/the-instant-help-frenzy-pharmeasys-bitter-pill-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2025-10-17",
+     "title": "How Oolka’s Agentic AI Drives Up Credit Scores",
+     "url": "https://inc42.com/startups/how-oolkas-agentic-ai-drives-up-credit-scores/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Bessemer",
+    "Accel",
+    "Lightspeed",
+    "Z47",
+    "Matrix Partners"
+   ]
+  },
+  {
+   "id": "atomcrest",
+   "name": "AtomCrest",
+   "sector": "Unclassified",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Pre-Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 48.2,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 43,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "AtomCrest",
+   "last_funding": "2026-12-11",
+   "last_round": "Pre-Seed",
+   "last_amount": "₹10 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-11",
+     "title": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest - electronics.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1BvZ0ZfWGVCenFLdHVadkVRVktfdXFKR1M3ZFFCMTVpMEdkYXZaMHE4cDN6YTB5NGE2dERNSE42Q1NkczhtUXlsdkpJV1I0Z0Z0THVES0pyOUtkZXkyUk5nYWlKbmtnSk5aRHRFX2N0NVF6TE9TaWc4WHJVUHN1bUV4TkdNNXVaa3I1N2REdnNsMmNHQWZJWGRtRXlwU0xRemhpbWZHRk9BamZHOG85ejNJUDRnVnlDYTROeWhjbTZOUlNMNEtQNGptLTU5eXpCdXEwOWJvTnEwY1ktQ0RBVEFJONIB6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ?oc=5",
+     "source": "electronics.economictimes.indiatimes.com"
+    }
+   ],
+   "fundamentals_unadjusted": 44.8,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $1.2M; tier-1 investors: Speciale Invest",
+    "fit": "Pre-Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "AtomCrest raises ₹10 crore in pre-seed funding led by Speciale Invest - electronics.economictimes.indiatimes.com"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Speciale Invest"
+   ]
+  },
+  {
+   "id": "curium",
+   "name": "Curium",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "founded": 2025,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Ameet Deshpande",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Siddhartha Chandurkar",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 65.3,
+   "percentiles": {
+    "team": 78,
+    "traction": null,
+    "social": null,
+    "momentum": 74,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Curium",
+   "last_funding": "2026-12-11",
+   "last_round": "Seed",
+   "last_amount": "$9 mn",
+   "discovered_from": [
+    {
+     "date": "2026-12-11",
+     "title": "Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5",
+     "source": "ET Entrepreneur"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Who does ChatGPT recommend? AI startup Curium raises $9 million to help brands get picked - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJUamc0UXRqZVZDYTJYWW5jMGU2WmZMbFVzbmRhNkxURmxxZVdndWY1YjRxSUNkUmlETWJqc2tteXRHNGRsSXN5VHpCZms3NlNheWk4YzFiUWtPSU16b3F6YnE0eE1XZTNiaS1zVEhWLWRNOEVWUW9ja0hacG92QXRYaVpaeTlEUjEzOWFqa3lVNFhrbGxNSmwxLU9uOWhmTFljY3BFQnFkSFBkcUNvRmtQdXlVWmpaSF9GdFdhUm1WOGdLSXRTNVg2aUJvN03SAc8BQVVfeXFMTTVSVGpnNFF0amVWQ2EyWFluYzBlNlpmTGxVc25kYTZMVEZscWVXZ3VmNWI0cUlDZFJpRE1ianNrbXl0RzRkbElzeVR6QmZrNzZTYXlpOGMxYlFrT0lNem9xemJxNHhNV2UzYmktc1RIVi1kTThFVlFvY2tIWnBvdkF0WGlaWnk5RFIxMzlhamt5VTRYa2xsTUpsMS1PbjloZkxZY2NwRUJxZEhQZHFDb0ZrUHV5VVpqWkhfRnRXYVJtVjhnS0l0UzVYNmlCbzdN?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 70.4,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "2 named founders (Ameet Deshpande, Siddhartha Chandurkar)",
+    "momentum": "latest round ≈ $9M; tier-1 investors: Nexus, General Catalyst",
+    "product": "product live",
+    "fit": "Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "💰 Curium Nets $9 Mn Emerging out of stealth mode, the AI startup Curium has raised ₹83 Cr in its seed round led by General Catalyst and Nexus Venture Partners to bolster its content optimisation stack and ramp up hiring.",
+    "product": "The startup develops a platform that helps brands create and optimise content to influence buying decisions made via AI platforms such as ChatGPT, Google AI and Claude.",
+    "team": "We do the O in GEO,” Curium cofounder Ameet Deshpande said."
+   },
+   "articles": [
+    {
+     "date": "2026-12-10",
+     "title": "Paytm’s Year Of Profits, YouTube’s Voice Police & More",
+     "url": "https://inc42.com/buzz/paytms-year-of-profits-youtubes-voice-police-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+     "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-08-19",
+     "title": "The Enterprise Fight Against Runaway AI Costs",
+     "url": "https://inc42.com/features/the-enterprise-fight-against-runaway-ai-costs/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-08-03",
+     "title": "30 Startups To Watch: Startups That Caught Our Eye In July 2026",
+     "url": "https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-july-2026/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Nexus",
+    "General Catalyst"
+   ]
+  },
+  {
+   "id": "healthy-binge",
+   "name": "Healthy Binge",
+   "sector": "Healthtech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 41.7,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 10,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Healthy Binge",
+   "last_funding": "2026-12-11",
+   "last_round": null,
+   "last_amount": "Rs 7.5 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-11",
+     "title": "Shark Tank India-featured The Healthy Binge bags Rs 7.5 crore from family office Avacado LLC - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX3U5VktlRG9fc2ZwTU9WV0Q5YVhsN3FpcWJjUWk1NkFnbHVtYzh6ajJBQ1cxVDB6dElDXzZDd3BYVE55blduWENpWXlpY0lUd1J5b1ozZ0EtYjA3aWI5OU5ILS10MDJKT3YwcXV1dFgxNHdaQnpVTlJRYTE2V3J2b1cyU21rdndmaTRxMFc4cHNXWnhsQnAzWlhINV83MzlkRzFfVnRqMFJsUGNkbG1MZ0pPZ2RJanhZakhNNkRVTHZRd21ZTXNsMDVqbHlyb0lMQXQtMNIB1AFBVV95cUxPX3U5VktlRG9fc2ZwTU9WV0Q5YVhsN3FpcWJjUWk1NkFnbHVtYzh6ajJBQ1cxVDB6dElDXzZDd3BYVE55blduWENpWXlpY0lUd1J5b1ozZ0EtYjA3aWI5OU5ILS10MDJKT3YwcXV1dFgxNHdaQnpVTlJRYTE2V3J2b1cyU21rdndmaTRxMFc4cHNXWnhsQnAzWlhINV83MzlkRzFfVnRqMFJsUGNkbG1MZ0pPZ2RJanhZakhNNkRVTHZRd21ZTXNsMDVqbHlyb0lMQXQtMA?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 25.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $0.9M",
+    "fit": "sector Healthtech in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "freshleaf-tea",
+   "name": "Freshleaf Tea",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 45.8,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": null,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 0
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Freshleaf Tea",
+   "last_funding": "2026-12-10",
+   "last_round": null,
+   "last_amount": null,
+   "discovered_from": [
+    {
+     "date": "2026-12-10",
+     "title": "Ludhiana's tea brand Freshleaf Tea raises funding to expand range of blends and grow its team - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai1VZXR2VUhyTjVrVjlxVnNBQUdHeEtSdGhXczROaWFoUGlraGJTTzliWlhON2Jtbk1xOU5mbVhYM1hNRnVSTWQ4bmV3S0RCQjVYSkxMZEIwU1hOSXhFRkRfaVJoVEQ5bDZpMmRmejVxT1JULWJ3NlVwQzNUOFJaWHk1X0Y0MGxtY2c2TldmdWRSMmJqM1dMT1FyZzlCVUs0QjdlWm1FeExkUzdidTJDRkJPZHZKMmVGVW5YQXZEYmpiY2tjQnVPbUdmMUlqb3d0RkhySkVR0gHWAUFVX3lxTE9qLVVldHZVSHJONWtWOXFWc0FBR0d4S1J0aFdzNE5pYWhQaWtoYlNPOWJaWE43Ym1uTXE5TmZtWFgzWE1GdVJNZDhuZXdLREJCNVhKTExkQjBTWE5JeEVGRF9pUmhURDlsNmkyZGZ6NXFPUlQtYnc2VXBDM1Q4UlpYeTVfRjQwbG1jZzZOV2Z1ZFIyYmozV0xPUXJnOUJVSzRCN2VabUV4TGRTN2J1MkNGQk9kdkoyZUZVblhBdkRiamJja2NCdU9tR2YxSWpvd3RGSHJKRVE?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 0.0,
+   "fundamentals_coverage": 0.05,
+   "fundamentals_evidence": {
+    "fit": "outside your thesis on sector, stage and round size"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "cleora",
+   "name": "Cleora",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Pre-Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 37.8,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 1,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Cleora",
+   "last_funding": "2026-12-09",
+   "last_round": "Pre-Seed",
+   "last_amount": "₹2 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-09",
+     "title": "Jewellery startup Cleora raises ₹2 crore in pre-seed funding - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnE1VEEwZXJrS0QxNDduSlZremRfQml1NzFZNWZVa3NESElLWC1pM181Z09oQnI1UUZUM1ItT2NVVFNQUUtmdjBSS3JLT3lBbFY0QnhIWmtsQTFhcUd4dmpvRzFzaklvSmxmRlpCeHI1TTFGS3JFaVluU0l5SjJDc2tneWNDelJTN21Nb1JCM19sS2tIc1pkVkI5Z1ZjUGJCNzBQSXh3R3F4MGRQRFBiR2xTMks1S3M1S1pONFhsVWxzaFFoMnkyelRPd3dKekXSAdQBQVVfeXFMT3c2Q3M4aXFKRkpNa1QxZ2NfQzdFbTFJaUt5M0JLRW11UzR1TXdCYkppRXp1SEc1Z3A3WVJDRDdYZ2p4SjFtSjZaajFwdFFDajlzclFORU9yb1pCSmZoNnJYMF9LaVhUMzY2aE0xNzdPdGNJZ1NidjlENUhEM00yUURnWU1mYjVNcXl0VTROVmxkbEFnUHI4MUtGMjJTZmFQSjR4QldBakl0bG9XXzUySzh5TVIza3psdTUybFV4amFjS1FfVGw3X1Q3c0dNbUZoYkZkc3k?oc=5",
+     "source": "The Times of India"
+    }
+   ],
+   "fundamentals_unadjusted": 13.2,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $0.24M",
+    "fit": "Pre-Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "basil",
+   "name": "Basil",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Series A",
+   "founded": 2024,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Rajagopalan",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 45.4,
+   "percentiles": {
+    "team": 28,
+    "traction": null,
+    "social": null,
+    "momentum": 71,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Basil",
+   "last_funding": "2026-12-09",
+   "last_round": "Series A",
+   "last_amount": "₹60 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-09",
+     "title": "Basil raises ₹60 crore series A led by Vertex Ventures SEA & India - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUG9RMjRuNEJ4cVdVUUhldDRsei10OGNpUlp3YXJ5MHBWcUJCbXh3OGF0ODVBYlFESHhfdVVNY2JGc2RDZGg3VGx6Z0xtRnNvVFFMQ2hSa284N2EtV1o1eXB6MWRjMzB6RkZHTnczZlhERjVUZ1B2UFc4VXVPaVpRLU03blBxSHE5RldPbHdSVWhBaU5pOWE3amthX1RrbWxaYzkxUUlxVTM1YlNuYkZNeWVUMVJrRWxhbTI0anA3RFVhT2xFVElLNHo2MG5KRmdEZkHSAdcBQVVfeXFMTUJzN1R1M2kwdERuTG5wZzdLUWhiOXJyQ3Z0eUFveU5lZDdpRWdhOFpEYXZiRE5YTVBadVp5dFlpYUtTZ0U3OUw2dGY3eHRfa0E4OEp3S0tKYzU3SGNnckNVRUlDMm9mcDZWVDZKamZzR0o0UGp1R1NhbW9PLWVlcHphc0U3NS1Mak43ZjRpYzIwLTJ5THJFbm9Xb3pyZU9kTVhnYWRZUklLMlRjRmp4ZFlveVF5RUJyZ0E4am5JR1RtRW5vMXlrVldzVEp0MFNVOEhjU1hIVXM?oc=5",
+     "source": "ET Entrepreneur"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 43.9,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "1 named founders (Rajagopalan)",
+    "momentum": "latest round ≈ $7.2M; tier-1 investors: Prime Venture, Vertex",
+    "product": "product live",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "D2C kids’ lifestyle brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by Vertex Ventures SEA and India, with participation from existing investor Prime Venture Partners.",
+    "product": "Basil sells through its D2C website, Amazon, Flipkart and quick commerce platforms such as Blinkit, Swiggy Instamart and First Club.",
+    "team": "As we expand into new categories, we expect to double our customer base in the next phase,” cofounder and CEO Rajagopalan said."
+   },
+   "articles": [
+    {
+     "date": "2026-12-09",
+     "title": "D2C Kids’ Lifestyle Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-02-24",
+     "title": "D2C Lunchbox Brand Basil Nets $2 Mn To Expand Product Portfolio",
+     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-nets-2-mn-to-expand-product-portfolio/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Prime Venture",
+    "Vertex"
+   ]
+  },
+  {
+   "id": "clarc-ai",
+   "name": "CLARC AI",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Pre-Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 38.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 4,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "CLARC AI",
+   "last_funding": "2026-12-09",
+   "last_round": "Pre-Seed",
+   "last_amount": "₹3.25 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-09",
+     "title": "CLARC AI raises ₹3.25 crore in pre-seed funding led by MGS Ventures - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXJvRnFxOW0zTFFIXzF4Uks4X0FBdGJXWDZ1UDMxYXRCQUNDbHFwQVFvMTVDSDF1UkJ1eTVVRHotRlhtV0JJUUxXRGJYU3FiZkdjS0NMaFkxSElfbzluT051UW9STGdhN2JiYUVVVDZQMHNMTlJPcTZ1TGZhVmRNYTUyUXJZamxhQnNhUHdRNkkyRE9jZHAzYkd1Uy13ck1vcldnZGZMZy1LZWdKWGxKVHExdjZTZnJXNkVLMFRJclVkUmVyay1MZmJ3NV85ZDFxb0VCWVpB0gHbAUFVX3lxTE5iTVIwV0tfNUNReFFwdE96VnMxc3kxeEJlR3d0YnlwZ3V4SGowSWdYMWNtV21Za0tZNlBmV3BLMFhPVmthQUxVU1JLX0tua0lnLXNqY0pfdy01RlBkMkdTN1pKNm1pWUR0djkzbE9haDlZS1hMYmlvWGRrRWR5RXFURWxLTHRKNVdKbGNMTU4yTWRBNVdycmFXR3FVS0JOQlhtR1g1alhZSm1YdXJMeE1PZTZTRWlfeTRKRWJMY0RtbS1YTklxdkJUdFp3Q0dDZXlBTEJ0TzdlbFpDOA?oc=5",
+     "source": "ET Entrepreneur"
+    }
+   ],
+   "fundamentals_unadjusted": 15.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $0.39M",
+    "fit": "Pre-Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "earthen-energy",
+   "name": "EarthEn Energy",
+   "sector": "Climate & Energy",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 50.7,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 46,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "EarthEn Energy",
+   "last_funding": "2026-12-08",
+   "last_round": null,
+   "last_amount": "$4.2 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-08",
+     "title": "EarthEn Energy raises $4.2 million to turn industrial waste heat into usable energy - CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblRrZVdmNHpCTkY2ZGY4T1lXSnBGMHpfd3dVSHJHWVR5ZG9nT2RNalVxSHk2UGhsbFhIU3B6STBFSm9kN3ROeVktM1kwN2NRV3NSOGwtd2Z6SmlGdkpDZ3BKLUZ2TC1QU1llMzQzRVE0N2cxUVhGemNXakduZGptOVFoTTY2YlpUaHZXeFpGZWZ0cnJLVnFSZy16UGd0R1RLU3JaSEV2TmVRRE94OW5BQWp1TjTSAboBQVVfeXFMUFgxS1hvRXJTekxZYllnY01UcDllX2R2TzZQOW1pYm1WN20xVHpSWXdZTV9iZXhwV096YVlnQ0NWVDNCUTJQSVQ3c2Q0T1IwTlpxbkdpaW1MX3BGb3BKNmctWEZxWFRZNUQ3TldQbTR5dHFJVWNnWWt4Rl9wUDRGVFJIWWxFQ2dFVG9tVDNVQk5QeGFIUkRoRVlMU2MtTXVKTXdXd1ZpN3VjQ3dsOUc4WkhQaGhxbUF4Y0VB?oc=5",
+     "source": "CNBC TV18"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "EarthEn Energy raises $4.2 million in round led by Transition VC - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjgycGhtSnVxLS1UVElPczZqbVl3aDFSVUN6YnRhT3Fkand3WWxaVjBSUy1ienJjbUcxLXl4Sy01OEtfVDRFUHQ0Z3ZXTEFJUld4ZloyMUl6eGwtSlNfT25hRkV6eWZhUjZHMGpnZnBva1FQLUd5WXNSWWczV1ZyZ0N5NS1FSDFVME0wQU9RbDA0RXRNenE5ZjlhX3drYnlwT1AwUEREcVFBY1FhSjk0TWZnSzhLM3FEeDlaSWFhUUNvS2lHYl95THVB0gHPAUFVX3lxTE9nZDgwdExDSVV5Um5rVkxVekdHdVBaR2p6enFNdG5TMmxFTTFmb3RqVnk3eUNPS2FNUm8wbjZyN3Zzd3FVQm8wR2w2ME9wdGpoTGphT1c1VWw4aEFxWHQ4LWoyUFJrSElOcmRfM3VvNUs1THp2b3BjVi1GZGItb3A3NWxFNkhTc0FSeFRSaDBLNzN0R3BZZDMzSjhMX3NhZTVaSzk4TnlvM0VFSDBqdlZ5OWZrNlIxb2J3WWQxY0l2a05HQ0F3c0F1dTVBYllMcw?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "fundamentals_unadjusted": 52.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $4.2M",
+    "fit": "sector Climate & Energy in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "comify",
+   "name": "Comify",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2025,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 58.5,
+   "percentiles": {
+    "team": null,
+    "traction": 88,
+    "social": null,
+    "momentum": null,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 0
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Comify",
+   "last_funding": "2026-12-08",
+   "last_round": null,
+   "last_amount": null,
+   "discovered_from": [
+    {
+     "date": "2026-12-08",
+     "title": "AI startup Comify secures funding from Lenskart to expand in US - MediaNama",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUx6Y3pfUE14bVQxajY2RGZKSzZBMEpqQzkzRl9ubEo2WDBvMjRBQUFCUEJOLU5Mbzl3alBRMklNODBtdDRHVlFaellHMHN4X05DMlJRQzROM3JCRnd1bnNKZHE3WW14WHJSdjVxczNwUDRSVUZxYkczbmM0WkllcHRB?oc=5",
+     "source": "MediaNama"
+    }
+   ],
+   "fundamentals_unadjusted": 67.0,
+   "fundamentals_coverage": 0.3,
+   "fundamentals_evidence": {
+    "traction": "50,000,000 customers or users",
+    "product": "product live",
+    "fit": "outside your thesis on sector, stage and round size"
+   },
+   "fundamentals_quotes": {
+    "product": "Top AI Stories From India & Around The World Lenskart Backs AI Startup Comify : The eyewear retailer has invested an undisclosed sum in Comify’s first funding round after using its platform.",
+    "traction": "The startup claims to have scaled to 50 Mn customers in its first year of operations, delivering over 1 Bn decisions so far."
+   },
+   "articles": [
+    {
+     "date": "2026-12-09",
+     "title": "Indian Startups Chasing Enterprise AI Gold",
+     "url": "https://inc42.com/features/indian-startups-chasing-enterprise-ai-gold/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": 50000000,
+   "lead_investors": []
+  },
+  {
+   "id": "arkle-energy",
+   "name": "ARKLE Energy",
+   "sector": "Climate & Energy",
+   "sector_inferred": true,
+   "city": "Hyderabad",
+   "stage": "Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Jeevith Reddy",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 38.8,
+   "percentiles": {
+    "team": 28,
+    "traction": null,
+    "social": null,
+    "momentum": 18,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 100
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "ARKLE Energy",
+   "last_funding": "2026-12-08",
+   "last_round": "Seed",
+   "last_amount": "₹20 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-08",
+     "title": "ARKLE Energy raises ₹20 crore in seed funding round led by Nikhil Kamath’s Gruhas, pi Ventures - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWZkejV4dWRsenlhRGZ1UTBicG1kSUszRHR1dDRLS3d3VzdVV25GTHVtbk42S2dWVi1lengwaVo0Q05weGh0ejE5Ri1PWVV3NXhja3lQUGQ0R1FxMTZUNms4TWhuTVNRd3plWW5xQXdzcE1scktUZEdYN2hQdllVb3dydXY5a2txUVVKWUQ3c0E4bEUtczZXakVndnFWVXdkZWZpYlBCR3ZrZVVFeWdSS2dlc0VIOHdDSThCMWRuLU5LSU4ybXFzYjJVdTFZZHgtRXo5YTRxeUswMFJLZGxBX01Obks1QkZmTW5YX0pjNFd1R2UxQWtB0gH8AUFVX3lxTFBpbDAzUkhZUlFuUl8xMmgxSTZPR2haSFdWRFI3bXpjRzloUlNhcUFQLUl6ajdhOWMzWGV3bWRYUXh3c05SbzNVaEtrb3daSkZNYWl4YzJ0N0tCY3R6ZTVvYTMyTzR6LU5sN1VrWV9OLU9RYV8waVRxUHRUdFpTSTdRaFNMUFY1eW5JUFlmbDd4Qlh3Z3MzV2E1UjRjV2dCc3U1dmlCeHk1R01ORmIwU2tVMkxPaEs3bVVETGQyZ0JtWXhYMWlhbE1EcGZ0NmxTRDJhLVJnVFdXZ0J5YlI2TDVHZk9ncWZBWmxMckc4R3RXdnBiNmlQREF2dkc3Qw?oc=5",
+     "source": "ET Entrepreneur"
+    }
+   ],
+   "fundamentals_unadjusted": 35.1,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "1 named founders (Jeevith Reddy)",
+    "momentum": "latest round ≈ $2.4M",
+    "product": "product live",
+    "fit": "sector Climate & Energy in thesis, Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "product": "The startup will use the fresh capital to expand manufacturing capacity, invest in R&D, advance its commercial order pipeline and grow its team.",
+    "team": "“This round builds our 100 MWh plant, and it is the point where we start thinking in gigawatt-hours,” Jeevith Reddy, cofounder and CEO of ARKLE Energy, said."
+   },
+   "articles": [
+    {
+     "date": "2026-12-08",
+     "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+     "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "coram-ai",
+   "name": "Coram AI",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 49.6,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 65,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 0
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Coram AI",
+   "last_funding": "2026-12-07",
+   "last_round": null,
+   "last_amount": "USD 66 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-07",
+     "title": "Coram AI secures USD 66 million in total funding for security software - TechGig",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelB0b0xoWC1OWDhjUTRxcjNlQ1I3Q1o5VUVNMEduZEF5aGcxYTh0LVRzckJab1MyQlZQOFhmWVZLYmJkNUd4MUxFRFhndXpYLWZqci1nN0p4RnhLaTVMYUxMOVlVUnZ5VHVLNnhtVmZYT3ZNS3dNMVFscV9jb3p6WkZsdjNjY3dja1RTa2NxaXlpbEdQWDN1YmdCUHYwOEtYS2pyaExXUjVCN2NxeHE3NFQ4dW5rMXBFQ2N30gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5",
+     "source": "TechGig"
+    }
+   ],
+   "fundamentals_unadjusted": 48.8,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $66M",
+    "fit": "outside your thesis on sector, stage and round size"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "pathnsitu",
+   "name": "PathnSitu",
+   "sector": "Healthtech",
+   "sector_inferred": true,
+   "city": "Hyderabad",
+   "stage": null,
+   "founded": 2013,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 47.0,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 38,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "PathnSitu",
+   "last_funding": "2026-12-07",
+   "last_round": null,
+   "last_amount": "Rs 105 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-07",
+     "title": "Biotech firm PathnSitu bags Rs 105 crore to take its cancer diagnostics play global - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcDRMWmZ1U1FaUmFrTHBobERKcmpEbWJVM3dIdnZpYXZCdmJxRVdQVWdtTWRvQWpUTnd4QVdSOUtpNEtPMHpSN0hiZlo0NEdFa1hqUGZodkxLMWxpbUNMTHlBd0JpT1dFcE9GWk12ay1GSGlHVFhob3BfU1pubGNGOHJEVjJnWHB1aTVUeDBGS2hXWTZqSkR1SzlRbHVfM1VSUWQ5d3VhcWxST0xIbDZFd1I1aUhlNDNQMGJ1QVB4bWdyT0pHcWFLcTg1bjZLM3g3eEZvbW5QN3VfNTJ3YXhFLUpBMm_SAeoBQVVfeXFMUFMzb2VGTlVBMFl2UVFrdzJsX0I5ejZsTEFodVdHZ2JkMzdydGlKV3JoaXRJZzV1bm5uVzRyNmF2YjBHdEwzbnN0eVVNbWNrWG9SUG5pd01lb3F2aVBLdWJLV3FaTm9kNTVsaXp3bF95YkpPYkhGejJuTjZOMGZQOWV3REd5VkpXODVVY0p2X0Jad2JkNE5Lc1A3NkdlNVdjMlROMHJ0aTNLQ09nclJNdFZ2STB1RmloQmk1aFFvWVM0SnY4MGVzQU11THdscmE3T1VlTHR3VXRXdVUwaUc3WG5TVkV2bmRLeFVB?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "fundamentals_unadjusted": 41.0,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $12.6M",
+    "fit": "sector Healthtech in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "trackk",
+   "name": "Trackk",
+   "sector": "Unclassified",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2021,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Gupte",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 42.7,
+   "percentiles": {
+    "team": 28,
+    "traction": null,
+    "social": null,
+    "momentum": 60,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Trackk",
+   "last_funding": "2026-12-07",
+   "last_round": null,
+   "last_amount": "$8 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-07",
+     "title": "Trackk raises $8 million from Z47, Lightspeed, Info Edge Ventures and others - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMHM1OUlyOW1uc3JwOUQ5aGVIaDJVWlZCUFpxMUxqZVkxNFIzdWl5U18zWGZkbGkxc2wxT19mTldYQ1dJVHV4d2dFYVY0QV9OVU9Jc2g1UXh4aHpfejVLZEd2Rl9lZzJDX1h1d0R1bVJLZklJeFRjc0RRWEYwejUxMjBKWmNFT0dhdWtwY21kdVgxUmVyM2hlTGptTmZCT0lTWDJBa1Jqa09wcUM1cDRXa213eXdZWFo1a2xMeDhsSVlMYkREZ3o0Q1RZdHJsZEs3TWlEMnM5VdIB3AFBVV95cUxPeHA1MzV0MDQ0ZEhESkhPQUdZYzd6T2o2Nm1SR0lKYWQxdVE3dXc2YVE5Y2gxeml3VnJDS1dBaHFqS1RLSHN6ZXJFa2pFeDVLNkVoUGF1Tk9BcjRnMWpkcWF6dnFFcUY3RUVrTnZFYWRHZmlHNkxKcWEtWjB1cHJiNkd6YVlLVGxrSWVOSTZqQnhsaFgxUVdsSFROWHlOYXVFSlBsWGpBbWVJbzhzR3M4b0gzeFdWdGpuWnVuekJVczJTel9IMVpfR0M1ejhQZHpfRzZfY3RTaXI1RzVq?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "fundamentals_unadjusted": 40.2,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "1 named founders (Gupte)",
+    "momentum": "latest round ≈ $8M; tier-1 investors: Z47, Peak Xv, Lightspeed",
+    "product": "product live",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "🏦 Trackk Nets $8 Mn The Gen Z-focused investing platform has raised nearly ₹75 Cr in its Series A funding round led by Z47 to fuel product development, bolster its tech stack, scale up user acquisition, build its team and expand operations across India.",
+    "product": "🏦 Trackk Nets $8 Mn The Gen Z-focused investing platform has raised nearly ₹75 Cr in its Series A funding round led by Z47 to fuel product development, bolster its tech stack, scale up user acquisition, build its team and expand operations across India.",
+    "team": "Currently, a user takes 7-15 days to make their first transaction after registering on a trading or investing platform, cofounder and CEO Gupte told Inc42."
+   },
+   "articles": [
+    {
+     "date": "2026-12-07",
+     "title": "The Microdrama Script In 2026, Weekly Funding Rundown & More",
+     "url": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Trackk Bags $8 Mn From Z47, Samay Raina, Others To Tap Gen Z Investors",
+     "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-05-23",
+     "title": "From Scapia To Mythik— Indian Startups Raised $92 Mn This Week",
+     "url": "https://inc42.com/buzz/from-scapia-to-mythik-indian-startups-raised-92-mn-this-week/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-05-19",
+     "title": "Investment Platform Trackk Raises $3.7 Mn To Strengthen Broking Infra",
+     "url": "https://inc42.com/buzz/investment-platform-trackk-raises-3-7-mn-to-strengthen-broking-infra/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Z47",
+    "Peak Xv",
+    "Lightspeed",
+    "Blume",
+    "General Catalyst",
+    "Rainmatter",
+    "Info Edge"
+   ]
+  },
+  {
+   "id": "blur",
+   "name": "Blur",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 48.3,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": null,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 30
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Blur",
+   "last_funding": "2026-12-05",
+   "last_round": "Seed",
+   "last_amount": null,
+   "discovered_from": [
+    {
+     "date": "2026-12-05",
+     "title": "Fragrance startup Blur India raises seed round from The Chennai Angels - Dealroom",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkZleTNDbVM1d3hzeGh1enZSZTk4cnBzeDlwRE5nc1NNMnd5MXdFMlVMVEJ5QzZVMUYtMkhZZ2lvRWJtZHVLcDdta2hZcFd0bHdxNE1PTFJrbHJrY3VHeXJ5X09fSFAxZDlMOE54QkVfU0ZmekhSX3NubEtLbEZqNS16aUotdDRRdTBBTnJIa0w0bUJMNm1NTVYtSFJoNGtFTmpXTEpwUQ?oc=5",
+     "source": "Dealroom"
+    }
+   ],
+   "fundamentals_unadjusted": 30.0,
+   "fundamentals_coverage": 0.05,
+   "fundamentals_evidence": {
+    "fit": "Seed stage in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "soketai",
+   "name": "Soket AI",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "founded": 2019,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Abhishek Upperwal",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 50.8,
+   "percentiles": {
+    "team": 28,
+    "traction": null,
+    "social": null,
+    "momentum": 89,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 30
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Soket AI",
+   "last_funding": "2026-12-05",
+   "last_round": "Seed",
+   "last_amount": "USD 27 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-05",
+     "title": "India AI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI - TheWire.in",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOTdncXFXWFlMOUV5MWs2VVN3V1JULVI3WW5ETW9Ba3BPWkk2VWVtaHg2OTMzTW9mb011UGZxc3NFaTFRcXRwTTdZUllLY2RZeXp3UmtNbjNOLTVXNndPNHRIUjFLQjJpZU9qT0xfR3hrUUE2WjBBdktIc3FiZ1NzOTNrVF9lQnpoblVTYkZzQkVpOTdFNWZNNHJxT1NOZDdUNTJLcEtkOGRtSXIzU3Q2U0RhaTBmTHFUMU90cEx6cWdjMFlZakh1S0ZjVGZuRmlaMTd30gHTAUFVX3lxTE85N2dxcVdYWUw5RXkxazZVU3dXUlQtUjdZbkRNb0FrcE9aSTZVZW1oeDY5MzNNb2ZvTXVQZnFzc0VpMVFxdHBNN1lSWUtjZFl5endSa01uM04tNVc2d080dEhSMUtCMmllT2pPTF9HeGtRQTZaMEF2S0hzcWJnU3M5M2tUX2VCemhuVVNiRnNCRWk5N0U1Zk00cnFPU05kN1Q1MktwS2Q4ZG1JcjNTdDZTRGFpMGZMcVQxT3RwTHpxZ2MwWVlqSHVLRmNUZm5GaVoxN3c?oc=5",
+     "source": "TheWire.in"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOFZVTnRqc3ptbHNrbzdObDlNWlZDUFJfMEtaaXpyMVBnNjR5UF94ek9pbTk5QTE2Z1ZmdDlHRk1vSzFhZXpta0lJN3JvckpkUEhiM2hPWEFXQVpkWnJUOXNDT1htei0zYzRCbE5ZSWtEZzlGX1dKcm01cFhac3NUVWV5X1NrYXU0NzktNW1ZNlRzbnNWcER0UWpvYUMwYnZXSzdnUjJqQlRRVGpROFdjcnZXOTZoRjNvLUlOMHVzaTdvR1VvcUtJVHdn0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5",
+     "source": "ET Entrepreneur"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTJ3UjBjUURxRlRoX1RZZi1GUm1wRkh4eDBLY1FieGhld19Jd1lVSWZsNDRWMlNLVWpadlMzTTNPcHRQR25Kem10NGRqMTQyM0N4bzA2bTFXN2ZNOEpPakxzV2FMR3BmOWo3X1MySDRxZ3JBTFdub3pEOFlhRHdMRmNBS3k4c1ZRMlI5bGF3amlFQQ?oc=5",
+     "source": "YourStory.com"
+    }
+   ],
+   "fundamentals_unadjusted": 51.0,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "1 named founders (Abhishek Upperwal)",
+    "momentum": "latest round ≈ $27M",
+    "product": "product live",
+    "fit": "Seed stage in thesis"
+   },
+   "fundamentals_quotes": {
+    "team": "“We are trying to create the core foundation for India, on top of which several logical use cases can be developed,” Abhishek Upperwal, founder of Soket AI, told Inc42.",
+    "product": "Alongside its foundation models, the startup is building Loop, an agentic harness platform."
+   },
+   "articles": [
+    {
+     "date": "2026-12-02",
+     "title": "Aakash Ownership Battle Ends, 2026’s Star-Studded Bets & More",
+     "url": "https://inc42.com/buzz/aakash-ownership-battle-ends-2026s-star-studded-bets-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+     "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "Soket AI Raises $4 Mn From Bajaj Finserv To Expand Its AI Model Horizon",
+     "url": "https://inc42.com/buzz/soket-ai-raises-4-mn-from-bajaj-finserv-to-expand-its-ai-model-horizon/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "baaz",
+   "name": "Baaz",
+   "sector": "EV & Mobility",
+   "sector_inferred": true,
+   "city": "Gurugram",
+   "stage": "Series B",
+   "founded": 2019,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Sharma",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 52.0,
+   "percentiles": {
+    "team": 28,
+    "traction": 62,
+    "social": null,
+    "momentum": 82,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Baaz",
+   "last_funding": "2026-12-03",
+   "last_round": "Series B",
+   "last_amount": "$5 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-03",
+     "title": "Baaz raises $5 million in Series B first close led by BIG Capital - ET Auto",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPblZYaGJISjNXRmlUOHVQRkp4NHZzNlFZMV9PVjYwdU9zQkhyVjhiaG1aZENkaXBJZWtKWlBhRTdEVkFNN0RQTGJoNDBQa1VDRTdnVWN4S0VJQWkxdnBhaTlYZkVjVmQyaGNxb1l5T21YdXNGR0Y4YWM0Q2tCQTQ4cW1EdmdNNExmcmpoenNlc3BXZXkwbV9YVkhBOWdUNkFNNVdKQng0em1obG9yVEtmazVxelc0TGxtcWVzZEY2YThZY2hmQ013QmNmSGNmQWvSAdQBQVVfeXFMUHh6V19OZUg3OVREeFZYZDdocEJXTFgwYnVaTU1lUlNaZkFMRkNmbGQ3RG9xV3ZORGVmMElsUXR3ZVVfZjNReFZrZjFxUFlkU3p3UE5wMGtwOEltVVFUVzNDOVBtTUFRdXMzYktYR1BYMkJDeERUdDFjMGEteVpoZ05kNU5nc3dNWWIxUmRZQVdmalJMNHh5TzVURVZRR0lLRTN5Mm5pYVVhcXV2ZFAxMGJOZU93WGh0WDdQY2RoR2YwU3QtejlmUkRoYXJpRkFlVmNyZnU?oc=5",
+     "source": "ET Auto"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhtdlFVZmozOVRMZTJIUExJSFhOeEEyT0JzR1FVa0ZjeE04YnctR184S1RKU2hPb2x0R1RUb25COGZrY3JGVEJPMFRZSWJSR0VwUmdIUU1UN0RLbjlHNTdjMzhSUEFYWHBrS1BWeDRKNnNPazN6QnBxdUFLNEYzTy10cnYyR29HOFVpUThRbmp4X0JVWFpsNnlRRkpma1RrTUJlYzU5YlhkM1FfZXfSAa4BQVVfeXFMTXc4bXZRVWZqMzlUTGUySFBMSUhYTnhBMk9Cc0dRVWtGY3hNOGJ3LUdfOEtUSlNoT29sdEdUVG9uQjhma2NyRlRCTzBUWUliUkdFcFJnSFFNVDdES245RzU3YzM4UlBBWFhwa0tQVng0SjZzT2szekJwcXVBSzRGM08tdHJ2MkdvRzhVaVE4UW5qeF9CVVhabDZ5UUZKZmtUa01CZWM1OWJYZDNRX2V3?oc=5",
+     "source": "Entrackr"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Gurugram-based Baaz raises $5 million in funding from BIG Capital, Rapido's Aravind Sanka - Indian Startup News",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenI5aEdHNy1WM2MyNVpNRGJqV2JpcmFMTVRla2VnNU1ERXphRUdwMWhEMVIxeXNsX2lIZzB3bnc3SXRHVlNvUFhrSERCRG1zd1V0TzZOZnpFeFJuS0FPS1JXS2pDT2RZNHpfVDlBb290NzB2VGdoMFJPbl9MeXBiQnY2UU96akJraEpKY1pZUXRVelRJY3Fsa19OejV4X1JQbUhick5JbnNjNDIwMGlKbVRfdlluYW1GRXo4RTNjOUgtR2kyNkFRYU5MRl9od9IBzgFBVV95cUxNenI5aEdHNy1WM2MyNVpNRGJqV2JpcmFMTVRla2VnNU1ERXphRUdwMWhEMVIxeXNsX2lIZzB3bnc3SXRHVlNvUFhrSERCRG1zd1V0TzZOZnpFeFJuS0FPS1JXS2pDT2RZNHpfVDlBb290NzB2VGdoMFJPbl9MeXBiQnY2UU96akJraEpKY1pZUXRVelRJY3Fsa19OejV4X1JQbUhick5JbnNjNDIwMGlKbVRfdlluYW1GRXo4RTNjOUgtR2kyNkFRYU5MRl9odw?oc=5",
+     "source": "Indian Startup News"
+    }
+   ],
+   "fundamentals_unadjusted": 52.0,
+   "fundamentals_coverage": 0.65,
+   "fundamentals_evidence": {
+    "team": "1 named founders (Sharma)",
+    "traction": "25,000 customers or users, 4x growth",
+    "momentum": "latest round ≈ $5M; tier-1 investors: Kalaari",
+    "product": "product live",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "team": "Taking Baaz Beyond NCR Baaz cofounder and CEO Sharma told Inc42 that the startup has partnered with infrastructure players to support its battery-swapping rollout in the two new markets.",
+    "product": "Sharma said Baaz’s partnerships with delivery platforms, including Zomato and Swiggy, would help it onboard riders in Mumbai and Bengaluru.",
+    "traction": "Alongside expanding its geographical presence, Baaz aims to grow its fleet to more than 25,000 vehicles and its battery-swapping network to over 1,000 stations by March 2028.",
+    "momentum": "Prior to this funding round, Baaz had raised ₹100 Cr in equity and ₹45 Cr in debt from the likes of BIG Capital, Kalaari Capital, Rakuten, AdvantEdge, and 100Unicorns, alongside angel investors such as ReNew founder Sumant Sinha."
+   },
+   "articles": [
+    {
+     "date": "2026-12-02",
+     "title": "Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+     "url": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": 25000,
+   "lead_investors": [
+    "Kalaari"
+   ]
+  },
+  {
+   "id": "secret-alchemist",
+   "name": "Secret Alchemist",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2021,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Fund",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Akash Valia",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 58.3,
+   "percentiles": {
+    "team": 78,
+    "traction": null,
+    "social": null,
+    "momentum": 56,
+    "market": null,
+    "legal": null,
+    "product": 50,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Secret Alchemist",
+   "last_funding": "2026-12-03",
+   "last_round": null,
+   "last_amount": "$6 million",
+   "discovered_from": [
+    {
+     "date": "2026-12-03",
+     "title": "Secret Alchemist raises $6 million in funding round led by Unilever Ventures, DSG Consumer Partners - ET Retail",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOWnVCRFNsRFV4WV9CYXY0SFBNeV8tSXdVS3kxNGl6OFREVi1EdS1QUDVRV283Sy13NngxeDJ6OG1xeVo1UXZSUHFWTlBYZlBpcXBNRmlaaWVLVXQ1OUU5bHVKTXVHZlRwMDFJUGtBQkx5VzdPR2lyeVVGcjVkVTVsYnpBMExUUTIzWk9XeEdJbk5iNFd2a1B4MVpyRS1LbFhadWV1VWUzNUR4TUY5RzE1dzQzbUdYNVp2VXZacmJsRkFLXzdJRWRZWlZrQV9rUFJnQk10aW5iSmVZOWdDRk5mUUxoSmJFSjVpUFctc0xOM1Rqdm5zSlgtLUxmMlpic0dnNWl1Z240RHJycEdvUkxVZEVJcElpNmlWUTVkelRBODNUMnUyV1HSAasCQVVfeXFMTWhZR1hUTjZFYWFKTW1NcFlfTXdUaGVvTGVuRW8zakNkRExpeHg4UEc4dHMwLXBhRFVZQ2ptQl9USWg0Zk5teWh3WWtiTG03SkdUM0llY0k1TUsybmdCZHIzTW9rTDhNWVlLTnlqdXFia09CN2JGQk1UbkpxTE9ZeGh1X05SY0JxTXJtQ0x6RDRSMEIzZTlLTzZGNjRXSEdFSUExZnE3VW5lWlN1bTFRUU50bGNYMThFVnJ5bEprdThfVWxSQWxMendWanlZUVY5VnExZ2huZTdwX2gxQ2NaSElmNVdqa3lFSUdBZlJTa3Q5T1hnbXZwYjlpRk5FV1p5MXVZaEpLYmh0TmNjTkpZdXBkZThuN3RNS20wYlhIZ2lrQ01qSmkxR0g5TjQ?oc=5",
+     "source": "ET Retail"
+    }
+   ],
+   "fundamentals_unadjusted": 61.1,
+   "fundamentals_coverage": 0.45,
+   "fundamentals_evidence": {
+    "team": "2 named founders (Fund, Akash Valia)",
+    "momentum": "latest round ≈ $6M; tier-1 investors: Accel, Peak Xv, Blume",
+    "product": "product live",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "team": "Funding Galore: Indian Startup Funding Of The Week [Nov 30–December 4] Date Name Sector Subsector Business Model Funding Round Size Funding Round Type Investors Lead Investor 30 Nov 2026 Astrobase Advanced Hardware & Technology Space Tech B2B, B2G $75 Mn Series A Peak XV Partners, ADIA, Stargazer Fund, All In Capital Peak XV Partners 3 Dec 2026 FarMart Agritech Market Linkage B2B2C $35 Mn Series C Impact Fund Denmark, Orios Capital, Belgian Investment Company for Developing Countries, General Catalyst, Omidyar Network, Z47 Impact Fund Denmark, Orios Capital, Belgian Investment Company for Developing Countries 1 Dec 2026 Soket AI AI Foundation Model/ LLM B2B $23 Mn* Seed IndiaAI Mission, Bajaj Finance, Pennant Technologies, Finvolve – 1 Dec 2026 Ixana Advanced Hardware & Technology Semiconductors B2B $16 Mn – 10x Founders Fund, Samsung Next, Purdue Innovates, Uncorrelated, Konvoy, Ultratech, Scrum Ventures, IAG Capital 10x Founders Fund 1 Dec 2026 Ambak Fintech Lending Tech B2B2C $15 Mn Series A Z47, Quona Capital, Peak XV Partners, AdvantEdge VC, DeVC Z47, Quona Capital 30 Nov 2026 Ripik.ai AI Application Layer B2B $14 Mn Series B Gaja Capital, Accel, Force Ventures Gaja Capital 4 Dec 2026 Magic Inc AI Application Layer B2B $11 Mn – Peak XV Partners, Blume Ventures, Activate, 3one4 Capital, Lalit Keshre (Groww), Kunal Shah (Meta), Harsh Jain (Dream11) , Sujeet Kumar (Udaan), Harshil Mathur (Razorpay) Shashank Kumar (Razorpay), Varun Alagh (Mamearth), Samay Raina (Comedian) Peak XV Partners 2 Dec 2026 Secret Alchemist Ecommerce D2C B2C $6 Mn** – Unilever Ventures, DSG Consumer Partners Unilever Ventures, DSG Consumer Partners 3 Dec 2026 MetaMob Media & Entertainment Gaming B2C $5.7 Mn Seed MIXI Global Investments, Chimera VC, Avik Ashar (Angel), Devarsh Saraf (Angel) MIXI Global Investments 2 Dec 2026 Baaz Clean Tech Electric Vehicles B2C $5 Mn Series B BIG Capital, Kalaari Capital, Aravind Sanka (Rapido) BIG Capital 3 Dec 2026 Isomorph AI Responsible AI/ AI Governance B2B $3.5 Mn Seed RTP Global, TechU Ventures, Anupam Mittal (Shaadi.com) RTP Global 1 Dec 2026 NeuralGarage AI Application Layer B2B $3 Mn Series A Navam Capital, Exfinity Ventures Navam Capital, Exfinity Ventures 3 Dec 2026 Anubal Fusion Clean Tech Climate Tech B2B $2.6 Mn – Rainmatter, Speciale Invest, BYT Capital, Manish Gandhi, Dr Ravindranath, Mukul Jain, Dr Pravin Kini Rainmatter, Speciale Invest 2 Dec 2026 EzStays Real Estate Tech Property Listing & Discovery B2C $2 Mn – Wavemaker Pacific Wavemaker Pacific 1 Dec 2026 Away AI Travel Tech Online Travel Agency B2C $1.1 Mn Seed IndiaQuotient.",
+    "momentum": "Funding Galore: Indian Startup Funding Of The Week [Nov 30–December 4] Date Name Sector Subsector Business Model Funding Round Size Funding Round Type Investors Lead Investor 30 Nov 2026 Astrobase Advanced Hardware & Technology Space Tech B2B, B2G $75 Mn Series A Peak XV Partners, ADIA, Stargazer Fund, All In Capital Peak XV Partners 3 Dec 2026 FarMart Agritech Market Linkage B2B2C $35 Mn Series C Impact Fund Denmark, Orios Capital, Belgian Investment Company for Developing Countries, General Catalyst, Omidyar Network, Z47 Impact Fund Denmark, Orios Capital, Belgian Investment Company for Developing Countries 1 Dec 2026 Soket AI AI Foundation Model/ LLM B2B $23 Mn* Seed IndiaAI Mission, Bajaj Finance, Pennant Technologies, Finvolve – 1 Dec 2026 Ixana Advanced Hardware & Technology Semiconductors B2B $16 Mn – 10x Founders Fund, Samsung Next, Purdue Innovates, Uncorrelated, Konvoy, Ultratech, Scrum Ventures, IAG Capital 10x Founders Fund 1 Dec 2026 Ambak Fintech Lending Tech B2B2C $15 Mn Series A Z47, Quona Capital, Peak XV Partners, AdvantEdge VC, DeVC Z47, Quona Capital 30 Nov 2026 Ripik.ai AI Application Layer B2B $14 Mn Series B Gaja Capital, Accel, Force Ventures Gaja Capital 4 Dec 2026 Magic Inc AI Application Layer B2B $11 Mn – Peak XV Partners, Blume Ventures, Activate, 3one4 Capital, Lalit Keshre (Groww), Kunal Shah (Meta), Harsh Jain (Dream11) , Sujeet Kumar (Udaan), Harshil Mathur (Razorpay) Shashank Kumar (Razorpay), Varun Alagh (Mamearth), Samay Raina (Comedian) Peak XV Partners 2 Dec 2026 Secret Alchemist Ecommerce D2C B2C $6 Mn** – Unilever Ventures, DSG Consumer Partners Unilever Ventures, DSG Consumer Partners 3 Dec 2026 MetaMob Media & Entertainment Gaming B2C $5.7 Mn Seed MIXI Global Investments, Chimera VC, Avik Ashar (Angel), Devarsh Saraf (Angel) MIXI Global Investments 2 Dec 2026 Baaz Clean Tech Electric Vehicles B2C $5 Mn Series B BIG Capital, Kalaari Capital, Aravind Sanka (Rapido) BIG Capital 3 Dec 2026 Isomorph AI Responsible AI/ AI Governance B2B $3.5 Mn Seed RTP Global, TechU Ventures, Anupam Mittal (Shaadi.com) RTP Global 1 Dec 2026 NeuralGarage AI Application Layer B2B $3 Mn Series A Navam Capital, Exfinity Ventures Navam Capital, Exfinity Ventures 3 Dec 2026 Anubal Fusion Clean Tech Climate Tech B2B $2.6 Mn – Rainmatter, Speciale Invest, BYT Capital, Manish Gandhi, Dr Ravindranath, Mukul Jain, Dr Pravin Kini Rainmatter, Speciale Invest 2 Dec 2026 EzStays Real Estate Tech Property Listing & Discovery B2C $2 Mn – Wavemaker Pacific Wavemaker Pacific 1 Dec 2026 Away AI Travel Tech Online Travel Agency B2C $1.1 Mn Seed IndiaQuotient.",
+    "product": "The brand launched its fragrances in 2025."
+   },
+   "articles": [
+    {
+     "date": "2026-12-05",
+     "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
+     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Eternal And Jio’s Enterprise AI Bets, VC Exits In 2026 & More",
+     "url": "https://inc42.com/buzz/eternal-and-jios-enterprise-ai-bets-vc-exits-in-2026-more/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+     "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-03-24",
+     "title": "Boxed In: The War Shock For D2C",
+     "url": "https://inc42.com/features/boxed-in-the-war-shock-for-d2c/",
+     "source": "Inc42"
+    }
+   ],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Accel",
+    "Peak Xv",
+    "Blume",
+    "Z47",
+    "Kalaari",
+    "General Catalyst",
+    "3One4",
+    "Rainmatter",
+    "Speciale Invest",
+    "Rtp Global"
+   ]
+  },
+  {
+   "id": "anubal-fusion",
+   "name": "Anubal Fusion",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": 2024,
+   "cin": null,
+   "founders": [
+    {
+     "name": "Mayank Bidawatka",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    },
+    {
+     "name": "Pravin Kini",
+     "role": "Founder",
+     "fullTime": null,
+     "prior": ""
+    }
+   ],
+   "fundamentals": 51.4,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 49,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 70
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Anubal Fusion",
+   "last_funding": "2026-12-03",
+   "last_round": null,
+   "last_amount": "Rs 25 Cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-03",
+     "title": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest - Entrackr",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLdIBvAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLQ?oc=5",
+     "source": "Entrackr"
+    }
+   ],
+   "fundamentals_unadjusted": 54.2,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $3M; tier-1 investors: Rainmatter, Speciale Invest",
+    "fit": "sector Deeptech in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {
+    "momentum": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest - Entrackr"
+   },
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": [
+    "Rainmatter",
+    "Speciale Invest"
+   ]
+  },
+  {
+   "id": "qua",
+   "name": "QUA",
+   "sector": "D2C & Commerce",
+   "sector_inferred": true,
+   "city": null,
+   "stage": null,
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 36.8,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 7,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 20
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "QUA",
+   "last_funding": "2026-12-02",
+   "last_round": null,
+   "last_amount": "Rs 7 cr",
+   "discovered_from": [
+    {
+     "date": "2026-12-02",
+     "title": "QUA raises Rs 7 crore in first external funding round led by Spotlight Strategic Partners - ET Retail",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaVVaOEZ3WFR5V3YzYWVLV2ZlbGhRa0k1cm9Kc0NXMjdrZnF5MUltdXpXcWRMOFY3cGZtMkViYnpCOFRNbHphcnpfZ0JQX2JBcy0xaS0tTF9aRDdiYi1RME9DUTN0aG1taXhIYWttd2Z1NGhMbEFJMzhMRnlqMklRRXZocFJXeHNqY1JhWnFPYW5FNXYwOVNzZjdkQjd0d1REeHc1ZUY4MndaZ21KMDBzYXBMcmxNTEM5Q1J1cU1kM2M3bFItdnd5cndUOFFSRmJ5c2d1MUhxVC13WmRETWdwbkhzVzJWQU1sX2V3RjlWcndKR3NUenNZ0gH8AUFVX3lxTE9pbHFGczVuTXVaSnd2YzlOWDd3eXNLMWRwaXI0Rkc1V21SVkd5RnU0OG5PQ2N2M1ptUzFzb0YtWm9qajhoVDREYldiWXJha3BVbGI0emhVMHZQUFczclBnRU1sc1NOd1NDa2ZNdFRnUEpJbFpEYUt3ZnAxbU5TZm5mLWN6Qm9zRTJtZUJOVWRBNEJKTl9EMVFGY3IwNUI1bk9aMC1RdWRETTBYX3hVTndzX0J5cndfYzNzMnNUMklwa2Ffd3ktUXpkRkN2UHBVSHRNbVcyLVBTdXJ5b1NacnlFWWVJUG1JTURPQk5SVUQtYzh6ZE5GU2FNYzh0eA?oc=5",
+     "source": "ET Retail"
+    }
+   ],
+   "fundamentals_unadjusted": 10.2,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $0.84M",
+    "fit": "round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "astrobase",
+   "name": "Astrobase Space Technologies",
+   "sector": "Deeptech",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Series A",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 61.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 96,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Astrobase Space Technologies",
+   "last_funding": "2026-12-01",
+   "last_round": "Series A",
+   "last_amount": "$75 mn",
+   "discovered_from": [
+    {
+     "date": "2026-12-01",
+     "title": "Astrobase raises $75 mn series A funding led by Peak XV - ET Entrepreneur",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXlTZVIxYjA0bEtyZGhpaWd1aHdCQURCYV96aXd6OHAwbUVXR19ySXlWQUI4ZEV6eUJWN01tcU96eVV6N3dKSkZYVW9OY1J1QzFVOUVvWmxEYlh2NnZyREd5VHp2bDBNNUJLTHhjTlQ1YnZ1V3hFME5JMzhEZGQzYktuT2VwLWp4a1VDTTduX2NHUDRWWmdna0VrRHFuQ3FLOWp2cDFEU2FVbkw4dDlvOUhfUTZTb0VzZDA4Ui1WTGwzbEFPSWfSAcsBQVVfeXFMTWRweHZLNWVOYzhjRHQ5TkFIaWt3cW5XNGNCSkQ2S0ZWZVZvdXJfVzZ6ZHZ2TmxGbmEzQ05oT0xoS0xFZHVOV0EweWJEWmd4WFl6WlNuYzRfME9qeGJHVWZtdHR3RVNNRF94MjZJOTVPSXNkTXd0NHI0NnAybk9Db0cxM2JrRVRWQzcxaTg2eHg4YUh3V1M4bHhSOUFvMUZ3YzdJYlVpOFFXdUFxWWpWNTZZcnQ2d3kweUdKSmdFRlcyckFZVG5tNVBJc0k?oc=5",
+     "source": "ET Entrepreneur"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners - DealStreetAsia",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5",
+     "source": "DealStreetAsia"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkNSODZ6eDlwM2RvQVpFbk9OTG9QODA1dF9NeTVaMGtyb3BpSVctOV9EMHc3Tkx1dGQtSWhtRTJtbWFNdjhHY3Jmcmd2ajlfOEZkNUZiSC1US2pYdkdqNFktU3lNN240UzV6dFp2aE0wbmRDNk91T3YyZktUT3M1VHpNY2Vhc3lZRDVtaTRuVWhQb2s3c19QVm1aNC1WaTgxM2hwYmxkNGRGNDluSERUQjVPd3NFWHRGMzdDOUJOZURJY2xuMUlxRjJlZHF3RmxLSnJpV0JmenJ3YlpiZ0lCV09SNFRFeHVG0gHuAUFVX3lxTE91MjlpZWdjR3FKQVdsZXRqV0JFck1EQWFBMGdBNV84YWZSNkR6UVNEX09ma2pFQnZENmJZTVpMQ3Z4eXd2cXhFWWtaMlEyM0VxdWpEVmE3VlU4ZmVaUXRqaGxGZXRTUGxPbl8xSVZkZXNzNmRFOU5wdzhaTjNrSDZoMzNseXVabF8yeTR4UXRrczFrYXd2Sk9uOEV6WDFSc0pkakVmNHVVZm1SWVdFVlJVZGNrRzYxWWpVUXZWeDRtcEFyaV93eTRiOXF3cXlPUlI0LVNwTjBNd1QyQVpoYkgyZlAxSm9JQ0YwVXpkRlE?oc=5",
+     "source": "The Economic Times"
+    }
+   ],
+   "fundamentals_unadjusted": 84.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $75M",
+    "fit": "sector Deeptech in thesis"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  },
+  {
+   "id": "away-ai",
+   "name": "Away AI",
+   "sector": "SaaS & AI",
+   "sector_inferred": true,
+   "city": null,
+   "stage": "Seed",
+   "founded": null,
+   "cin": null,
+   "founders": [],
+   "fundamentals": 45.5,
+   "percentiles": {
+    "team": null,
+    "traction": null,
+    "social": null,
+    "momentum": 32,
+    "market": null,
+    "legal": null,
+    "product": null,
+    "fit": 50
+   },
+   "penalties": [],
+   "flags": [],
+   "risks": [],
+   "website": null,
+   "github_org": null,
+   "jobs_board": "auto",
+   "news_query": "Away AI",
+   "last_funding": "2026-12-01",
+   "last_round": "Seed",
+   "last_amount": "$1.1M",
+   "discovered_from": [
+    {
+     "date": "2026-12-01",
+     "title": "Away AI raises $1.1M seed to unlock India's offline travel inventory - Dealroom",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdWdjcWpwdDZjb3JSWlFQczFRR19qMnotY1FXZmUyWVNxWFZRME5mRF8zMGZuY0hsV1JrS2NuTlJONDJQX3RuUUtXOEpwUGZRYm96c0dSbVlQMXZqT1NJcVY3bWpOc2NTS01vM1g4OTdFbnVlb1BNdlZKdWdWZThramcza1AzSjZPbDhZR1JNajBESms1ZlZjaWFJSk9QbGFrRW9N?oc=5",
+     "source": "Dealroom"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Flight booking startup Away AI raises $1.1M - PhocusWire",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYm1Ub09CRUxHQXBSTl9FU1QwaDdMXzNZa3NjTU9wQU10VE5RTFp0U0JuNnIzOGFXanJTaEVRZFUzcERDeE9GWWMwdV95eFlhUmtod0pSbFMwVUlOcm96Sk1XQ0drNHV5WEtBdHIxUWYxc0pncV9KbnE5N1NWTW1Vd0R2V0hwSjJtbEp3?oc=5",
+     "source": "PhocusWire"
+    }
+   ],
+   "fundamentals_unadjusted": 36.5,
+   "fundamentals_coverage": 0.2,
+   "fundamentals_evidence": {
+    "momentum": "latest round ≈ $1.1M",
+    "fit": "Seed stage in thesis, round small enough for your ticket"
+   },
+   "fundamentals_quotes": {},
+   "articles": [],
+   "revenue_cr": null,
+   "customers": null,
+   "lead_investors": []
+  }
+ ],
+ "fundamentals_note": "Fundamentals from Inc42 articles (rule-based extraction) and headlines; percentiles within this cohort. Legal needs an MCA/DPIIT import; market is not scored."
+}

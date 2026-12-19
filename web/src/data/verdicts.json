@@ -1,0 +1,911 @@
+{
+ "engine": "pulse 1.0.0",
+ "as_of": "2026-12-19",
+ "provenance": "SAMPLE: generated, not collected",
+ "formula": {
+  "pulse_weights": {
+   "hiring": 0.3,
+   "social": 0.3,
+   "shipping": 0.25,
+   "momentum": 0.15
+  },
+  "blend": {
+   "fundamentals": 0.6,
+   "pulse": 0.4
+  },
+  "pulse": "(0.30 H + 0.30 S + 0.25 P + 0.15 M) × C × D",
+  "investability": "0.60 × Fundamentals + 0.40 × Pulse"
+ },
+ "verdicts": [
+  {
+   "id": "nabzhealth",
+   "name": "Nabz Health",
+   "sector": "Healthtech",
+   "city": "Hyderabad",
+   "fundamentals": 85.3,
+   "pulse": 86.5,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 88.4,
+     "has_data": true,
+     "evidence": [
+      "9 roles posted in 90 days, 6 open now",
+      "56% product or engineering"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 81.1,
+     "has_data": true,
+     "evidence": [
+      "60 posts in 12 months, average substance 4.1/5 (recent weighted)",
+      "posted in 8 of the last 12 weeks",
+      "engagement 7.7%, higher than 90% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 96.6,
+     "has_data": true,
+     "evidence": [
+      "last product update 3 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 76.5,
+     "has_data": true,
+     "evidence": [
+      "3 news mentions, recency-weighted 1.9",
+      "last funding this month"
+     ]
+    }
+   ],
+   "integrity": 1.0,
+   "integrity_evidence": [
+    "2 of 2 claimed figures supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 9,
+    "posts": 60,
+    "news": 3
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "invest",
+   "label": "Invest: take the meeting",
+   "reason": null,
+   "investability": 85.8,
+   "confidence": 1.0,
+   "pros": [
+    "Strong hiring: 9 roles posted in 90 days, 6 open now",
+    "Strong social: 60 posts in 12 months, average substance 4.1/5 (recent weighted)",
+    "Strong shipping: last product update 3 days ago",
+    "Strong momentum: 3 news mentions, recency-weighted 1.9",
+    "Claims check out: 2 of 2 claimed figures supported by another source",
+    "Strong team and founder commitment against same-sector, same-age peers (percentile 90)"
+   ],
+   "cons": [
+    "Weakest area: product and IP (percentile 78)",
+    "Softest activity signal: momentum at 77 (3 news mentions, recency-weighted 1.9)",
+    "Hardware working capital will grow with each hospital (memo)"
+   ],
+   "next_step": "Verify MCA filings and call both founders before committing.",
+   "rank": 1
+  },
+  {
+   "id": "kisanledger",
+   "name": "KisanLedger",
+   "sector": "Agritech",
+   "city": "Pune",
+   "fundamentals": 87.8,
+   "pulse": 79.6,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 88.1,
+     "has_data": true,
+     "evidence": [
+      "7 roles posted in 90 days, 6 open now",
+      "71% product or engineering"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 72.2,
+     "has_data": true,
+     "evidence": [
+      "48 posts in 12 months, average substance 3.9/5 (recent weighted)",
+      "posted in 8 of the last 12 weeks",
+      "engagement 4.6%, higher than 60% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 87.2,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 11 of the last 12 weeks, 2 releases in 90 days",
+      "last product update 6 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 65.0,
+     "has_data": true,
+     "evidence": [
+      "3 news mentions, recency-weighted 1.6",
+      "last funding 4 months ago"
+     ]
+    }
+   ],
+   "integrity": 1.0,
+   "integrity_evidence": [
+    "2 of 2 claimed figures supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 7,
+    "posts": 48,
+    "news": 3
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "invest",
+   "label": "Invest: take the meeting",
+   "reason": null,
+   "investability": 84.5,
+   "confidence": 1.0,
+   "pros": [
+    "Strong hiring: 7 roles posted in 90 days, 6 open now",
+    "Strong social: 48 posts in 12 months, average substance 3.9/5 (recent weighted)",
+    "Strong shipping: code pushed in 11 of the last 12 weeks, 2 releases in 90 days",
+    "Claims check out: 2 of 2 claimed figures supported by another source",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 96)",
+    "Strong fit with your thesis against same-sector, same-age peers (percentile 95)"
+   ],
+   "cons": [
+    "Weakest area: product and IP (percentile 70)",
+    "Softest activity signal: momentum at 65 (3 news mentions, recency-weighted 1.6)",
+    "Depends on one NBFC partner for disbursal (memo)"
+   ],
+   "next_step": "Verify MCA filings and call both founders before committing.",
+   "rank": 2
+  },
+  {
+   "id": "vahanaev",
+   "name": "Vahana Cells",
+   "sector": "EV & Mobility",
+   "city": "Delhi NCR",
+   "fundamentals": 79,
+   "pulse": 82.1,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 86.8,
+     "has_data": true,
+     "evidence": [
+      "8 roles posted in 90 days, 5 open now",
+      "62% product or engineering"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 88.3,
+     "has_data": true,
+     "evidence": [
+      "60 posts in 12 months, average substance 4.5/5 (recent weighted)",
+      "posted in 12 of the last 12 weeks",
+      "engagement 5.1%, higher than 70% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 90.1,
+     "has_data": true,
+     "evidence": [
+      "last product update 9 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 46.9,
+     "has_data": true,
+     "evidence": [
+      "2 news mentions, recency-weighted 1.0",
+      "last funding 10 months ago"
+     ]
+    }
+   ],
+   "integrity": 1.0,
+   "integrity_evidence": [
+    "1 of 1 claimed figure supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 2,
+   "counts": {
+    "jobs": 8,
+    "posts": 60,
+    "news": 2
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "invest",
+   "label": "Invest: take the meeting",
+   "reason": null,
+   "investability": 80.2,
+   "confidence": 1.0,
+   "pros": [
+    "Strong hiring: 8 roles posted in 90 days, 5 open now",
+    "Strong social: 60 posts in 12 months, average substance 4.5/5 (recent weighted)",
+    "Strong shipping: last product update 9 days ago",
+    "Claims check out: 1 of 1 claimed figure supported by another source",
+    "Strong market against same-sector, same-age peers (percentile 85)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "Annual filing for FY24 filed 5 months late (−2 points)",
+    "Cell sourcing contracts not yet verified (memo)"
+   ],
+   "next_step": "Verify MCA filings and call both founders before committing.",
+   "rank": 3
+  },
+  {
+   "id": "sutradhar",
+   "name": "Sutradhar Robotics",
+   "sector": "Deeptech",
+   "city": "Coimbatore",
+   "fundamentals": 83.2,
+   "pulse": 71.7,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 67.1,
+     "has_data": true,
+     "evidence": [
+      "4 roles posted in 90 days, 4 open now",
+      "75% product or engineering",
+      "1 posting open more than 120 days (possible ghost listings)"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 78.9,
+     "has_data": true,
+     "evidence": [
+      "24 posts in 12 months, average substance 4.6/5 (recent weighted)",
+      "posted in 4 of the last 12 weeks",
+      "engagement 5.3%, higher than 80% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 96.7,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 12 of the last 12 weeks, 3 releases in 90 days",
+      "last product update 10 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 25.1,
+     "has_data": true,
+     "evidence": [
+      "1 news mention, recency-weighted 0.2",
+      "last funding 13 months ago"
+     ]
+    }
+   ],
+   "integrity": 1.0,
+   "integrity_evidence": [
+    "1 of 1 claimed figure supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 5,
+    "posts": 24,
+    "news": 1
+   },
+   "provenance": "sample",
+   "stage": "Pre-Series A",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "invest",
+   "label": "Invest: take the meeting",
+   "reason": null,
+   "investability": 78.6,
+   "confidence": 1.0,
+   "pros": [
+    "Strong social: 24 posts in 12 months, average substance 4.6/5 (recent weighted)",
+    "Strong shipping: code pushed in 12 of the last 12 weeks, 3 releases in 90 days",
+    "Claims check out: 1 of 1 claimed figure supported by another source",
+    "Strong product and IP against same-sector, same-age peers (percentile 97)",
+    "Strong team and founder commitment against same-sector, same-age peers (percentile 95)",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 91)"
+   ],
+   "cons": [
+    "1 posting open more than 120 days (possible ghost listings)",
+    "Weak momentum: 1 news mention, recency-weighted 0.2; last funding 13 months ago",
+    "Weak social and digital activity (percentile 62)",
+    "Service network outside Tamil Nadu is unproven (memo)"
+   ],
+   "next_step": "Verify MCA filings and call both founders before committing.",
+   "rank": 4
+  },
+  {
+   "id": "pathshalaos",
+   "name": "PathshalaOS",
+   "sector": "Edtech",
+   "city": "Jaipur",
+   "fundamentals": 79.1,
+   "pulse": 54.8,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 65.9,
+     "has_data": true,
+     "evidence": [
+      "5 roles posted in 90 days, 6 open now",
+      "40% product or engineering",
+      "3 postings open more than 120 days (possible ghost listings)"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 56.7,
+     "has_data": true,
+     "evidence": [
+      "72 posts in 12 months, average substance 2.6/5 (recent weighted)",
+      "posted in 11 of the last 12 weeks",
+      "engagement 2.6%, higher than 40% of the sector cohort",
+      "posts are mostly promotional (average substance 2.6/5)"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 72.2,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 8 of the last 12 weeks, 2 releases in 90 days",
+      "last product update 14 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 19.5,
+     "has_data": true,
+     "evidence": [
+      "1 news mention, recency-weighted 0.1",
+      "last funding 17 months ago"
+     ]
+    }
+   ],
+   "integrity": 0.95,
+   "integrity_evidence": [
+    "no checkable figures stated"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 8,
+    "posts": 72,
+    "news": 1
+   },
+   "provenance": "sample",
+   "stage": "Pre-Series A",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "track",
+   "label": "Track closely",
+   "reason": null,
+   "investability": 69.4,
+   "confidence": 1.0,
+   "pros": [
+    "Strong shipping: code pushed in 8 of the last 12 weeks, 2 releases in 90 days",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 93)",
+    "Strong traction against same-sector, same-age peers (percentile 86)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "3 postings open more than 120 days (possible ghost listings)",
+    "Posts are mostly promotional (average substance 2.6/5)",
+    "Weak momentum: 1 news mention, recency-weighted 0.1; last funding 17 months ago",
+    "Ticket size for this round may exceed your thesis range (memo)"
+   ],
+   "next_step": "Re-check after the next W3 run; a resolved flag or a funding round would move it up.",
+   "rank": 5
+  },
+  {
+   "id": "ghatflow",
+   "name": "GhatFlow",
+   "sector": "Climate",
+   "city": "Bengaluru",
+   "fundamentals": 81,
+   "pulse": 46.5,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 54.6,
+     "has_data": true,
+     "evidence": [
+      "3 roles posted in 90 days, 4 open now",
+      "67% product or engineering",
+      "2 postings open more than 120 days (possible ghost listings)"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 61.7,
+     "has_data": true,
+     "evidence": [
+      "36 posts in 12 months, average substance 3.5/5 (recent weighted)",
+      "posted in 8 of the last 12 weeks",
+      "engagement 1.6%, higher than 20% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 72.7,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 10 of the last 12 weeks, 1 release in 90 days",
+      "last product update 18 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 24.6,
+     "has_data": true,
+     "evidence": [
+      "1 news mention, recency-weighted 0.5",
+      "last funding 21 months ago"
+     ]
+    }
+   ],
+   "integrity": 0.82,
+   "integrity_evidence": [
+    "0 of 1 claimed figure supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 5,
+    "posts": 36,
+    "news": 1
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "watch",
+   "label": "Watch",
+   "reason": null,
+   "investability": 67.2,
+   "confidence": 1.0,
+   "pros": [
+    "Strong shipping: code pushed in 10 of the last 12 weeks, 1 release in 90 days",
+    "Strong market against same-sector, same-age peers (percentile 92)",
+    "Strong fit with your thesis against same-sector, same-age peers (percentile 90)",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 88)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "2 postings open more than 120 days (possible ghost listings)",
+    "Weak momentum: 1 news mention, recency-weighted 0.5; last funding 21 months ago",
+    "Claims not fully backed: 0 of 1 claimed figure supported by another source"
+   ],
+   "next_step": "Needs sustained hiring and product activity for two months to reach Track.",
+   "rank": 6
+  },
+  {
+   "id": "dhaagalabs",
+   "name": "Dhaaga Labs",
+   "sector": "D2C & Commerce",
+   "city": "Varanasi",
+   "fundamentals": 76.2,
+   "pulse": 51.9,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 31.5,
+     "has_data": true,
+     "evidence": [
+      "2 roles posted in 90 days, 2 open now",
+      "0% product or engineering"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 71.1,
+     "has_data": true,
+     "evidence": [
+      "144 posts in 12 months, average substance 2.9/5 (recent weighted)",
+      "posted in 12 of the last 12 weeks",
+      "engagement 6.3%, higher than 90% of the sector cohort",
+      "posts are mostly promotional (average substance 2.9/5)"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 74.9,
+     "has_data": true,
+     "evidence": [
+      "last product update 25 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 34.5,
+     "has_data": true,
+     "evidence": [
+      "1 news mention, recency-weighted 0.3",
+      "last funding 9 months ago"
+     ]
+    }
+   ],
+   "integrity": 0.95,
+   "integrity_evidence": [
+    "no checkable figures stated"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 2,
+    "posts": 144,
+    "news": 1
+   },
+   "provenance": "sample",
+   "stage": "Pre-seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "watch",
+   "label": "Watch",
+   "reason": null,
+   "investability": 66.5,
+   "confidence": 1.0,
+   "pros": [
+    "Strong shipping: last product update 25 days ago",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 89)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "Weak hiring: 2 roles posted in 90 days, 2 open now; 0% product or engineering",
+    "Posts are mostly promotional (average substance 2.9/5)",
+    "Weak momentum: 1 news mention, recency-weighted 0.3; last funding 9 months ago",
+    "Weak traction (percentile 61)",
+    "Weak product and IP (percentile 64)",
+    "Revenue is early; probably early for a cheque (memo)"
+   ],
+   "next_step": "Needs sustained hiring and product activity for two months to reach Track.",
+   "rank": 7
+  },
+  {
+   "id": "orbitkrishi",
+   "name": "Orbit Krishi",
+   "sector": "Agritech",
+   "city": "Ahmedabad",
+   "fundamentals": 71.1,
+   "pulse": 55.4,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 47.2,
+     "has_data": true,
+     "evidence": [
+      "2 roles posted in 90 days, 2 open now",
+      "100% product or engineering"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 74.7,
+     "has_data": true,
+     "evidence": [
+      "36 posts in 12 months, average substance 4.2/5 (recent weighted)",
+      "posted in 7 of the last 12 weeks",
+      "engagement 3.1%, higher than 50% of the sector cohort"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 70.3,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 9 of the last 12 weeks, 1 release in 90 days",
+      "last product update 12 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 27.9,
+     "has_data": true,
+     "evidence": [
+      "2 news mentions, recency-weighted 1.2"
+     ]
+    }
+   ],
+   "integrity": 0.95,
+   "integrity_evidence": [
+    "no checkable figures stated"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 2,
+    "posts": 36,
+    "news": 2
+   },
+   "provenance": "sample",
+   "stage": "Pre-seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "watch",
+   "label": "Watch",
+   "reason": null,
+   "investability": 64.8,
+   "confidence": 1.0,
+   "pros": [
+    "Strong social: 36 posts in 12 months, average substance 4.2/5 (recent weighted)",
+    "Strong shipping: code pushed in 9 of the last 12 weeks, 1 release in 90 days",
+    "Strong fit with your thesis against same-sector, same-age peers (percentile 92)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "Weak momentum: 2 news mentions, recency-weighted 1.2",
+    "Weak traction (percentile 40)",
+    "Very early: one insurer pilot so far (memo)"
+   ],
+   "next_step": "Needs sustained hiring and product activity for two months to reach Track.",
+   "rank": 8
+  },
+  {
+   "id": "medisetu",
+   "name": "MediSetu",
+   "sector": "Healthtech",
+   "city": "Hyderabad",
+   "fundamentals": 75.2,
+   "pulse": 34.1,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 39.9,
+     "has_data": true,
+     "evidence": [
+      "3 roles posted in 90 days, 3 open now",
+      "0% product or engineering",
+      "1 posting open more than 120 days (possible ghost listings)"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 56.6,
+     "has_data": true,
+     "evidence": [
+      "24 posts in 12 months, average substance 2.9/5 (recent weighted)",
+      "posted in 9 of the last 12 weeks",
+      "engagement 2.0%, higher than 30% of the sector cohort",
+      "posts are mostly promotional (average substance 2.9/5)"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 43.9,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 6 of the last 12 weeks, 0 releases in 90 days",
+      "last product update 40 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 11.1,
+     "has_data": true,
+     "evidence": [
+      "0 news mentions, recency-weighted 0.0",
+      "last funding 23 months ago"
+     ]
+    }
+   ],
+   "integrity": 0.82,
+   "integrity_evidence": [
+    "0 of 1 claimed figure supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 3,
+   "counts": {
+    "jobs": 4,
+    "posts": 24,
+    "news": 0
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "watch",
+   "label": "Watch",
+   "reason": null,
+   "investability": 58.8,
+   "confidence": 1.0,
+   "pros": [
+    "Strong fit with your thesis against same-sector, same-age peers (percentile 86)",
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 85)",
+    "All 2 founders full-time"
+   ],
+   "cons": [
+    "Weak hiring: 3 roles posted in 90 days, 3 open now; 0% product or engineering",
+    "1 posting open more than 120 days (possible ghost listings)",
+    "Posts are mostly promotional (average substance 2.9/5)",
+    "Weak shipping: code pushed in 6 of the last 12 weeks, 0 releases in 90 days; last product update 40 days ago",
+    "Weak momentum: 0 news mentions, recency-weighted 0.0; last funding 23 months ago",
+    "Claims not fully backed: 0 of 1 claimed figure supported by another source"
+   ],
+   "next_step": "Needs sustained hiring and product activity for two months to reach Track.",
+   "rank": 9
+  },
+  {
+   "id": "koshpay",
+   "name": "KoshPay",
+   "sector": "Fintech",
+   "city": "Ahmedabad",
+   "fundamentals": 71.3,
+   "pulse": 28.0,
+   "components": [
+    {
+     "key": "hiring",
+     "name": "Hiring",
+     "score": 33.8,
+     "has_data": true,
+     "evidence": [
+      "2 roles posted in 90 days, 4 open now",
+      "0% product or engineering",
+      "2 postings open more than 120 days (possible ghost listings)"
+     ]
+    },
+    {
+     "key": "social",
+     "name": "Social",
+     "score": 33.7,
+     "has_data": true,
+     "evidence": [
+      "48 posts in 12 months, average substance 2.0/5 (recent weighted)",
+      "posted in 7 of the last 12 weeks",
+      "engagement 0.9%, higher than 10% of the sector cohort",
+      "posts are mostly promotional (average substance 2.0/5)",
+      "only 56% of posts are original"
+     ]
+    },
+    {
+     "key": "shipping",
+     "name": "Shipping",
+     "score": 41.3,
+     "has_data": true,
+     "evidence": [
+      "code pushed in 5 of the last 12 weeks, 0 releases in 90 days",
+      "last product update 33 days ago"
+     ]
+    },
+    {
+     "key": "momentum",
+     "name": "Momentum",
+     "score": 23.9,
+     "has_data": true,
+     "evidence": [
+      "1 news mention, recency-weighted 0.2",
+      "last funding 13 months ago"
+     ]
+    }
+   ],
+   "integrity": 0.82,
+   "integrity_evidence": [
+    "0 of 1 claimed figure supported by another source"
+   ],
+   "freshness": 1.0,
+   "quiet_days": 0,
+   "counts": {
+    "jobs": 4,
+    "posts": 48,
+    "news": 1
+   },
+   "provenance": "sample",
+   "stage": "Seed",
+   "last_amount": null,
+   "last_funding": null,
+   "sources": [],
+   "jobs_board": null,
+   "news_sample": [],
+   "verdict": "pass",
+   "label": "Pass for now",
+   "reason": "A red flag must be resolved before a cheque: Founders working full-time somewhere else.",
+   "investability": 54.0,
+   "confidence": 1.0,
+   "pros": [
+    "Strong legal and compliance health against same-sector, same-age peers (percentile 86)"
+   ],
+   "cons": [
+    "Not all founders full-time: Riya Desai",
+    "Weak hiring: 2 roles posted in 90 days, 4 open now; 0% product or engineering",
+    "2 postings open more than 120 days (possible ghost listings)",
+    "Weak social: 48 posts in 12 months, average substance 2.0/5 (recent weighted); posted in 7 of the last 12 weeks",
+    "Posts are mostly promotional (average substance 2.0/5)",
+    "Only 56% of posts are original"
+   ],
+   "next_step": "Revisit only if a red flag is cleared or traction shows up in filings.",
+   "rank": 10
+  }
+ ]
+}

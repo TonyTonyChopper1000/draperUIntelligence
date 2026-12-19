@@ -1,0 +1,2 @@
+id,cin,status,incorporated,last_filing,filings_on_time,dpiit,gst_active
+# one row per startup id from knowledge_base.live.json; status as on MCA21 (Active / Strike Off / Dormant); yes/no for the last three
