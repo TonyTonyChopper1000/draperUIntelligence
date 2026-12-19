@@ -1,4 +1,4 @@
-import { Boxes, Coins, Filter, Inbox, LayoutList, Menu, MessageCircle, Moon, Network, Sun, SunMedium, X } from 'lucide-react'
+import { Boxes, Coins, Filter, Inbox, LayoutList, Menu, MessageCircle, Moon, Network, Scale, Sun, SunMedium, X } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
@@ -11,6 +11,7 @@ import './console.css'
 
 const NAV = [
   { to: 'brief', label: 'Morning brief', icon: Sun },
+  { to: 'verdicts', label: 'Verdicts', icon: Scale },
   { to: 'top10', label: 'Top 10', icon: LayoutList },
   { to: 'jarvis', label: 'Jarvis', icon: MessageCircle },
   { to: 'outreach', label: 'Outreach', icon: Inbox },

@@ -4,6 +4,9 @@ import { useEffect, useRef } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Breakdown, Delta, ScoreDial, StatusTag } from '../../components/bits'
 import { RED_FLAG_RULES } from '../../data/plan'
+import { VERDICTS, verdictOf } from '../../data/verdicts'
+const verdictCount = VERDICTS.length
+import { ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { byId, rankOf, type Startup } from '../../data/startups'
 
 function History({ s }: { s: Startup }) {
@@ -75,6 +78,30 @@ export default function StartupView() {
           <Link to="/console/outreach" className="btn btn-primary"><Send /> Draft outreach</Link>
         </div>
       </header>
+
+      {(() => {
+        const v = verdictOf(s.id)
+        if (!v) return null
+        return (
+          <section className="panel verdict-panel" aria-label="Verdict">
+            <div className="panel-head">
+              <h3>Verdict <VerdictTag v={v} /></h3>
+              <Link to="/console/verdicts" className="btn btn-sm btn-ghost">All verdicts</Link>
+            </div>
+            <div className="panel-body">
+              <div className="vp-top">
+                <div className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">investability · #{v.rank} of {verdictCount}</small></div>
+                <ScoreSplit v={v} />
+              </div>
+              {v.reason && <p className="vr-reason">{v.reason}</p>}
+              <ProsCons v={v} />
+              <h4 className="vr-sub">Activity behind the Pulse score</h4>
+              <PulseBars v={v} />
+              <p style={{ marginTop: 12 }}><b>Next step:</b> {v.next_step}</p>
+            </div>
+          </section>
+        )
+      })()}
 
       <div className="sd-grid">
         <div className="sd-col">

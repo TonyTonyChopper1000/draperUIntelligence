@@ -1,0 +1,49 @@
+import { Check, Minus } from 'lucide-react'
+import { VERDICT_TAG, type Verdict } from '../data/verdicts'
+
+export function VerdictTag({ v }: { v: Verdict }) {
+  return <span className={`tag ${VERDICT_TAG[v.verdict]}`}><span className="dot" />{v.label}</span>
+}
+
+export function ProsCons({ v }: { v: Verdict }) {
+  return (
+    <div className="pros-cons">
+      <div>
+        <h4>For</h4>
+        <ul>{v.pros.map((p) => <li key={p}><Check aria-hidden />{p}</li>)}</ul>
+      </div>
+      <div>
+        <h4>Against</h4>
+        <ul>{v.cons.map((c) => <li key={c} className="con"><Minus aria-hidden />{c}</li>)}</ul>
+      </div>
+    </div>
+  )
+}
+
+export function PulseBars({ v }: { v: Verdict }) {
+  return (
+    <div className="pulse-bars">
+      {v.components.map((c) => (
+        <div className="pb-row" key={c.key}>
+          <span className="pb-name">{c.name}</span>
+          <span className="pb-track"><i style={{ width: `${c.has_data ? c.score : 0}%` }} /></span>
+          <span className="num pb-val">{c.has_data ? Math.round(c.score) : '—'}</span>
+          <span className="pb-ev muted">{c.evidence.slice(0, 2).join(' · ')}</span>
+        </div>
+      ))}
+      <p className="pb-mult muted">
+        <span>Claim integrity <b className="num">×{v.integrity.toFixed(2)}</b> · {v.integrity_evidence[0]}</span>
+        <span>Freshness <b className="num">×{v.freshness.toFixed(2)}</b>{v.quiet_days !== null && (v.quiet_days === 0 ? ' · active today' : ` · last activity ${v.quiet_days} day${v.quiet_days === 1 ? '' : 's'} ago`)}</span>
+      </p>
+    </div>
+  )
+}
+
+export function ScoreSplit({ v }: { v: Verdict }) {
+  return (
+    <div className="score-split" aria-label={`Investability ${v.investability}: fundamentals ${v.fundamentals}, pulse ${v.pulse}`}>
+      <div><span className="muted">Fundamentals</span><b className="num">{v.fundamentals.toFixed(1)}</b><span className="ss-bar"><i style={{ width: `${v.fundamentals}%` }} /></span></div>
+      <div><span className="muted">Pulse</span><b className="num">{v.pulse.toFixed(1)}</b><span className="ss-bar pulse"><i style={{ width: `${v.pulse}%` }} /></span></div>
+    </div>
+  )
+}

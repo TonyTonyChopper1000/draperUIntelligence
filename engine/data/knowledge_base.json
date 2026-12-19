@@ -1,0 +1,483 @@
+{
+  "note": "SAMPLE knowledge base: fictional startups. Replace with rows from Supabase (startups, founders, scores).",
+  "weights": [
+    {
+      "key": "team",
+      "name": "Team and founder commitment",
+      "weight": 20
+    },
+    {
+      "key": "traction",
+      "name": "Traction",
+      "weight": 20
+    },
+    {
+      "key": "social",
+      "name": "Social and digital activity",
+      "weight": 15
+    },
+    {
+      "key": "momentum",
+      "name": "Momentum",
+      "weight": 15
+    },
+    {
+      "key": "market",
+      "name": "Market",
+      "weight": 10
+    },
+    {
+      "key": "legal",
+      "name": "Legal and compliance health",
+      "weight": 10
+    },
+    {
+      "key": "product",
+      "name": "Product and IP",
+      "weight": 5
+    },
+    {
+      "key": "fit",
+      "name": "Fit for you",
+      "weight": 5
+    }
+  ],
+  "startups": [
+    {
+      "id": "kisanledger",
+      "name": "KisanLedger",
+      "sector": "Agritech",
+      "city": "Pune",
+      "stage": "Seed",
+      "founded": 2023,
+      "cin": "U62099PN2023PTC21XXXX",
+      "founders": [
+        {
+          "name": "Ananya Kulkarni",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "6 yrs credit risk, regional bank"
+        },
+        {
+          "name": "Rohit Patil",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Built lending stack at a fintech NBFC"
+        }
+      ],
+      "fundamentals": 87.8,
+      "percentiles": {
+        "team": 92,
+        "traction": 88,
+        "social": 81,
+        "momentum": 94,
+        "market": 77,
+        "legal": 96,
+        "product": 70,
+        "fit": 95
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Depends on one NBFC partner for disbursal (memo)"
+      ],
+      "website": "https://kisanledger.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "KisanLedger"
+    },
+    {
+      "id": "nabzhealth",
+      "name": "Nabz Health",
+      "sector": "Healthtech",
+      "city": "Hyderabad",
+      "stage": "Seed",
+      "founded": 2023,
+      "cin": "U33100TG2023PTC17XXXX",
+      "founders": [
+        {
+          "name": "Dr. Farhan Siddiqui",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Cardiologist, 9 yrs"
+        },
+        {
+          "name": "Sravya Reddy",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Embedded firmware, medical devices"
+        }
+      ],
+      "fundamentals": 85.3,
+      "percentiles": {
+        "team": 90,
+        "traction": 79,
+        "social": 85,
+        "momentum": 93,
+        "market": 81,
+        "legal": 84,
+        "product": 78,
+        "fit": 88
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Hardware working capital will grow with each hospital (memo)"
+      ],
+      "website": "https://nabzhealth.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "Nabz Health"
+    },
+    {
+      "id": "sutradhar",
+      "name": "Sutradhar Robotics",
+      "sector": "Deeptech",
+      "city": "Coimbatore",
+      "stage": "Pre-Series A",
+      "founded": 2022,
+      "cin": "U29299TZ2022PTC03XXXX",
+      "founders": [
+        {
+          "name": "Karthik Raman",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Ex-textile mill operations head"
+        },
+        {
+          "name": "Meera Sundaram",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Mechatronics PhD, IIT Madras"
+        }
+      ],
+      "fundamentals": 83.2,
+      "percentiles": {
+        "team": 95,
+        "traction": 83,
+        "social": 62,
+        "momentum": 86,
+        "market": 74,
+        "legal": 91,
+        "product": 97,
+        "fit": 82
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Service network outside Tamil Nadu is unproven (memo)"
+      ],
+      "website": "https://sutradhar.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "Sutradhar Robotics"
+    },
+    {
+      "id": "ghatflow",
+      "name": "GhatFlow",
+      "sector": "Climate",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "founded": 2022,
+      "cin": "U74999KA2022PTC16XXXX",
+      "founders": [
+        {
+          "name": "Nikhil Shenoy",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Smart-city PM, 2 municipal deployments"
+        },
+        {
+          "name": "Divya Hegde",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Hydraulic modelling, IISc"
+        }
+      ],
+      "fundamentals": 81,
+      "percentiles": {
+        "team": 86,
+        "traction": 74,
+        "social": 77,
+        "momentum": 72,
+        "market": 92,
+        "legal": 88,
+        "product": 83,
+        "fit": 90
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [],
+      "website": "https://ghatflow.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "GhatFlow"
+    },
+    {
+      "id": "pathshalaos",
+      "name": "PathshalaOS",
+      "sector": "Edtech",
+      "city": "Jaipur",
+      "stage": "Pre-Series A",
+      "founded": 2021,
+      "cin": "U80900RJ2021PTC07XXXX",
+      "founders": [
+        {
+          "name": "Aditya Sharma",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Ran a 3-school chain"
+        },
+        {
+          "name": "Pooja Meena",
+          "role": "COO",
+          "fullTime": true,
+          "prior": "Ops lead, edtech unicorn"
+        }
+      ],
+      "fundamentals": 79.1,
+      "percentiles": {
+        "team": 80,
+        "traction": 86,
+        "social": 79,
+        "momentum": 70,
+        "market": 71,
+        "legal": 93,
+        "product": 68,
+        "fit": 74
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Ticket size for this round may exceed your thesis range (memo)"
+      ],
+      "website": "https://pathshalaos.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "PathshalaOS"
+    },
+    {
+      "id": "vahanaev",
+      "name": "Vahana Cells",
+      "sector": "EV & Mobility",
+      "city": "Delhi NCR",
+      "stage": "Seed",
+      "founded": 2023,
+      "cin": "U31400DL2023PTC40XXXX",
+      "founders": [
+        {
+          "name": "Harsh Vardhan",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Fleet ops, ride-hailing"
+        },
+        {
+          "name": "Ishita Bose",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Battery management systems, OEM"
+        }
+      ],
+      "fundamentals": 79,
+      "percentiles": {
+        "team": 84,
+        "traction": 76,
+        "social": 88,
+        "momentum": 82,
+        "market": 85,
+        "legal": 72,
+        "product": 75,
+        "fit": 80
+      },
+      "penalties": [
+        {
+          "reason": "Annual filing for FY24 filed 5 months late",
+          "points": 2
+        }
+      ],
+      "flags": [],
+      "risks": [
+        "Cell sourcing contracts not yet verified (memo)"
+      ],
+      "website": "https://vahanaev.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "Vahana Cells"
+    },
+    {
+      "id": "dhaagalabs",
+      "name": "Dhaaga Labs",
+      "sector": "D2C & Commerce",
+      "city": "Varanasi",
+      "stage": "Pre-seed",
+      "founded": 2024,
+      "cin": "U52390UP2024PTC19XXXX",
+      "founders": [
+        {
+          "name": "Sana Ansari",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Weaver family, NIFT"
+        },
+        {
+          "name": "Kabir Malhotra",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Marketplace engineer"
+        }
+      ],
+      "fundamentals": 76.2,
+      "percentiles": {
+        "team": 83,
+        "traction": 61,
+        "social": 91,
+        "momentum": 77,
+        "market": 66,
+        "legal": 89,
+        "product": 64,
+        "fit": 70
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Revenue is early; probably early for a cheque (memo)"
+      ],
+      "website": "https://dhaagalabs.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "Dhaaga Labs"
+    },
+    {
+      "id": "medisetu",
+      "name": "MediSetu",
+      "sector": "Healthtech",
+      "city": "Hyderabad",
+      "stage": "Seed",
+      "founded": 2022,
+      "cin": "U51397TG2022PTC16XXXX",
+      "founders": [
+        {
+          "name": "Vikram Rao",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Pharma distribution"
+        },
+        {
+          "name": "Lakshmi Iyer",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "Supply-chain SaaS"
+        }
+      ],
+      "fundamentals": 75.2,
+      "percentiles": {
+        "team": 79,
+        "traction": 75,
+        "social": 69,
+        "momentum": 66,
+        "market": 78,
+        "legal": 85,
+        "product": 72,
+        "fit": 86
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [],
+      "website": "https://medisetu.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "MediSetu"
+    },
+    {
+      "id": "koshpay",
+      "name": "KoshPay",
+      "sector": "Fintech",
+      "city": "Ahmedabad",
+      "stage": "Seed",
+      "founded": 2022,
+      "cin": "U65999GJ2022PTC13XXXX",
+      "founders": [
+        {
+          "name": "Jay Mehta",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "FMCG distribution, 8 yrs"
+        },
+        {
+          "name": "Riya Desai",
+          "role": "CTO",
+          "fullTime": false,
+          "prior": "Senior engineer, listed IT company"
+        }
+      ],
+      "fundamentals": 71.3,
+      "percentiles": {
+        "team": 58,
+        "traction": 82,
+        "social": 74,
+        "momentum": 79,
+        "market": 83,
+        "legal": 86,
+        "product": 71,
+        "fit": 78
+      },
+      "penalties": [
+        {
+          "reason": "Co-founder still full-time at another company",
+          "points": 4
+        }
+      ],
+      "flags": [
+        "Founders working full-time somewhere else"
+      ],
+      "risks": [],
+      "website": "https://koshpay.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "KoshPay"
+    },
+    {
+      "id": "orbitkrishi",
+      "name": "Orbit Krishi",
+      "sector": "Agritech",
+      "city": "Ahmedabad",
+      "stage": "Pre-seed",
+      "founded": 2024,
+      "cin": "U01100GJ2024PTC15XXXX",
+      "founders": [
+        {
+          "name": "Tanvi Joshi",
+          "role": "CEO",
+          "fullTime": true,
+          "prior": "Remote sensing, ISRO SAC project"
+        },
+        {
+          "name": "Arjun Nair",
+          "role": "CTO",
+          "fullTime": true,
+          "prior": "ML engineer"
+        }
+      ],
+      "fundamentals": 71.1,
+      "percentiles": {
+        "team": 70,
+        "traction": 40,
+        "social": 72,
+        "momentum": 90,
+        "market": 80,
+        "legal": 82,
+        "product": 79,
+        "fit": 92
+      },
+      "penalties": [],
+      "flags": [],
+      "risks": [
+        "Very early: one insurer pilot so far (memo)"
+      ],
+      "website": "https://orbitkrishi.example",
+      "github_org": null,
+      "jobs_board": null,
+      "news_query": "Orbit Krishi"
+    }
+  ]
+}
