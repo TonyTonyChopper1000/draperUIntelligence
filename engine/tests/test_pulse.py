@@ -142,3 +142,73 @@ class Verdicts(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AiVerdicts(unittest.TestCase):
+    """The AI layer, with a fake client: guardrails, validation, retry, labels. No network."""
+
+    def fake_client(self, payloads):
+        from types import SimpleNamespace as NS
+        calls = []
+
+        def create(**kw):
+            calls.append(kw)
+            body = payloads.pop(0)
+            return NS(stop_reason="end_turn", stop_details=None, model="claude-opus-5-5",
+                      content=[NS(type="thinking", thinking=""), NS(type="text", text=body)],
+                      usage=NS(input_tokens=1000, output_tokens=300, cache_read_input_tokens=0))
+        client = NS(messages=NS(create=create), beta=NS(messages=NS(create=create)))
+        return client, calls
+
+    def answer(self, verdict="invest"):
+        return json.dumps({"verdict": verdict, "headline": "h", "thesis": "t", "reasons_for": [{"point": "p", "evidence": "e"}],
+                           "risks": [{"point": "r", "evidence": "e"}], "questions_for_founders": ["q"], "missing_data": [], "confidence": "medium"})
+
+    def row_and_startup(self, legal=None):
+        s = startup(fundamentals=90, fundamentals_coverage=0.7,
+                    percentiles={"team": 90, "traction": 90, "social": None, "momentum": 90, "market": None, "legal": legal, "product": 90, "fit": 100})
+        v = judge(s, pulse(Verdicts().strong(), TODAY, [1, 2, 3]))
+        row = {**v, "id": "x", "name": "X", "fundamentals": 90, "fundamentals_coverage": 0.7, "pulse": 80, "components": [], "integrity_evidence": ["ok"]}
+        return row, s
+
+    def test_ai_cannot_exceed_hard_rule_ceiling(self):
+        from pulse.ai_verdict import apply, ask, dossier
+        row, s = self.row_and_startup(legal=None)
+        d = dossier(row, s)
+        self.assertEqual(d["max_allowed"], "track")
+        client, calls = self.fake_client([self.answer("invest")])
+        v, meta = ask(client, False, d)
+        apply(row, v, d["max_allowed"], meta)
+        self.assertEqual(row["verdict"], "track")
+        self.assertTrue(row["ai"]["clamped"])
+        self.assertEqual(row["label"], "Track: verify MCA")
+        self.assertEqual(calls[0]["model"], "claude-opus-5-5")
+        self.assertEqual(calls[0]["fallbacks"], "default")
+        self.assertEqual(calls[0]["output_config"]["format"]["type"], "json_schema")
+
+    def test_ai_may_be_more_cautious(self):
+        from pulse.ai_verdict import apply, ask, dossier
+        row, s = self.row_and_startup(legal=100)
+        d = dossier(row, s)
+        self.assertEqual(d["max_allowed"], "invest")
+        client, _ = self.fake_client([self.answer("watch")])
+        v, meta = ask(client, False, d)
+        apply(row, v, d["max_allowed"], meta)
+        self.assertEqual(row["verdict"], "watch")
+        self.assertFalse(row["ai"]["clamped"])
+        self.assertEqual(row["label"], "Watch")
+
+    def test_invalid_answer_is_retried(self):
+        from pulse.ai_verdict import ask, dossier
+        row, s = self.row_and_startup()
+        client, calls = self.fake_client(['{"verdict": "maybe"}', self.answer("track")])
+        v, _ = ask(client, False, dossier(row, s))
+        self.assertEqual(v.verdict, "track")
+        self.assertEqual(len(calls), 2)
+
+    def test_gateway_route_sends_no_beta_fields(self):
+        from pulse.ai_verdict import ask, dossier
+        row, s = self.row_and_startup()
+        client, calls = self.fake_client([self.answer("track")])
+        ask(client, True, dossier(row, s))
+        self.assertNotIn("fallbacks", calls[0])

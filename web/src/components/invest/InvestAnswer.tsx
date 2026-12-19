@@ -4,6 +4,7 @@ import { VerdictTag } from '../VerdictBits'
 import { ALL, investSummary, type Pick } from './data'
 import InvestWorkflow from './InvestWorkflow'
 import KnowledgeGraph from './KnowledgeGraph'
+import McaRequest from './McaRequest'
 import StartupDrawer from './StartupDrawer'
 
 /** Jarvis's answer to "which startup can I invest in?": the workflow, then the graph, then the shortlist. */
@@ -54,6 +55,7 @@ export default function InvestAnswer() {
               <KnowledgeGraph key={scope} picks={picks} onSelect={setPick} selected={pick ? `${pick.dataset}:${pick.v.id}` : null} />
               <p className="faint kg-hint">Click any startup for full details. Hover to see what it connects to.</p>
             </div>
+            <McaRequest picks={ALL.filter((p) => p.dataset === 'live' && p.v.verdict === 'track' && p.v.fundamentals_detail?.some((c) => c.key === 'legal' && c.percentile === null)).map((p) => p.v)} />
             <ol className="shortlist">
               {shortlist.map((p) => (
                 <li key={p.v.id}>

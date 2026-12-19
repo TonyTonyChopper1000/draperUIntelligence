@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHead } from '../../components/bits'
-import { FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
+import { AiVerdictPanel, FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { LIVE, PULSE, type VerdictKey } from '../../data/verdicts'
 import KnowledgeGraph from '../../components/invest/KnowledgeGraph'
 import StartupDrawer from '../../components/invest/StartupDrawer'
@@ -34,6 +34,7 @@ export default function Verdicts() {
           ? <>{LIVE.verdicts.length} real startups funded in the last 45 days, found in public news. Fundamentals are scored from public articles; legal and compliance still need MCA and DPIIT data, so none can reach Invest yet.</>
           : <>The knowledge base, scored on activity and weekly fundamentals. <b>Startups and activity here are sample data.</b></>}
       >
+        <span className={`tag ${run.ai ? 'tag-primary' : ''}`}>{run.ai ? `AI verdicts by ${run.ai.model} · ${run.ai.generated_at.slice(0, 10)}` : 'AI verdicts pending: formula verdicts shown'}</span>
         <button className="btn" onClick={() => setShowFormula((s) => !s)} aria-expanded={showFormula}><Sigma /> The formula</button>
       </PageHead>
 
@@ -52,7 +53,8 @@ export default function Verdicts() {
                 <div><dt>M · Momentum</dt><dd>News mentions with a 45-day half-life (tier-1 publishers count fully, others 60%), and funding recency.</dd></div>
                 <div><dt>C · Integrity</dt><dd>0.7 + 0.3 × (supported + 0.4 × unverified) / claims − 0.1 × contradicted, between 0.5 and 1.0.</dd></div>
                 <div><dt>D · Freshness</dt><dd>Decays once every channel has been quiet for more than 30 days.</dd></div>
-                <div><dt>Verdict</dt><dd>Invest ≥ 78 · Track ≥ 68 · Watch ≥ 55 · else Pass. A founder not full-time or a contradicted figure caps it at Track; an MCA strike-off makes it Pass. Invest also needs data from at least 60% of activity sources.</dd></div>
+                <div><dt>AI verdict</dt><dd>Claude Opus 5.5 reads every number above and the evidence behind it, then makes the call, cites its evidence, names risks and writes questions for the founders. It cannot go above the ceiling set by the hard rules below, and it may be more cautious than the formula.</dd></div>
+                <div><dt>Formula verdict</dt><dd>Invest ≥ 78 · Track ≥ 68 · Watch ≥ 55 · else Pass. A founder not full-time or a contradicted figure caps it at Track; an MCA strike-off makes it Pass. Invest also needs data from at least 60% of activity sources.</dd></div>
               </dl>
             </div>
           </motion.section>
@@ -98,7 +100,9 @@ export default function Verdicts() {
                 {isOpen && (
                   <motion.div id={`vd-${v.id}`} className="vr-body" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }} transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}>
                     <div className="vr-inner">
-                      {v.reason && <p className="vr-reason">{v.reason}</p>}
+                      <AiVerdictPanel v={v} />
+                      {!v.ai && v.reason && <p className="vr-reason">{v.reason}</p>}
+                      <h4 className="vr-sub">Formula's pros and cons</h4>
                       <ProsCons v={v} />
                       {isLive && v.fundamentals_detail && <><h4 className="vr-sub">Fundamentals behind the score</h4><FundamentalsBars v={v} /></>}
                       {isLive && <LiveSources v={v} />}

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { RiveSlot } from '../../components/MediaSlots'
 import InvestAnswer from '../../components/invest/InvestAnswer'
+import McaRequest from '../../components/invest/McaRequest'
 import VoiceOrb from '../../components/VoiceOrb'
 import { BorderBeam } from '../../components/vendor/BorderBeam'
 import { TextShimmer } from '../../components/vendor/TextShimmer'
@@ -25,6 +26,7 @@ type Msg = { role: 'you' | 'jarvis'; body: ReactNode; speak?: string; sources?: 
 
 const SUGGESTIONS = [
   { verb: 'Decide', q: 'Which startup can I invest in?' },
+  { verb: 'Verify', q: 'Verify MCA for the shortlist' },
   { verb: 'Ask', q: 'Top 5 healthtech startups in Hyderabad whose founders are full-time and active on LinkedIn' },
   { verb: 'Explain', q: 'Why did KoshPay drop this week?' },
   { verb: 'Act', q: 'Draft intros to the founders of the top 3' },
@@ -46,6 +48,17 @@ function strongest(s: Startup) {
 function answer(q: string): Omit<Msg, 'role' | 'model'> {
   const l = q.toLowerCase()
   const s = findStartup(q)
+
+  if (/\b(mca|cin|dpiit)\b|verify (the )?(legal|mca)|legal check/.test(l)) {
+    const need = LIVE.verdicts.filter((v) => v.verdict === 'track' && v.fundamentals_detail?.some((c) => c.key === 'legal' && c.percentile === null))
+    return {
+      body: <McaRequest picks={need} />,
+      wide: true,
+      speak: `I need MCA details for ${need.map((v) => v.name).join(' and ')}.`,
+      sources: ['live news scan', 'fundamentals'],
+      tools: ['sql.query(verdicts, label="Track: verify MCA")'],
+    }
+  }
 
   if (!s && /(which|what|where|best|top|recommend|shortlist|should).*(invest|bet|back|cheque|put (my )?money)|invest(able|ment)? (in|options|ideas)|^invest/.test(l)) {
     const ready = VERDICTS_KB.filter((v) => v.verdict === 'invest')

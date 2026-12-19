@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { byId, rankOf } from '../../data/startups'
-import { FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../VerdictBits'
+import { AiVerdictPanel, FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../VerdictBits'
 import type { Pick } from './data'
 
 /** Everything known about one startup, in a side sheet. Escape or the close button dismisses it. */
@@ -44,7 +44,8 @@ export default function StartupDrawer({ pick, onClose }: { pick: Pick | null; on
                 <div className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">{v.fundamentals === null ? 'activity score' : 'investability'} · activity data from {Math.round(v.confidence * 100)}% of sources</small></div>
                 <ScoreSplit v={v} />
               </div>
-              {v.reason && <p className="vr-reason">{v.reason}</p>}
+              <AiVerdictPanel v={v} />
+              {!v.ai && v.reason && <p className="vr-reason">{v.reason}</p>}
 
               {kb && (
                 <section>
@@ -55,7 +56,7 @@ export default function StartupDrawer({ pick, onClose }: { pick: Pick | null; on
               )}
 
               <section>
-                <h3>For and against</h3>
+                <h3>Formula's pros and cons</h3>
                 <ProsCons v={v} />
               </section>
 

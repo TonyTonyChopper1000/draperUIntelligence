@@ -55,6 +55,11 @@ def cmd_fundamentals(a):
               f"founders {len(s['founders'])}  articles {len(s['articles'])}")
 
 
+def cmd_ai(a):
+    from .ai_verdict import run
+    run(a.verdicts, a.kb, only=set(a.only.split(",")) if a.only else None, limit=a.limit)
+
+
 def cmd_collect(a):
     from .collectors import github, jobs, manual, news, website, youtube
     kb = json.load(open(a.kb))
@@ -159,6 +164,12 @@ def main(argv=None):
     p.add_argument("--limit", type=int, default=40)
     p.add_argument("--today", default=date.today().isoformat())
     p.set_defaults(fn=cmd_discover)
+    p = sub.add_parser("ai", help="Claude Opus 5.5 reads each startup's evidence and writes the verdict (needs Anthropic credentials)")
+    p.add_argument("--kb", required=True)
+    p.add_argument("--verdicts", required=True, help="output of `score`; AI verdicts are written into it")
+    p.add_argument("--only", help="comma-separated startup ids")
+    p.add_argument("--limit", type=int)
+    p.set_defaults(fn=cmd_ai)
     p = sub.add_parser("fundamentals", help="score the plan's 8 categories from public articles (+ optional MCA/DPIIT CSV)")
     p.add_argument("--kb", required=True)
     p.add_argument("--out", required=True)

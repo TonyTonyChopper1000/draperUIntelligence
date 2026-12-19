@@ -20,8 +20,17 @@ export interface Verdict {
   articles?: { date: string; title: string; url: string; source: string }[]
   founders?: { name: string; role: string; fullTime: boolean | null; prior: string }[]
   founded?: number | null; lead_investors?: string[]; revenue_cr?: number | null; customers?: number | null
+  ai?: AiVerdict
+  rules?: { verdict: VerdictKey; label: string; reason: string | null }
 }
-export type PulseRun = { engine: string; as_of: string; provenance: string; formula: { pulse: string; investability: string }; verdicts: Verdict[] }
+export interface AiVerdict {
+  verdict: VerdictKey; proposed: VerdictKey; clamped: boolean; max_allowed: VerdictKey; max_allowed_because: string[]
+  headline: string; thesis: string
+  reasons_for: { point: string; evidence: string }[]; risks: { point: string; evidence: string }[]
+  questions_for_founders: string[]; missing_data: string[]; confidence: 'low' | 'medium' | 'high'
+  model: string; generated_at: string
+}
+export type PulseRun = { engine: string; as_of: string; provenance: string; formula: { pulse: string; investability: string }; verdicts: Verdict[]; ai?: { model: string; verdicts: number; failed: string[]; generated_at: string } }
 export const PULSE = raw as unknown as PulseRun
 export const LIVE = live as unknown as PulseRun
 export const VERDICTS = PULSE.verdicts

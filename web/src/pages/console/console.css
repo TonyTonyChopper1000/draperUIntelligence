@@ -548,3 +548,50 @@ input[type='range'] { accent-color: var(--accent); width: 100%; }
 @media (max-width: 560px) { .article-list li { grid-template-columns: 1fr; gap: 0; } }
 .drawer .fb-row { grid-template-columns: 170px 1fr 30px; }
 .drawer .fb-ev { grid-column: 1 / -1; }
+
+/* ---------- AI verdict ---------- */
+.ai-panel { margin-top: 14px; padding: 16px 18px; border-radius: var(--r-3); border: 1px solid var(--accent-line); background: linear-gradient(180deg, var(--accent-soft), transparent 70%), var(--surface); }
+.ai-panel.is-pending { border-style: dashed; border-color: var(--line-2); background: var(--surface); }
+.ai-panel.is-pending code { font-family: var(--font-mono); font-size: 12.5px; }
+.ai-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13.5px; }
+.ai-head svg { width: 16px; height: 16px; color: var(--accent); }
+.ai-head .faint { font-size: 12px; margin-left: auto; }
+.ai-headline { font-family: var(--font-display); font-size: 19px; font-weight: 600; letter-spacing: -0.015em; margin-top: 8px; line-height: 1.3; }
+.ai-thesis { margin-top: 6px; color: var(--ink-2); font-size: 14.5px; max-width: 75ch; }
+.ai-clamp { margin-top: 10px; display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; padding: 8px 12px; border-radius: var(--r-2); background: var(--backup-soft); }
+.ai-clamp svg { width: 16px; height: 16px; color: var(--warn); flex: none; margin-top: 2px; }
+.ai-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 14px; }
+.ai-panel h4 { font-family: var(--font-ui); font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-bottom: 8px; }
+.ai-cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ai-cols li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; font-size: 14px; }
+.ai-cols li svg { width: 16px; height: 16px; margin-top: 2px; color: var(--ok); }
+.ai-cols li.con svg { color: var(--crit); }
+.ai-cols q, .ai-panel q { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); font-style: italic; quotes: "“" "”"; }
+.ai-qs { margin-top: 14px; }
+.ai-qs ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14px; }
+.ai-missing { margin-top: 12px; display: flex; gap: 8px; font-size: 12.5px; }
+.ai-missing svg { width: 15px; height: 15px; flex: none; margin-top: 1px; }
+@media (max-width: 760px) { .ai-cols { grid-template-columns: 1fr; } .ai-head .faint { margin-left: 0; width: 100%; } }
+
+/* ---------- MCA request ---------- */
+.mca-request { display: grid; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-3); background: var(--bg-2); }
+.mca-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; }
+.mca-links a { display: inline-flex; gap: 6px; align-items: center; color: var(--accent); }
+.mca-links svg { width: 13px; height: 13px; }
+.mca-card { border: 1px solid var(--line); border-radius: var(--r-2); background: var(--surface); padding: 14px; display: grid; gap: 10px; }
+.mca-card header { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.mca-card header .muted { font-size: 12.5px; }
+.mca-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 10px; }
+.mca-grid label { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted); }
+.mca-grid .input, .mca-grid .select { width: 100%; }
+.mca-checks { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 10px; font-size: 13.5px; }
+.mca-checks label { display: inline-flex; gap: 6px; align-items: center; }
+.mca-checks input[type='checkbox'] { accent-color: var(--accent); width: 16px; height: 16px; }
+.mca-checks .input { width: 160px; height: 32px; }
+.mca-checks .btn { margin-left: auto; }
+.mca-err { color: var(--crit); font-size: 12.5px; margin-top: 6px; }
+.input[aria-invalid='true'] { border-color: var(--crit); }
+.mca-result { padding: 10px 12px; border-radius: var(--r-2); background: var(--accent-soft); font-size: 13.5px; display: grid; gap: 4px; }
+.mca-result .faint { font-size: 12px; }
+@media (max-width: 900px) { .mca-grid { grid-template-columns: 1fr 1fr; } .mca-checks .btn { margin-left: 0; } }
+@media (max-width: 520px) { .mca-grid { grid-template-columns: 1fr; } }

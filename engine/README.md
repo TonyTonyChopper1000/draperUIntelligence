@@ -79,6 +79,30 @@ Without legal data a startup cannot be Invest: it shows **Track: verify MCA** wi
 python3 -m pulse fundamentals --kb data/knowledge_base.live.json --out data/knowledge_base.live.json [--mca data/mca.csv]
 ```
 
+## AI verdicts (Claude Opus 5.5)
+
+The formula calculates the numbers in code; **Claude Opus 5.5 makes the call.** `python -m pulse ai` gives Claude a dossier per startup: scores and the formula, each category's evidence sentences, activity, claim checks, red flags, sources, your thesis, and `max_allowed`, the highest verdict the hard rules permit. Claude returns:
+
+- `verdict` (invest / track / watch / pass), a one-sentence `headline` and a short `thesis`
+- `reasons_for` and `risks`, each with the dossier evidence it rests on
+- `questions_for_founders`, aimed at the weakest part of the case
+- `missing_data` and its `confidence`
+
+Guardrails, enforced in code: the verdict is clamped to `max_allowed` (no legal data, a founder not full-time, a contradicted figure; an MCA strike-off forces Pass), the answer must match a JSON schema (structured outputs, then Pydantic) or it is retried, and the prompt limits Claude to the dossier. Claude may be more cautious than the formula. Requests use adaptive thinking at `high` effort and the server-side refusal fallback; the system prompt is cached.
+
+```bash
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY=...            # or: ant auth login
+python3 -m pulse ai --kb data/knowledge_base.live.json --verdicts ../web/src/data/verdicts.live.json
+python3 -m pulse ai --kb data/knowledge_base.json      --verdicts ../web/src/data/verdicts.json
+```
+
+Set `PULSE_LLM_BASE_URL` to your LiteLLM gateway to route through it; the gateway then handles failover to Claude on Amazon Bedrock and to Trinity (plan, section 3). Cost: about $3–5 for 50 startups at high effort. Until it runs, the console marks each verdict "AI verdict pending" and shows the formula's.
+
+## MCA details from the console
+
+When Jarvis shortlists real startups it asks for their MCA details (CIN, status, filings, DPIIT, GST) in the chat, previews the rescore with the same arithmetic as this engine, and exports `mca.csv`. Run `fundamentals --mca mca.csv`, `score`, then `ai` to make it permanent.
+
 ## Run
 
 ```bash

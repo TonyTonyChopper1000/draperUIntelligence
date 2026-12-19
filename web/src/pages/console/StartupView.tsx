@@ -6,7 +6,7 @@ import { Breakdown, Delta, ScoreDial, StatusTag } from '../../components/bits'
 import { RED_FLAG_RULES } from '../../data/plan'
 import { VERDICTS, verdictOf } from '../../data/verdicts'
 const verdictCount = VERDICTS.length
-import { ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
+import { AiVerdictPanel, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { byId, rankOf, type Startup } from '../../data/startups'
 
 function History({ s }: { s: Startup }) {
@@ -93,7 +93,8 @@ export default function StartupView() {
                 <div className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">investability · #{v.rank} of {verdictCount}</small></div>
                 <ScoreSplit v={v} />
               </div>
-              {v.reason && <p className="vr-reason">{v.reason}</p>}
+              <AiVerdictPanel v={v} />
+              {!v.ai && v.reason && <p className="vr-reason">{v.reason}</p>}
               <ProsCons v={v} />
               <h4 className="vr-sub">Activity behind the Pulse score</h4>
               <PulseBars v={v} />

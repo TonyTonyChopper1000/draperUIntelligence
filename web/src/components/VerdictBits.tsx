@@ -1,4 +1,4 @@
-import { Check, Minus } from 'lucide-react'
+import { Check, CircleHelp, Minus, Sparkles, TriangleAlert } from 'lucide-react'
 import { VERDICT_TAG, type Verdict } from '../data/verdicts'
 
 export function VerdictTag({ v }: { v: Verdict }) {
@@ -97,6 +97,53 @@ export function FundamentalsBars({ v }: { v: Verdict }) {
         <span>Scored from {articles.length ? `${articles.length} Inc42 article${articles.length === 1 ? '' : 's'}` : 'funding headlines only'} · coverage <b className="num">{Math.round((v.fundamentals_coverage ?? 0) * 100)}%</b></span>
         <span>Thin evidence is pulled toward 50 until coverage reaches 60%</span>
       </p>
+    </div>
+  )
+}
+
+const VNAME = { invest: 'Invest', track: 'Track', watch: 'Watch', pass: 'Pass' } as const
+
+/** Claude's verdict on the evidence, or a clear note that the formula's verdict is showing until the AI step runs. */
+export function AiVerdictPanel({ v }: { v: Verdict }) {
+  const ai = v.ai
+  if (!ai) {
+    return (
+      <div className="ai-panel is-pending">
+        <p className="ai-head"><Sparkles aria-hidden /> <b>AI verdict pending</b></p>
+        <p className="muted">This is the formula's verdict. Claude Opus 5.5 writes the final call, its reasoning and the questions to ask the founders when the engine's AI step runs (<code>python -m pulse ai</code>).</p>
+      </div>
+    )
+  }
+  return (
+    <div className="ai-panel">
+      <p className="ai-head">
+        <Sparkles aria-hidden /> <b>Jarvis verdict</b>
+        <span className="faint">{ai.model} · confidence {ai.confidence} · {ai.generated_at.slice(0, 10)}</span>
+      </p>
+      <p className="ai-headline">{ai.headline}</p>
+      <p className="ai-thesis">{ai.thesis}</p>
+      {ai.clamped && (
+        <p className="ai-clamp"><TriangleAlert aria-hidden /> Claude proposed <b>{VNAME[ai.proposed]}</b>; held at <b>{VNAME[ai.verdict]}</b> because {ai.max_allowed_because.join('; ')}.</p>
+      )}
+      <div className="ai-cols">
+        <div>
+          <h4>Why</h4>
+          <ul>{ai.reasons_for.map((r) => <li key={r.point}><Check aria-hidden /><span>{r.point}<q>{r.evidence}</q></span></li>)}</ul>
+        </div>
+        <div>
+          <h4>Risks</h4>
+          <ul>{ai.risks.map((r) => <li key={r.point} className="con"><Minus aria-hidden /><span>{r.point}<q>{r.evidence}</q></span></li>)}</ul>
+        </div>
+      </div>
+      {ai.questions_for_founders.length > 0 && (
+        <div className="ai-qs">
+          <h4>Ask the founders</h4>
+          <ol>{ai.questions_for_founders.map((q) => <li key={q}>{q}</li>)}</ol>
+        </div>
+      )}
+      {ai.missing_data.length > 0 && (
+        <p className="ai-missing muted"><CircleHelp aria-hidden /> Missing: {ai.missing_data.join(' · ')}</p>
+      )}
     </div>
   )
 }
