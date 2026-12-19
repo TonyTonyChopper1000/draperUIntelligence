@@ -3,26 +3,31 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHead } from '../../components/bits'
-import { ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
-import { PULSE, VERDICTS, type VerdictKey } from '../../data/verdicts'
+import { LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
+import { LIVE, PULSE, type VerdictKey } from '../../data/verdicts'
 
 const FILTERS: { key: VerdictKey | 'all'; label: string }[] = [
   { key: 'all', label: 'All' }, { key: 'invest', label: 'Invest' }, { key: 'track', label: 'Track' }, { key: 'watch', label: 'Watch' }, { key: 'pass', label: 'Pass' },
 ]
 
 export default function Verdicts() {
+  const [dataset, setDataset] = useState<'live' | 'kb'>('live')
+  const run = dataset === 'live' ? LIVE : PULSE
+  const VERDICTS = run.verdicts
   const [filter, setFilter] = useState<VerdictKey | 'all'>('all')
-  const [open, setOpen] = useState<string | null>(VERDICTS[0]?.id ?? null)
+  const [open, setOpen] = useState<string | null>(LIVE.verdicts[0]?.id ?? null)
   const [showFormula, setShowFormula] = useState(false)
   const rows = VERDICTS.filter((v) => filter === 'all' || v.verdict === filter)
   const count = (k: VerdictKey | 'all') => (k === 'all' ? VERDICTS.length : VERDICTS.filter((v) => v.verdict === k).length)
-  const sample = PULSE.provenance?.toLowerCase().includes('sample')
+  const isLive = dataset === 'live'
 
   return (
     <>
       <PageHead
         title="Verdicts"
-        sub={<>Every startup in the knowledge base, scored on its public activity (job postings, posts, code, news) and its weekly fundamentals. {sample && <b>Activity data is sample data.</b>}</>}
+        sub={isLive
+          ? <>{LIVE.verdicts.length} real startups funded in the last 45 days, found in public news and scored on public activity. Fundamentals need DPIIT and MCA data, so these are screening verdicts.</>
+          : <>The knowledge base, scored on activity and weekly fundamentals. <b>Startups and activity here are sample data.</b></>}
       >
         <button className="btn" onClick={() => setShowFormula((s) => !s)} aria-expanded={showFormula}><Sigma /> The formula</button>
       </PageHead>
@@ -49,8 +54,14 @@ export default function Verdicts() {
         )}
       </AnimatePresence>
 
+      <div className="verdict-controls">
+      <div className="seg" role="group" aria-label="Dataset">
+        <button aria-pressed={isLive} onClick={() => { setDataset('live'); setFilter('all'); setOpen(LIVE.verdicts[0]?.id ?? null) }}>Live public scan</button>
+        <button aria-pressed={!isLive} onClick={() => { setDataset('kb'); setFilter('all'); setOpen(PULSE.verdicts[0]?.id ?? null) }}>Knowledge base (sample)</button>
+      </div>
       <div className="seg verdict-filter" role="group" aria-label="Filter by verdict">
         {FILTERS.map((f) => <button key={f.key} aria-pressed={filter === f.key} onClick={() => setFilter(f.key)}>{f.label} <span className="num faint">{count(f.key)}</span></button>)}
+      </div>
       </div>
 
       <ol className="verdict-list">
@@ -61,9 +72,9 @@ export default function Verdicts() {
             <motion.li layout key={v.id} className={`verdict-row v-${v.verdict} ${isOpen ? 'is-open' : ''}`}>
               <button className="vr-head" onClick={() => setOpen(isOpen ? null : v.id)} aria-expanded={isOpen} aria-controls={`vd-${v.id}`}>
                 <span className="num vr-rank">{v.rank}</span>
-                <span className="vr-name"><b>{v.name}</b><small>{v.sector} · {v.city}</small></span>
+                <span className="vr-name"><b>{v.name}</b><small>{[v.sector, v.city, isLive && v.stage, isLive && v.last_amount].filter(Boolean).join(' · ')}</small></span>
                 <VerdictTag v={v} />
-                <span className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">investability</small></span>
+                <span className="vr-score"><b className="num">{v.investability.toFixed(1)}</b><small className="muted">{isLive ? 'activity score' : 'investability'}</small></span>
                 <ScoreSplit v={v} />
                 <ChevronDown className="vr-chev" aria-hidden />
               </button>
@@ -73,12 +84,13 @@ export default function Verdicts() {
                     <div className="vr-inner">
                       {v.reason && <p className="vr-reason">{v.reason}</p>}
                       <ProsCons v={v} />
+                      {isLive && <LiveSources v={v} />}
                       <h4 className="vr-sub">Activity behind the Pulse score</h4>
                       <PulseBars v={v} />
                       <div className="vr-foot">
                         <p><b>Next step:</b> {v.next_step}</p>
                         <p className="faint">Data from {Math.round(v.confidence * 100)}% of activity sources · {v.counts.jobs} postings · {v.counts.posts} posts · {v.counts.news} news items</p>
-                        <Link to={`/console/startup/${v.id}`} className="btn btn-sm">Full evidence</Link>
+                        {!isLive && <Link to={`/console/startup/${v.id}`} className="btn btn-sm">Full evidence</Link>}
                       </div>
                     </div>
                   </motion.div>
@@ -89,7 +101,7 @@ export default function Verdicts() {
         })}
       </ol>
       <p className="faint" style={{ fontSize: 12.5, marginTop: 16 }}>
-        {PULSE.engine} · scored {PULSE.as_of}. A screening aid, not financial advice: verify MCA filings and speak to founders before investing.
+        {run.engine} · scored {run.as_of}{isLive && ' from public news and job boards; names are extracted automatically, so check each source'}. A screening aid, not financial advice: verify MCA filings and speak to founders before investing.
       </p>
     </>
   )

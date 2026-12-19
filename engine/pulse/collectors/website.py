@@ -22,3 +22,18 @@ def collect(url: str) -> dict:
         "parked": any(p in text for p in PARKED),
         "last_modified": headers.get("Last-Modified"),
     }
+
+
+def find_site(name: str) -> str | None:
+    """Try the likely domains (name.com, .in, .ai, .co, .io) and accept one whose page names the startup."""
+    import re
+    base = re.sub(r"[^a-z0-9]", "", name.lower())
+    for tld in ("com", "in", "ai", "co", "io", "co.in"):
+        url = f"https://{base}.{tld}"
+        try:
+            status, _, body = get(url, timeout=8)
+        except Exception:
+            continue
+        if status == 200 and name.lower().split()[0] in body[:60_000].decode("utf-8", "ignore").lower():
+            return url
+    return None

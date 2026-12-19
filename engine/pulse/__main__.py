@@ -22,6 +22,22 @@ def cmd_sample(a):
     print(f"sample signals for {len(kb['startups'])} startups -> {a.out}")
 
 
+def _auto_jobs(s, rec):
+    from .collectors import jobs
+    board, found = jobs.find_board(s["name"])
+    rec["jobs_board"] = board
+    rec["jobs"].extend(found)
+
+
+def cmd_discover(a):
+    from .discover import discover
+    kb = discover(days=a.days, limit=a.limit, today=date.fromisoformat(a.today))
+    json.dump(kb, open(a.out, "w"), indent=1, ensure_ascii=False)
+    print(f"{len(kb['startups'])} startups discovered -> {a.out}")
+    for s in kb["startups"]:
+        print(f"  {s['last_funding']}  {s['name']:<24} {s['sector']:<16} {s['last_round'] or '':<14} {s['last_amount'] or ''}")
+
+
 def cmd_collect(a):
     from .collectors import github, jobs, manual, news, website, youtube
     kb = json.load(open(a.kb))
@@ -31,11 +47,20 @@ def cmd_collect(a):
     for s in kb["startups"]:
         rec = {"jobs": [], "posts": list(imported.get(s["id"], [])), "github": None, "product": {}, "website": None,
                "news": [], "funding": {"last_round_date": s.get("last_funding")}, "provenance": "collected"}
+        if not s.get("website") and s.get("jobs_board") == "auto" and not a.no_site_guess:
+            try:
+                s["website"] = website.find_site(s["name"])
+                rec["website_found"] = s["website"]
+            except Exception:
+                pass
         steps = [
             ("website", s.get("website"), lambda v: rec.__setitem__("website", website.collect(v))),
-            ("jobs", s.get("jobs_board"), lambda v: rec["jobs"].extend(jobs.collect(v))),
+            ("jobs", s.get("jobs_board"), lambda v: rec["jobs"].extend(jobs.collect(v)) if v != "auto" else _auto_jobs(s, rec)),
             ("github", s.get("github_org"), lambda v: rec.__setitem__("github", github.collect(v, today))),
-            ("news", s.get("news_query"), lambda v: rec["news"].extend(news.collect(v))),
+            ("news", s.get("news_query"), lambda v: rec["news"].extend(news.collect(
+                v, topic=news.context_words([m["title"] for m in s.get("discovered_from") or []], s["name"]) or None))),
+            ("funding news", s.get("discovered_from"), lambda v: rec["news"].extend(
+                {**m, "tier": 1, "kind": "funding"} for m in v if m["title"] not in {n["title"] for n in rec["news"]})),
             ("youtube", s.get("youtube_channel"), lambda v: rec["posts"].extend(youtube.collect(v))),
         ]
         for name, arg, fn in steps:
@@ -82,6 +107,9 @@ def cmd_score(a):
             "freshness": round(p["freshness"], 2), "quiet_days": p["quiet_days"],
             "counts": {"jobs": len(rec.get("jobs") or []), "posts": len(rec.get("posts") or []), "news": len(rec.get("news") or [])},
             "provenance": rec.get("provenance", sig.get("provenance")),
+            "stage": s.get("last_round") or s.get("stage"), "last_amount": s.get("last_amount"), "last_funding": s.get("last_funding"),
+            "sources": (s.get("discovered_from") or [])[:3], "jobs_board": rec.get("jobs_board"),
+            "news_sample": [{k: n.get(k) for k in ("date", "title", "url", "kind")} for n in sorted(rec.get("news") or [], key=lambda n: n["date"], reverse=True)[:4]] if rec.get("provenance") == "collected" else [],
             **v,
         })
     rows.sort(key=lambda r: -r["investability"])
@@ -95,12 +123,19 @@ def cmd_score(a):
     }
     json.dump(out, open(a.out, "w"), indent=1, ensure_ascii=False)
     for r in rows:
-        print(f"{r['rank']:>2}. {r['name']:<20} inv {r['investability']:5.1f}  fund {r['fundamentals']:5.1f}  pulse {r['pulse']:5.1f}  conf {r['confidence']:.2f}  {r['label']}")
+        fund = f"{r['fundamentals']:5.1f}" if r["fundamentals"] is not None else "  n/a"
+        print(f"{r['rank']:>2}. {r['name']:<22} inv {r['investability']:5.1f}  fund {fund}  pulse {r['pulse']:5.1f}  conf {r['confidence']:.2f}  {r['label']}")
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="pulse", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("discover", help="build a knowledge base of real startups from public funding news")
+    p.add_argument("--out", required=True)
+    p.add_argument("--days", type=int, default=45)
+    p.add_argument("--limit", type=int, default=40)
+    p.add_argument("--today", default=date.today().isoformat())
+    p.set_defaults(fn=cmd_discover)
     for name, fn in (("sample", cmd_sample), ("collect", cmd_collect), ("score", cmd_score)):
         p = sub.add_parser(name)
         p.add_argument("--kb", required=True)
@@ -108,6 +143,7 @@ def main(argv=None):
         p.add_argument("--today", default=date.today().isoformat())
         if name == "collect":
             p.add_argument("--manual", help="CSV of posts from a licensed provider or manual sheet")
+            p.add_argument("--no-site-guess", action="store_true", help="skip probing name.com/.in/.ai for startups with no known website")
         if name == "score":
             p.add_argument("--signals", required=True)
         p.set_defaults(fn=fn)

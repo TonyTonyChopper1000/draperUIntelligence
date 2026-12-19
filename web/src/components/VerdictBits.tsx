@@ -41,9 +41,37 @@ export function PulseBars({ v }: { v: Verdict }) {
 
 export function ScoreSplit({ v }: { v: Verdict }) {
   return (
-    <div className="score-split" aria-label={`Investability ${v.investability}: fundamentals ${v.fundamentals}, pulse ${v.pulse}`}>
-      <div><span className="muted">Fundamentals</span><b className="num">{v.fundamentals.toFixed(1)}</b><span className="ss-bar"><i style={{ width: `${v.fundamentals}%` }} /></span></div>
+    <div className="score-split" aria-label={`Investability ${v.investability}: fundamentals ${v.fundamentals ?? 'not scored'}, pulse ${v.pulse}`}>
+      {v.fundamentals === null
+        ? <div><span className="muted">Fundamentals</span><b className="num">—</b><span className="ss-empty faint">not scored yet</span></div>
+        : <div><span className="muted">Fundamentals</span><b className="num">{v.fundamentals.toFixed(1)}</b><span className="ss-bar"><i style={{ width: `${v.fundamentals}%` }} /></span></div>}
       <div><span className="muted">Pulse</span><b className="num">{v.pulse.toFixed(1)}</b><span className="ss-bar pulse"><i style={{ width: `${v.pulse}%` }} /></span></div>
+    </div>
+  )
+}
+
+export function LiveSources({ v }: { v: Verdict }) {
+  const coverage = (v.news_sample ?? []).filter((n) => !(v.sources ?? []).some((s) => s.title === n.title))
+  return (
+    <div className="live-sources">
+      <div>
+        <h4>Why it is on the list</h4>
+        <ul>
+          {(v.sources ?? []).map((s) => (
+            <li key={s.url}><span className="num faint">{s.date}</span><a href={s.url} target="_blank" rel="noreferrer noopener">{s.title}</a></li>
+          ))}
+        </ul>
+      </div>
+      {coverage.length > 0 && (
+        <div>
+          <h4>Recent coverage</h4>
+          <ul>
+            {coverage.map((n) => (
+              <li key={n.url}><span className="num faint">{n.date}</span><a href={n.url} target="_blank" rel="noreferrer noopener">{n.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   )
 }

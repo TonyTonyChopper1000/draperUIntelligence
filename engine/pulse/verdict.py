@@ -34,6 +34,10 @@ def judge(startup: dict, p: dict) -> dict:
         if key == "invest":
             key, label = "track", "Track closely"
         reason = "A red flag must be resolved before a cheque: " + (startup["flags"][0] if startup.get("flags") else "a claimed figure is contradicted") + "."
+    elif fundamentals is None and key in ("invest", "track"):
+        key, label, reason = "track", "Track: score fundamentals", "Screened on public activity only. Add DPIIT and MCA data to score fundamentals before any cheque."
+    elif key == "pass" and confidence < 0.4:
+        key, label, reason = "watch", "Watch: little public signal", f"Only {round(confidence * 100)}% of activity sources had data; too little to rule it out."
     elif key == "invest" and confidence < 0.6:
         key, label, reason = "track", "Track closely", f"Scores qualify, but only {round(confidence * 100)}% of activity sources have data."
 
@@ -49,6 +53,10 @@ def judge(startup: dict, p: dict) -> dict:
         elif c.score < 45:
             cons.append(f"Weak {c.name.lower()}: {'; '.join(c.evidence[:2])}")
         cons.extend(e[0].upper() + e[1:] for e in warn)
+    if startup.get("last_funding") and (startup.get("last_amount") or startup.get("last_round")):
+        n_src = len(startup.get("discovered_from") or [])
+        what = " ".join(x for x in (startup.get("last_amount"), startup.get("last_round") and f"{startup['last_round']} round") if x)
+        pros.insert(0, f"Fresh funding: raised {what} on {startup['last_funding']}" + (f", reported by {n_src} outlets" if n_src > 1 else ""))
     if p["integrity"] >= 0.95 and "supported" in p["integrity_evidence"][0] and not p["integrity_evidence"][0].startswith("0 "):
         pros.append("Claims check out: " + p["integrity_evidence"][0])
     elif p["integrity"] < 0.9:
@@ -56,7 +64,7 @@ def judge(startup: dict, p: dict) -> dict:
     if p["quiet_days"] is not None and p["quiet_days"] > 30:
         cons.append(f"Quiet for {p['quiet_days']} days across every channel")
     # 2. fundamentals, from the weekly score
-    pct = startup["percentiles"]
+    pct = startup.get("percentiles") or {}
     # social and momentum already appear above from fresh activity data; don't repeat them
     covered = {c.key for c in p["components"] if c.has_data} & {"social", "momentum"}
     for k, v in sorted(((k, v) for k, v in pct.items() if k not in covered), key=lambda kv: -kv[1])[:3]:
@@ -66,18 +74,22 @@ def judge(startup: dict, p: dict) -> dict:
         if v < 65:
             cons.append(f"Weak {CATEGORY_LABEL[k]} (percentile {v})")
     full = [f for f in startup["founders"] if f.get("fullTime")]
-    if len(full) == len(startup["founders"]):
+    if not startup["founders"]:
+        cons.append("Founder commitment not checked yet (needs LinkedIn or MCA director data)")
+    elif len(full) == len(startup["founders"]):
         pros.append(f"All {len(full)} founders full-time")
     else:
         cons.insert(0, f"Not all founders full-time: {', '.join(f['name'] for f in startup['founders'] if not f.get('fullTime'))}")
     for pen in startup.get("penalties", []):
         cons.append(f"{pen['reason']} (−{pen['points']} points)")
     # every deal has a weakest point: name it if nothing else did
-    if not cons:
+    if fundamentals is None:
+        cons.append("Fundamentals not scored: no DPIIT, MCA or revenue data yet")
+    if not cons and pct:
         wk = min(pct.items(), key=lambda kv: kv[1])
         wc = min((c for c in p["components"] if c.has_data), key=lambda c: c.score, default=None)
         cons.append(f"Weakest area: {CATEGORY_LABEL[wk[0]]} (percentile {wk[1]})")
-        if wc is not None:
+        if wc is not None and len(cons) < 2:
             cons.append(f"Softest activity signal: {wc.name.lower()} at {round(wc.score)} ({wc.evidence[0]})")
     if startup.get("risks"):
         cons.extend(startup["risks"])
@@ -89,6 +101,8 @@ def judge(startup: dict, p: dict) -> dict:
         "watch": "Needs sustained hiring and product activity for two months to reach Track.",
         "pass": "Revisit only if a red flag is cleared or traction shows up in filings.",
     }[key]
+    if fundamentals is None:
+        nxt = "Look up its DPIIT recognition and MCA filings, then rescore with fundamentals."
 
     return {
         "verdict": key,

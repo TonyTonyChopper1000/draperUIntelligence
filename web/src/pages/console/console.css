@@ -383,7 +383,8 @@ input[type='range'] { accent-color: var(--accent); width: 100%; }
 .formula-terms div { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .formula-terms dt { font-weight: 600; font-size: 13.5px; color: var(--accent); }
 .formula-terms dd { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-2); }
-.verdict-filter { margin-bottom: 14px; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.verdict-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.verdict-filter { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .verdict-filter button { white-space: nowrap; }
 .verdict-filter .num { margin-left: 4px; font-size: 11.5px; }
 .verdict-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -444,3 +445,12 @@ input[type='range'] { accent-color: var(--accent); width: 100%; }
   .vr-head .tag { grid-column: 2 / 4; justify-self: start; grid-row: 2; }
   .vr-head .score-split { grid-row: 3; }
 }
+
+.ss-empty { font-size: 12px; }
+.live-sources { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
+.live-sources h4 { font-family: var(--font-ui); font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-bottom: 8px; }
+.live-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.live-sources li { display: grid; grid-template-columns: 86px 1fr; gap: 8px; font-size: 13.5px; }
+.live-sources a { color: var(--ink-2); text-decoration-color: var(--line-2); }
+.live-sources a:hover { color: var(--accent); }
+@media (max-width: 700px) { .live-sources { grid-template-columns: 1fr; } .live-sources li { grid-template-columns: 1fr; gap: 0; } }

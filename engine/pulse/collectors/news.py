@@ -35,16 +35,48 @@ def _items(xml: bytes):
         yield {"title": title, "source": src, "date": day, "url": it.findtext("link")}
 
 
-def collect(name: str, extra_feeds: bool = True) -> list[dict]:
-    q = urllib.parse.quote(f'"{name}"')
+_FEED_CACHE: dict[str, tuple[int, bytes]] = {}
+
+
+def _get_cached(url: str):
+    if url not in _FEED_CACHE:
+        status, _, body = get(url)
+        _FEED_CACHE[url] = (status, body)
+    return _FEED_CACHE[url]
+
+
+COMMON = set("""about after again against their there these those which while would could should startup startups india indian
+company raises raised funding round million crore series seed brand platform round-up weekly roundup report other""".split())
+
+
+def context_words(titles: list[str], name: str) -> set[str]:
+    words = set()
+    for t in titles:
+        for w in re.findall(r"[a-z][a-z\-]{4,}", t.lower()):
+            if w not in COMMON and w not in name.lower():
+                words.add(w)
+    return words
+
+
+def collect(name: str, extra_feeds: bool = True, context: str = "startup", topic: set[str] | None = None) -> list[dict]:
+    """News whose headline names the startup (case-sensitive). With `topic` words, stories that are not
+    funding, launch, hire or negative news must also share a topic word, which keeps generic names clean."""
+    q = urllib.parse.quote(f'"{name}" {context}'.strip())
     feeds = [f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"] + (PUBLISHER_FEEDS if extra_feeds else [])
     out, seen = [], set()
     for url in feeds:
-        status, _, body = get(url)
+        status, body = _get_cached(url) if url in PUBLISHER_FEEDS else get(url)[::2]
         if status != 200:
             continue
-        for it in _items(body):
-            if name.lower() not in it["title"].lower() or it["title"] in seen:
+        try:
+            items = list(_items(body))
+        except ET.ParseError:
+            continue
+        for it in items:
+            if not re.search(r"(?<![\w])" + re.escape(name) + r"(?![\w])", it["title"]) or it["title"] in seen:
+                continue
+            kind = classify(it["title"])
+            if topic and kind == "other" and not (topic & set(re.findall(r"[a-z][a-z\-]{4,}", it["title"].lower()))) and "startup" not in it["title"].lower():
                 continue
             seen.add(it["title"])
             src = (it["source"] or url).lower()

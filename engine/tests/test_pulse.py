@@ -47,6 +47,12 @@ class Formula(unittest.TestCase):
         quiet = {"posts": [{"date": ago(200), "substance": 4, "engagement": 2}], "product": {"last_update": ago(200)}}
         self.assertGreater(pulse(active, TODAY, [2])["pulse"], pulse(quiet, TODAY, [2])["pulse"])
 
+    def test_one_event_many_outlets_counts_once(self):
+        one = [{"date": ago(3 + i), "tier": 1, "kind": "funding"} for i in range(7)]
+        many = [{"date": ago(3 + 20 * i), "tier": 1, "kind": "funding"} for i in range(7)]
+        from pulse.formula import momentum
+        self.assertLess(momentum({"news": one}, TODAY).score, momentum({"news": many}, TODAY).score)
+
     def test_no_github_uses_product_recency(self):
         self.assertTrue(shipping({"product": {"last_update": ago(1)}}, TODAY).has_data)
 
@@ -88,6 +94,17 @@ class Verdicts(unittest.TestCase):
     def test_low_coverage_holds_invest(self):
         v = judge(startup(fundamentals=99), pulse({"product": {"last_update": ago(1)}, "github": {"weekly_commits": [5] * 12, "releases_90d": 3}}, TODAY, [1]))
         self.assertNotEqual(v["verdict"], "invest")
+
+    def test_no_fundamentals_caps_at_track(self):
+        v = judge(startup(fundamentals=None, percentiles=None, founders=[]), pulse(self.strong(), TODAY, [1, 2, 3]))
+        self.assertIn(v["verdict"], ("track", "watch", "pass"))
+        self.assertIn("Fundamentals not scored", " ".join(v["cons"]))
+
+    def test_missing_source_does_not_count_as_zero(self):
+        full = pulse(self.strong(), TODAY, [1, 2, 3])
+        partial = pulse({**self.strong(), "jobs": []}, TODAY, [1, 2, 3])
+        self.assertLess(partial["coverage"], full["coverage"])
+        self.assertGreater(partial["pulse"], 0.6 * full["pulse"])
 
     def test_every_kb_startup_gets_a_verdict(self):
         sig = sample.generate(KB, TODAY)

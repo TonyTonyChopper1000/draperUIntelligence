@@ -7,12 +7,14 @@ Five activity components, each 0-100, computed from dated public signals:
   S  Social       substance and consistency of posts over 12 months, engagement against the
                   same sector, and originality. Counting posts is not enough.
   P  Shipping     GitHub activity, releases, and how recently the product changed.
-  M  Momentum     news mentions with a 45-day half-life, and how recent the last funding was.
+  M  Momentum     news events (articles about the same event within 10 days count once, +10% per
+                  extra outlet up to +50%) with a 45-day half-life, and how recent the last funding was.
   C  Integrity    multiplier from claims checked against other sources (0.5 to 1.0):
                   0.7 + 0.3 x (supported + 0.4 x unverified) / claims - 0.1 x contradicted.
   D  Freshness    decay once a startup has gone quiet for more than 30 days.
 
   Pulse        = (0.30 H + 0.30 S + 0.25 P + 0.15 M) x C x D
+                 (averaged over the components that have data; coverage is reported as confidence)
   Investability = 0.60 x Fundamentals + 0.40 x Pulse
 
 Fundamentals is the plan's weekly score (section 7: sum of weight x percentile minus
@@ -132,14 +134,33 @@ def shipping(sig: dict, today: date) -> Component:
     return Component("shipping", "Shipping", score if has else 0.0, has, ev or ["No product or code activity found"])
 
 
+def news_events(news: list[dict]) -> list[list[dict]]:
+    """Group articles about the same event: same kind, published within 10 days of each other."""
+    events: list[list[dict]] = []
+    for n in sorted(news, key=lambda n: n["date"]):
+        for ev in events:
+            if ev[0].get("kind") == n.get("kind") and n.get("kind") != "other" and days(d(n["date"]), d(ev[-1]["date"])) <= 10:
+                ev.append(n)
+                break
+        else:
+            events.append([n])
+    return events
+
+
 def momentum(sig: dict, today: date) -> Component:
     news = [n for n in (sig.get("news") or []) if n.get("kind") != "negative"]
-    weight = sum(half_life(days(today, d(n["date"])), NEWS_HALF_LIFE_DAYS) * (1.0 if n.get("tier", 2) == 1 else 0.6) for n in news)
+    events = news_events(news)
+    # one event counts once: its best source's tier, recency of its latest article, +10% per extra outlet (max +50%)
+    weight = sum(
+        half_life(days(today, max(d(a["date"]) for a in ev)), NEWS_HALF_LIFE_DAYS)
+        * max(1.0 if a.get("tier", 2) == 1 else 0.6 for a in ev)
+        * (1 + 0.1 * min(len(ev) - 1, 5))
+        for ev in events)
     fund = d((sig.get("funding") or {}).get("last_round_date"))
     months = days(today, fund) / 30.4 if fund else None
     f = math.exp(-months / 18) if months is not None else 0.0
     score = 100 * (0.6 * saturate(weight, 2) + 0.4 * f)
-    ev = [f"{plural(len(news), 'news mention')}, recency-weighted {weight:.1f}"]
+    ev = [f"{plural(len(events), 'news event')} from {plural(len(news), 'article')}, recency-weighted {weight:.1f}"]
     if months is not None:
         ev.append("last funding this month" if round(months) == 0 else f"last funding {plural(round(months), 'month')} ago")
     has = bool(news) or fund is not None
@@ -177,7 +198,9 @@ COVERAGE_WEIGHTS = {"hiring": 0.25, "social": 0.30, "shipping": 0.25, "momentum"
 
 def pulse(sig: dict, today: date, cohort_engagement: list[float]) -> dict:
     comps = [hiring(sig, today), social(sig, today, cohort_engagement), shipping(sig, today), momentum(sig, today)]
-    base = sum(PULSE_WEIGHTS[c.key] * c.score for c in comps)
+    # average only the sources that returned data; missing sources lower confidence instead of counting as zero
+    have = [c for c in comps if c.has_data]
+    base = sum(PULSE_WEIGHTS[c.key] * c.score for c in have) / sum(PULSE_WEIGHTS[c.key] for c in have) if have else 0.0
     c_mult, c_ev = integrity(sig)
     fresh, quiet = freshness(sig, today)
     value = base * c_mult * fresh
@@ -194,5 +217,8 @@ def pulse(sig: dict, today: date, cohort_engagement: list[float]) -> dict:
     }
 
 
-def investability(fundamentals: float, pulse_value: float) -> float:
+def investability(fundamentals: float | None, pulse_value: float) -> float:
+    """Without a fundamentals score (no DPIIT/MCA data yet), the screen rests on Pulse alone."""
+    if fundamentals is None:
+        return pulse_value
     return BLEND["fundamentals"] * fundamentals + BLEND["pulse"] * pulse_value

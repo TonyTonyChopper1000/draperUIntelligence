@@ -35,6 +35,23 @@ Fundamentals is the plan's section-7 score (Σ weight × percentile − red-flag
 
 LinkedIn bans scraping and X needs a paid API tier, so those come in as CSV. Without them, Social uses YouTube and whatever is imported, and confidence drops accordingly. New posts have no substance rating until W2 (Claude Haiku 5.5) rates them; unrated posts count as 3/5.
 
+## Live public scan (real startups)
+
+`discover` builds a knowledge base of real startups from public funding news: Google News searches plus the Inc42 and YourStory feeds, keeping headlines like "X raises ₹10 crore in seed funding". It drops funds, listed companies, foreign companies, order and contract news, and rounds past the plan's thesis (Series C and up, or $100M and more), then merges name variants ("Soket AI" and "SoketAI").
+
+```bash
+python3 -m pulse discover --out data/knowledge_base.live.json --days 45 --limit 40
+python3 -m pulse collect  --kb data/knowledge_base.live.json --out data/signals.live.json
+python3 -m pulse score    --kb data/knowledge_base.live.json --signals data/signals.live.json --out ../web/src/data/verdicts.live.json
+```
+
+For discovered startups the collector also looks for a job board by name (accepted only when verifiably theirs) and tries the likely domains for a website (`--no-site-guess` skips this on a restricted network). News coverage of one event counts once.
+
+What it can and cannot see:
+- **No fundamentals.** DPIIT recognition, MCA filings and revenue aren't in the news, so these verdicts are screening only and stop at **Track: score fundamentals**.
+- **Mostly news.** Early Indian startups rarely use Greenhouse, Lever or Ashby (they hire on Naukri, LinkedIn, Wellfound, Keka), and LinkedIn and X posts need a licensed provider. Confidence is low (about 20%) until those sources are added, and a startup with little coverage gets **Watch: little public signal**, not Pass.
+- **Names are extracted automatically.** Check each startup's source headlines; an occasional non-Indian company or a misread name can slip through.
+
 ## Run
 
 ```bash
