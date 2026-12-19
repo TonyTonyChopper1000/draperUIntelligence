@@ -3,11 +3,15 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { RiveSlot } from '../../components/MediaSlots'
+import InvestAnswer from '../../components/invest/InvestAnswer'
 import VoiceOrb from '../../components/VoiceOrb'
 import { BorderBeam } from '../../components/vendor/BorderBeam'
 import { TextShimmer } from '../../components/vendor/TextShimmer'
 import { WEIGHTS } from '../../data/plan'
 import { BRIEF, rankOf, STARTUPS, type Startup } from '../../data/startups'
+import { LIVE, PULSE } from '../../data/verdicts'
+const VERDICTS_KB = PULSE.verdicts
+const LIVE_COUNT = LIVE.verdicts.length
 import { useGateway } from '../../lib/gateway'
 
 /*
@@ -17,9 +21,10 @@ import { useGateway } from '../../lib/gateway'
   interface, tool trace and failover tagging can be used end to end.
 */
 
-type Msg = { role: 'you' | 'jarvis'; body: ReactNode; speak?: string; sources?: string[]; model?: string; tools?: string[] }
+type Msg = { role: 'you' | 'jarvis'; body: ReactNode; speak?: string; sources?: string[]; model?: string; tools?: string[]; wide?: boolean }
 
 const SUGGESTIONS = [
+  { verb: 'Decide', q: 'Which startup can I invest in?' },
   { verb: 'Ask', q: 'Top 5 healthtech startups in Hyderabad whose founders are full-time and active on LinkedIn' },
   { verb: 'Explain', q: 'Why did KoshPay drop this week?' },
   { verb: 'Act', q: 'Draft intros to the founders of the top 3' },
@@ -41,6 +46,17 @@ function strongest(s: Startup) {
 function answer(q: string): Omit<Msg, 'role' | 'model'> {
   const l = q.toLowerCase()
   const s = findStartup(q)
+
+  if (!s && /(which|what|where|best|top|recommend|shortlist|should).*(invest|bet|back|cheque|put (my )?money)|invest(able|ment)? (in|options|ideas)|^invest/.test(l)) {
+    const ready = VERDICTS_KB.filter((v) => v.verdict === 'invest')
+    return {
+      body: <InvestAnswer />,
+      wide: true,
+      speak: `${ready.length} startups are ready for a meeting: ${ready.map((v) => v.name).join(', ')}. I've also shortlisted this month's strongest new names from the funding news. Click any startup in the graph for the full details.`,
+      sources: ['knowledge base · week 51', 'Pulse engine', `live news scan · ${LIVE_COUNT} startups`],
+      tools: ['sql.query(startups, scores)', 'pulse.collect(jobs, posts, github, news)', 'pulse.score(formula v1)', 'checks.red_flags(mca, founders, claims)', 'graph.build(verdict, sector)'],
+    }
+  }
 
   if (/brief|8 ?am|morning/.test(l)) {
     const text = [...BRIEF.newEntries, ...BRIEF.funding.map((f) => f.text), ...BRIEF.redFlags.map((f) => f.text), ...BRIEF.replies.map((f) => f.text)]
@@ -196,7 +212,7 @@ export default function Jarvis() {
   const level = listening ? 0.8 : speaking ? 1 : busy ? 0.5 : 0.12
 
   return (
-    <div className="jarvis">
+    <div className="jarvis-page">
       <section className="chat" aria-label="Conversation with Jarvis">
         <div className="chat-log" ref={log} aria-live="polite" data-lenis-prevent>
           {msgs.length === 0 && (
@@ -211,7 +227,7 @@ export default function Jarvis() {
           )}
           <AnimatePresence initial={false}>
             {msgs.map((m, i) => (
-              <motion.div key={i} className={`msg ${m.role}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}>
+              <motion.div key={i} className={`msg ${m.role} ${m.wide ? 'is-wide' : ''}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}>
                 <div className="body">{m.body}</div>
                 {m.role === 'jarvis' && (
                   <div className="meta">

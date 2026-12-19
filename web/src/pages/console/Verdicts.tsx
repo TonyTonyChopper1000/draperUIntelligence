@@ -5,6 +5,9 @@ import { Link } from 'react-router-dom'
 import { PageHead } from '../../components/bits'
 import { LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { LIVE, PULSE, type VerdictKey } from '../../data/verdicts'
+import KnowledgeGraph from '../../components/invest/KnowledgeGraph'
+import StartupDrawer from '../../components/invest/StartupDrawer'
+import type { Pick } from '../../components/invest/data'
 
 const FILTERS: { key: VerdictKey | 'all'; label: string }[] = [
   { key: 'all', label: 'All' }, { key: 'invest', label: 'Invest' }, { key: 'track', label: 'Track' }, { key: 'watch', label: 'Watch' }, { key: 'pass', label: 'Pass' },
@@ -20,6 +23,8 @@ export default function Verdicts() {
   const rows = VERDICTS.filter((v) => filter === 'all' || v.verdict === filter)
   const count = (k: VerdictKey | 'all') => (k === 'all' ? VERDICTS.length : VERDICTS.filter((v) => v.verdict === k).length)
   const isLive = dataset === 'live'
+  const [view, setView] = useState<'list' | 'graph'>('list')
+  const [pick, setPick] = useState<Pick | null>(null)
 
   return (
     <>
@@ -59,12 +64,23 @@ export default function Verdicts() {
         <button aria-pressed={isLive} onClick={() => { setDataset('live'); setFilter('all'); setOpen(LIVE.verdicts[0]?.id ?? null) }}>Live public scan</button>
         <button aria-pressed={!isLive} onClick={() => { setDataset('kb'); setFilter('all'); setOpen(PULSE.verdicts[0]?.id ?? null) }}>Knowledge base (sample)</button>
       </div>
+      <div className="seg" role="group" aria-label="View">
+        <button aria-pressed={view === 'list'} onClick={() => setView('list')}>List</button>
+        <button aria-pressed={view === 'graph'} onClick={() => setView('graph')}>Graph</button>
+      </div>
       <div className="seg verdict-filter" role="group" aria-label="Filter by verdict">
         {FILTERS.map((f) => <button key={f.key} aria-pressed={filter === f.key} onClick={() => setFilter(f.key)}>{f.label} <span className="num faint">{count(f.key)}</span></button>)}
       </div>
       </div>
 
-      <ol className="verdict-list">
+      {view === 'graph' && (
+        <div className="kg-wrap kg-page">
+          <KnowledgeGraph key={dataset + filter} picks={rows.map((v) => ({ v, dataset }))} onSelect={setPick} selected={pick ? `${pick.dataset}:${pick.v.id}` : null} labelAll={rows.length <= 14} />
+          <p className="faint kg-hint">Click any startup for full details.</p>
+        </div>
+      )}
+      <StartupDrawer pick={pick} onClose={() => setPick(null)} />
+      {view === 'list' && <ol className="verdict-list">
         {rows.length === 0 && <li className="empty"><p>No startup has this verdict this week.</p><button className="btn" onClick={() => setFilter('all')}>Show all</button></li>}
         {rows.map((v) => {
           const isOpen = open === v.id
@@ -99,7 +115,7 @@ export default function Verdicts() {
             </motion.li>
           )
         })}
-      </ol>
+      </ol>}
       <p className="faint" style={{ fontSize: 12.5, marginTop: 16 }}>
         {run.engine} · scored {run.as_of}{isLive && ' from public news and job boards; names are extracted automatically, so check each source'}. A screening aid, not financial advice: verify MCA filings and speak to founders before investing.
       </p>
