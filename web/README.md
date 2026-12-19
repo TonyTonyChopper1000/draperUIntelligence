@@ -1,0 +1,24 @@
+# Startup Intelligence console
+
+The operator console for the Startup Investment Intelligence System: the 8 am brief, the weekly top 10 with evidence, Jarvis (chat and voice), outreach approval, the filter pipeline, the model gateway with failover, a 3D architecture view and the cost model. Light and dark themes; the toggle sits in the top bar and defaults to the system setting.
+
+Runs on **sample data** (`src/data/startups.ts`). Facts from the plan (funnel, weights, workflows W0–W6, models, costs, roadmap) live in `src/data/plan.ts`. Scores are computed in code: `Σ(weight × percentile) − red-flag penalties`.
+
+```bash
+npm install
+npm run dev
+```
+
+## Stack
+
+- React 19 + Vite + TypeScript, React Router (routes lazy-loaded)
+- Three.js via React Three Fiber, Drei, react-postprocessing: the custom-GLSL particle sieve (Pipeline) and the 7-layer architecture (Architecture)
+- OGL: Jarvis's voice orb (a single fragment shader)
+- GSAP (sieve tweening, counters), Motion (page and component transitions), Lenis (smooth scroll)
+- Web Speech API for voice input and the spoken brief, where the browser supports it
+
+3D scenes load only when near the viewport, use fewer particles and no post-processing on phones, and fall back to flat views when WebGL is missing or reduced motion is on.
+
+## Going live
+
+Replace the sample tables with Supabase queries (`startups`, `founders`, `scores`, `posts`, `signals`, `outreach`, `model_log`), point `src/lib/gateway.ts` at the LiteLLM health endpoint, and route Jarvis questions through the gateway instead of `answer()` in `src/pages/console/Jarvis.tsx`.
