@@ -1,4 +1,5 @@
 import { CheckCircle2, Clock, Loader2 } from 'lucide-react'
+import { useState } from 'react'
 import { PageHead } from '../../components/bits'
 import SievePanel from '../../components/SievePanel'
 import { FUNNEL, WORKFLOWS } from '../../data/plan'
@@ -14,8 +15,12 @@ const RUNS: Record<string, { state: 'ok' | 'run' | 'wait'; last: string; next: s
 }
 const ACTUAL = [250046, 21480, 4212, 500, 50, 10]
 
+const STATE_LABEL = { all: 'All', run: 'Running', wait: 'Waiting on you', ok: 'Done' } as const
+
 export default function Pipeline() {
   const max = Math.log10(ACTUAL[0])
+  const [state, setState] = useState<keyof typeof STATE_LABEL>('all')
+  const flows = WORKFLOWS.filter((w) => state === 'all' || RUNS[w.id].state === state)
   return (
     <>
       <PageHead title="Pipeline" sub="Each stage costs more per startup than the one before, so cheap checks always run first. Counts are this week's run against the plan's targets." />
@@ -34,12 +39,19 @@ export default function Pipeline() {
       </section>
 
       <section className="panel" style={{ marginTop: 20 }}>
-        <div className="panel-head"><h3>Workflows (n8n)</h3><span className="muted" style={{ fontSize: 13 }}>Anything that sends a message waits for your approval</span></div>
+        <div className="panel-head">
+          <h3>Workflows (n8n) <span className="muted" style={{ fontSize: 13, fontWeight: 400 }}>· anything that sends a message waits for your approval</span></h3>
+          <div className="seg" role="group" aria-label="Filter workflows by state">
+            {(Object.keys(STATE_LABEL) as (keyof typeof STATE_LABEL)[]).map((k) => (
+              <button key={k} aria-pressed={state === k} onClick={() => setState(k)}>{STATE_LABEL[k]} <span className="num faint">{k === 'all' ? WORKFLOWS.length : WORKFLOWS.filter((w) => RUNS[w.id].state === k).length}</span></button>
+            ))}
+          </div>
+        </div>
         <div className="panel-body" style={{ overflowX: 'auto' }}>
           <table className="table wf-table">
             <thead><tr><th>ID</th><th>Workflow</th><th>Trigger</th><th>Model</th><th>Last run</th><th>Result</th><th>Next</th></tr></thead>
             <tbody>
-              {WORKFLOWS.map((w) => {
+              {flows.map((w) => {
                 const r = RUNS[w.id]
                 const Icon = r.state === 'ok' ? CheckCircle2 : r.state === 'run' ? Loader2 : Clock
                 return (

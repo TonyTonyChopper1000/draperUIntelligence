@@ -1,7 +1,7 @@
 import { ChevronDown, Sigma } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { PageHead } from '../../components/bits'
 import { AiVerdictPanel, FundamentalsBars, LiveSources, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
 import { LIVE, PULSE, type VerdictKey } from '../../data/verdicts'
@@ -14,11 +14,13 @@ const FILTERS: { key: VerdictKey | 'all'; label: string }[] = [
 ]
 
 export default function Verdicts() {
-  const [dataset, setDataset] = useState<'live' | 'kb'>('live')
+  // the command palette can open a specific live-scan startup
+  const wanted = (useLocation().state as { open?: string } | null)?.open
+  const [dataset, setDataset] = useState<'live' | 'kb'>(wanted && !LIVE.verdicts.some((v) => v.id === wanted) ? 'kb' : 'live')
   const run = dataset === 'live' ? LIVE : PULSE
   const VERDICTS = run.verdicts
   const [filter, setFilter] = useState<VerdictKey | 'all'>('all')
-  const [open, setOpen] = useState<string | null>(LIVE.verdicts[0]?.id ?? null)
+  const [open, setOpen] = useState<string | null>(wanted ?? LIVE.verdicts[0]?.id ?? null)
   const [showFormula, setShowFormula] = useState(false)
   const rows = VERDICTS.filter((v) => filter === 'all' || v.verdict === filter)
   const count = (k: VerdictKey | 'all') => (k === 'all' ? VERDICTS.length : VERDICTS.filter((v) => v.verdict === k).length)

@@ -46,3 +46,6 @@ export function setHealth(id: ModelId, state: 'up' | 'down') {
 export function useGateway() {
   return useSyncExternalStore((l) => { listeners.add(l); return () => listeners.delete(l) }, () => snap)
 }
+
+/** Current routing state outside React (used by the Jarvis store when a question is asked). */
+export const getGateway = () => snap

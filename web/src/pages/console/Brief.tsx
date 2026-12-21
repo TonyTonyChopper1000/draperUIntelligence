@@ -1,16 +1,19 @@
-import { AlertTriangle, ArrowRight, Banknote, MessageSquareReply, Pause, Play, Sparkles } from 'lucide-react'
-import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Delta, PageHead } from '../../components/bits'
+import { ArrowRight, Pause, Play, X } from 'lucide-react'
+import { AnimatePresence, motion } from 'motion/react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import EntityPanel from '../../components/graph/EntityPanel'
+import UniverseGraph from '../../components/graph/UniverseGraph'
+import IntelFeed from '../../components/IntelFeed'
+import StartupDrawer from '../../components/invest/StartupDrawer'
+import type { Pick } from '../../components/invest/data'
+import Composer from '../../components/jarvis/Composer'
+import SphereStage from '../../components/jarvis/SphereStage'
 import { SplineSlot } from '../../components/MediaSlots'
-import VoiceOrb from '../../components/VoiceOrb'
-import Aurora from '../../components/vendor/Aurora'
-import { BorderBeam } from '../../components/vendor/BorderBeam'
-import { NumberTicker } from '../../components/vendor/NumberTicker'
-import SpotlightCard from '../../components/vendor/SpotlightCard'
-import { useReducedMotion } from '../../lib/hooks'
-import { useTheme } from '../../lib/theme'
-import { BRIEF, STARTUPS } from '../../data/startups'
+import { BRIEF, OUTREACH, STARTUPS, THREADS } from '../../data/startups'
+import { useMedia, useReducedMotion } from '../../lib/hooks'
+import { ask, clearFocus, speak, speechOutSupported, stopSpeaking, useJarvis, type Msg } from '../../lib/jarvis/store'
+import { nodeOf, SCOPE_EDGE, seedFor, type Scope } from '../../lib/universe'
 
 function briefScript() {
   const parts = [
@@ -24,109 +27,195 @@ function briefScript() {
   return parts.join(' ')
 }
 
+const WORDS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten']
+const word = (n: number, lower = false) => { const w = WORDS[n] ?? String(n); return lower ? w.toLowerCase() : w }
+const plural = (n: number, one: string, many: string) => (n === 1 ? one : many)
+
+function greeting() {
+  const h = new Date().getHours()
+  return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'
+}
+const NAME = (import.meta.env.VITE_OPERATOR_NAME as string | undefined)?.trim()
+
+/** What the brief asks of you, counted from the brief and outreach tables. */
+function lede() {
+  const drafts = OUTREACH.filter((d) => d.state === 'draft').length
+  const replies = THREADS.filter((t) => /^Replied/.test(t.status)).length
+  const flags = BRIEF.redFlags.length
+  const parts = [
+    drafts && `${word(drafts)} ${plural(drafts, 'draft waits', 'drafts wait')} for your approval`,
+    replies && `${word(replies, true)} founder replied`,
+    flags && `${word(flags, true)} red ${plural(flags, 'flag needs', 'flags need')} a look`,
+  ].filter(Boolean) as string[]
+  if (!parts.length) return 'Nothing needs your attention.'
+  const last = parts.pop()
+  const s = parts.length ? `${parts.join(', ')} and ${last}` : last!
+  return `${s[0].toUpperCase()}${s.slice(1)}.`
+}
+
+const SUGGEST = ['Which startup can I invest in?', 'Why did KoshPay drop this week?', 'Show me the connections around Nabz Health']
+
+// remembered while the console is open, so returning to the brief keeps your place
+const memo = { scope: 'brief' as Scope, selected: null as string | null, expanded: [] as string[], seenAnswer: 0 }
+
 export default function Brief() {
-  const theme = useTheme()
+  const j = useJarvis()
+  const nav = useNavigate()
+  const narrow = useMedia('(max-width: 900px)')
   const reduced = useReducedMotion()
-  const [speaking, setSpeaking] = useState(false)
-  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window
+  const [scope, setScopeState] = useState<Scope>(memo.scope)
+  const [selected, setSelectedState] = useState<string | null>(memo.selected)
+  const [expanded, setExpanded] = useState<string[]>(memo.expanded)
+  const [drawer, setDrawer] = useState<Pick | null>(null)
+  const [seen, setSeen] = useState(memo.seenAnswer)
+  const [readingBrief, setReadingBrief] = useState(false)
+  useEffect(() => { memo.scope = scope; memo.selected = selected; memo.expanded = expanded; memo.seenAnswer = seen }, [scope, selected, expanded, seen])
+  useEffect(() => { if (!j.speaking) setReadingBrief(false) }, [j.speaking])
+  useEffect(() => () => { stopSpeaking() }, [])
 
-  useEffect(() => () => { if (canSpeak) window.speechSynthesis.cancel() }, [canSpeak])
+  const setSelected = useCallback((id: string | null) => setSelectedState(id), [])
+  const toggleExpand = useCallback((id: string) => setExpanded((xs) => (xs.includes(id) ? xs.filter((x) => x !== id) : [...xs, id])), [])
+  const setScope = (s: Scope) => { setScopeState(s); setSelectedState(null); setExpanded([]); clearFocus() }
+  const seed = useMemo(() => seedFor(scope), [scope])
 
-  const toggle = () => {
-    if (!canSpeak) return
-    if (speaking) { window.speechSynthesis.cancel(); setSpeaking(false); return }
-    const u = new SpeechSynthesisUtterance(briefScript())
-    u.lang = 'en-IN'
-    u.rate = 1.02
-    u.onend = () => setSpeaking(false)
-    u.onerror = () => setSpeaking(false)
-    window.speechSynthesis.speak(u)
-    setSpeaking(true)
-  }
+  // a Jarvis answer that names a single startup focuses it
+  const latest = [...j.msgs].reverse().find((m) => m.role === 'jarvis') as Msg | undefined
+  useEffect(() => {
+    if (!latest || latest.id <= memo.seenAnswer) return
+    if (latest.focus?.length === 1) setSelectedState(latest.focus[0])
+    if (latest.focus?.length === 1 && /connection/i.test(j.msgs.find((m) => m.id === latest.id - 1)?.text ?? '')) setExpanded((xs) => (xs.includes(latest.focus![0]) ? xs : [...xs, latest.focus![0]]))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [latest?.id])
+
+  const showAnswer = latest && latest.id > seen && !j.busy
+  const tracked = BRIEF.stats
+
+  const panel = (
+    <>
+      <AnimatePresence initial={false}>
+        {(j.busy || showAnswer) && (
+          <motion.div key={j.busy ? 'busy' : latest!.id} initial={reduced ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}>
+            {j.busy ? <ThinkingCard /> : <AnswerCard m={latest!} q={j.msgs.find((m) => m.id === latest!.id - 1)?.text} onSelect={setSelected} onDismiss={() => { setSeen(latest!.id); clearFocus() }} onOpen={() => nav('/console/jarvis')} />}
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {selected && nodeOf(selected)
+        ? <EntityPanel id={selected} expanded={expanded.includes(selected)} onSelect={setSelected} onToggleExpand={toggleExpand} onClose={() => setSelected(null)} onAsk={ask} onOpenLive={(v) => setDrawer({ v, dataset: 'live' })} />
+        : <IntelFeed onFocus={(id) => setSelected(id)} focused={selected} />}
+    </>
+  )
 
   return (
-    <>
-      <PageHead title="Morning brief" sub={`${BRIEF.date} · sent to Telegram at 08:00`} />
-
-      <section className="brief-hero">
-        <div className="brief-aurora" aria-hidden>
-          <Aurora
-            colorStops={theme === 'light' ? ['#bfe6ff', '#87cefa', '#d9f1ff'] : ['#1d4f7a', '#87cefa', '#2a6d9e']}
-            amplitude={0.9} blend={0.6} speed={0.6} lightMode={theme === 'light'} paused={reduced} opacity={theme === 'light' ? 0.55 : 0.6}
-          />
-        </div>
-        <BorderBeam size={160} duration={10} />
-        <SplineSlot className="brief-spline" fallback={<VoiceOrb level={speaking ? 1 : 0.12} size={132} label="Jarvis" />} />
-        <div className="brief-hero-copy">
-          <h2>One new entry, two funding events, a red flag and two replies waiting.</h2>
-          <p>{BRIEF.stats.changed} of the top 500 changed since yesterday. Nothing has been sent on your behalf; two drafts wait for approval.</p>
-          <div className="cta-row">
-            <button className="btn btn-primary" onClick={toggle} disabled={!canSpeak} aria-pressed={speaking}>
-              {speaking ? <><Pause /> Stop</> : <><Play /> Listen to the brief</>}
-            </button>
-            <Link to="/console/outreach" className="btn">Review 2 drafts <ArrowRight /></Link>
+    <div className="brief">
+      <section className="brief-stage" aria-label="Intelligence workspace">
+        <header className="brief-head">
+          <h1>{greeting()}{NAME ? `, ${NAME}` : ''}.</h1>
+          <p className="brief-lede">
+            <span className="num">{tracked.changed}</span> of your top 500 changed overnight. {lede()}
+          </p>
+          <div className="stats-strip" role="group" aria-label="This week">
+            <Link to="/console/pipeline"><span className="st-v num">{tracked.tracked.toLocaleString('en-IN')}</span><span className="st-l">tracked</span></Link>
+            <Link to="/console/pipeline"><span className="st-v num">{tracked.rated.toLocaleString('en-IN')}</span><span className="st-l">posts rated</span></Link>
+            <button onClick={() => setScope('brief')}><span className="st-v num">{tracked.changed}</span><span className="st-l">changes</span></button>
+            <button onClick={() => { setSelected(null); document.getElementById('intel-feed')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }) }}><span className="st-v num t-crit">{tracked.alerts}</span><span className="st-l">alerts</span></button>
+            {speechOutSupported() && (
+              <button className="brief-listen" onClick={() => { if (readingBrief) stopSpeaking(); else { speak(briefScript()); setReadingBrief(true) } }} aria-pressed={readingBrief}>
+                {readingBrief ? <><Pause aria-hidden /> Stop</> : <><Play aria-hidden /> Listen</>}
+              </button>
+            )}
           </div>
-          {!canSpeak && <p className="faint" style={{ fontSize: 12.5 }}>Your browser has no speech output. The Telegram brief includes an audio version.</p>}
+        </header>
+
+
+        <div className="brief-canvas">
+        <UniverseGraph
+          key={scope}
+          persistKey={`brief-${scope}-${narrow ? 'm' : 'd'}`}
+          label={`Knowledge graph: ${SCOPE_EDGE[scope].toLowerCase()}, with their founders, industries, funding, risks and outreach`}
+          seed={seed}
+          selected={selected}
+          onSelect={setSelected}
+          expanded={expanded}
+          onToggleExpand={toggleExpand}
+          highlight={j.focus}
+          highlightSeq={j.focusSeq}
+          coreEdge={SCOPE_EDGE[scope]}
+          center={(size) => <SplineSlot className="brief-spline" fallback={<SphereStage size={size} waveWidth={Math.round(size * 2.7)} />} />}
+          pad={narrow ? { top: 56, right: 8, bottom: 8, left: 8 } : { top: 170, right: 32, bottom: 150, left: 32 }}
+          compact={narrow}
+          onReset={() => { setExpanded([]); setSelected(null); clearFocus() }}
+        />
+        </div>
+
+        <div className="brief-scope seg" role="group" aria-label="Graph scope">
+          {(['brief', 'top10', 'live'] as const).map((s) => (
+            <button key={s} aria-pressed={scope === s} onClick={() => setScope(s)}>{s === 'brief' ? 'Today' : s === 'top10' ? 'Top 10' : 'Live scan'}</button>
+          ))}
+        </div>
+        <div className="brief-composer">
+          <Composer suggestions={narrow ? SUGGEST.slice(0, 2) : SUGGEST} placeholder={narrow ? 'Ask Jarvis…' : undefined} />
         </div>
       </section>
 
-      <dl className="brief-stats">
-        {[
-          ['Startups tracked', BRIEF.stats.tracked], ['Posts rated this week', BRIEF.stats.rated],
-          ['Top 500 changes', BRIEF.stats.changed], ['Instant alerts', BRIEF.stats.alerts],
-        ].map(([label, v], i) => (
-          <SpotlightCard
-            key={label as string}
-            theme={theme}
-            spotlightColor={theme === 'light' ? 'rgba(56, 160, 220, 0.35)' : 'rgba(135, 206, 250, 0.3)'}
-            className="stat-card"
-            style={{ ['--spotlight-card-surface' as string]: 'var(--surface)', ['--spotlight-card-border' as string]: 'var(--line)', ['--spotlight-card-shadow' as string]: 'var(--shadow-1)' }}
-          >
-            <dt>{label}</dt>
-            <dd className="num"><NumberTicker value={v as number} delay={i * 0.08} /></dd>
-          </SpotlightCard>
-        ))}
-      </dl>
+      {narrow ? (
+        <>
+          <aside className="brief-panel" aria-label="Today's intelligence"><IntelFeed onFocus={setSelected} focused={selected} /></aside>
+          <AnimatePresence>
+            {(selected || j.busy || showAnswer) && (
+              <motion.div className="sheet" role="dialog" aria-modal="false" aria-label="Details" data-lenis-prevent
+                initial={{ y: '100%' }} animate={{ y: 0 }} exit={{ y: '100%' }} transition={reduced ? { duration: 0 } : { type: 'spring', damping: 34, stiffness: 320 }}>
+                <div className="sheet-grip" aria-hidden />
+                {(j.busy || showAnswer) && panel}
+                {!j.busy && !showAnswer && selected && <EntityPanel id={selected} expanded={expanded.includes(selected)} onSelect={setSelected} onToggleExpand={toggleExpand} onClose={() => setSelected(null)} onAsk={ask} onOpenLive={(v) => setDrawer({ v, dataset: 'live' })} />}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </>
+      ) : (
+        <aside className="brief-panel" aria-label="Context" data-lenis-prevent>{panel}</aside>
+      )}
 
-      <div className="brief-grid">
-        <section className="panel">
-          <div className="panel-head"><h3>What changed</h3></div>
-          <div className="panel-body">
-            <ul className="feed">
-              {BRIEF.newEntries.map((t) => (
-                <li key={t}><Sparkles className="k-new" aria-label="New entry" /><span>{t}</span><Link to="/console/startup/orbitkrishi" className="btn btn-sm btn-ghost">Open</Link></li>
-              ))}
-              {BRIEF.funding.map((f) => (
-                <li key={f.text}><Banknote className="k-fund" aria-label="Funding" /><span>{f.text}</span><Link to={`/console/startup/${f.id}`} className="btn btn-sm btn-ghost">Open</Link></li>
-              ))}
-              {BRIEF.redFlags.map((f) => (
-                <li key={f.text}><AlertTriangle className="k-flag" aria-label="Red flag" /><span>{f.name && <b>{f.name}: </b>}{f.text}</span>{f.id ? <Link to={`/console/startup/${f.id}`} className="btn btn-sm btn-ghost">Open</Link> : <span />}</li>
-              ))}
-              {BRIEF.replies.map((f) => (
-                <li key={f.text}><MessageSquareReply className="k-reply" aria-label="Reply" /><span>{f.text}</span><Link to="/console/outreach" className="btn btn-sm btn-ghost">Thread</Link></li>
-              ))}
-            </ul>
-          </div>
-        </section>
+      <StartupDrawer pick={drawer} onClose={() => setDrawer(null)} />
+    </div>
+  )
+}
 
-        <section className="panel">
-          <div className="panel-head"><h3>This week's top 10</h3><Link to="/console/top10" className="btn btn-sm btn-ghost">All <ArrowRight /></Link></div>
-          <div className="panel-body">
-            <ol className="mini-top">
-              {STARTUPS.map((s, i) => (
-                <li key={s.id}>
-                  <Link to={`/console/startup/${s.id}`}>
-                    <span className="rank num">{i + 1}</span>
-                    <span className="mt-name">{s.name}<small>{s.sector} · {s.city}</small></span>
-                    <Delta now={s.score} prev={s.lastWeek} />
-                    <span className="num">{s.score.toFixed(1)}</span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+function ThinkingCard() {
+  const j = useJarvis()
+  return (
+    <div className="answer is-thinking" aria-live="polite">
+      <p className="answer-q">{[...j.msgs].reverse().find((m) => m.role === 'you')?.text}</p>
+      <ul className="tool-trace">
+        {j.trace.map((x) => <li key={x.t} className={x.done ? 'done' : ''}><span className="tt-dot" aria-hidden /><code>{x.t}</code></li>)}
+      </ul>
+    </div>
+  )
+}
+
+/** Jarvis's latest answer beside the graph: the answer, the model, its sources and the entities it used. */
+function AnswerCard({ m, q, onSelect, onDismiss, onOpen }: { m: Msg; q?: string; onSelect: (id: string) => void; onDismiss: () => void; onOpen: () => void }) {
+  const backup = m.model?.includes('Bedrock') || m.model?.includes('Trinity')
+  const ents = (m.focus ?? []).map(nodeOf).filter(Boolean)
+  return (
+    <div className="answer">
+      <header>
+        <p className="answer-q">{q}</p>
+        <button className="icon-btn" onClick={onDismiss} aria-label="Dismiss answer"><X /></button>
+      </header>
+      <div className="answer-body">
+        {m.wide ? <p>{m.speak}</p> : typeof m.body === 'string' ? <p>{m.body}</p> : m.body}
       </div>
-    </>
+      {ents.length > 0 && (
+        <div className="answer-ents" aria-label="Entities in this answer">
+          {ents.map((n) => <button key={n!.id} onClick={() => onSelect(n!.id)}>{n!.label}</button>)}
+        </div>
+      )}
+      <footer className="answer-meta">
+        <span className={`tag ${backup ? 'tag-warn' : m.model === 'Queued' ? 'tag-crit' : 'tag-primary'}`}><span className="dot" />{m.model}</span>
+        {backup && <span>A backup model answered this.</span>}
+        {m.sources && m.sources.length > 0 && <span>Sources: {m.sources.join(' · ')}</span>}
+      </footer>
+      <button className="answer-open" onClick={onOpen}>{m.wide ? 'Open the full answer in Jarvis' : 'Continue in Jarvis'} <ArrowRight aria-hidden /></button>
+    </div>
   )
 }

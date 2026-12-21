@@ -1,13 +1,16 @@
 import { AlertTriangle, ArrowLeft, Check, CircleHelp, MessageCircle, Send, X } from 'lucide-react'
 import { animate, stagger, svg } from 'animejs'
-import { useEffect, useRef } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import EntityPanel from '../../components/graph/EntityPanel'
+import UniverseGraph from '../../components/graph/UniverseGraph'
+import { ask } from '../../lib/jarvis/store'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Breakdown, Delta, ScoreDial, StatusTag } from '../../components/bits'
 import { RED_FLAG_RULES } from '../../data/plan'
 import { VERDICTS, verdictOf } from '../../data/verdicts'
 const verdictCount = VERDICTS.length
 import { AiVerdictPanel, ProsCons, PulseBars, ScoreSplit, VerdictTag } from '../../components/VerdictBits'
-import { byId, rankOf, type Startup } from '../../data/startups'
+import { byId, OUTREACH, rankOf, THREADS, type Startup } from '../../data/startups'
 
 function History({ s }: { s: Startup }) {
   const lineRef = useRef<SVGPathElement>(null)
@@ -51,6 +54,10 @@ const claimTag = { supported: 'tag-ok', unverified: 'tag-warn', contradicted: 't
 export default function StartupView() {
   const { id = '' } = useParams()
   const s = byId(id)
+  const nav = useNavigate()
+  const [sel, setSel] = useState<string | null>(null)
+  const [exp, setExp] = useState<string[]>([])
+  useEffect(() => { setSel(null); setExp([]) }, [id])
   if (!s) return (
     <div className="empty">
       <p>No startup with the id “{id}” is in the scored set.</p>
@@ -70,7 +77,7 @@ export default function StartupView() {
             <span className="tag">#{rankOf(s.id)} this week</span>
             <Delta now={s.score} prev={s.lastWeek} />
             <span className="tag">{s.sector}</span><span className="tag">{s.city}</span><span className="tag">{s.stage}</span>
-            <span className="tag">Founded {s.founded}</span><StatusTag status={s.status} />
+            <span className="tag">Founded {s.founded}</span><StatusTag status={s.status} /><span className="tag sample-tag">Sample data</span>
           </div>
         </div>
         <div className="page-actions">
@@ -114,6 +121,31 @@ export default function StartupView() {
                 <span className={`tag ${s.model.includes('Anthropic') ? 'tag-primary' : 'tag-warn'}`}><span className="dot" />{s.model}</span>
                 Written Monday 14 Dec by W3 · every figure links to its source · verify MCA status yourself before investing
               </p>
+            </div>
+          </section>
+
+          <section className="panel">
+            <div className="panel-head"><h3>Relationships</h3><span className="muted" style={{ fontSize: 13 }}>From the knowledge graph · click to explore, double-click to expand</span></div>
+            <div className="panel-body">
+              <div className="sd-graph">
+                <UniverseGraph
+                  persistKey={`sd-${s.id}`}
+                  label={`${s.name} and its founders, industry, location, funding, risks and outreach`}
+                  hub={`s:kb:${s.id}`}
+                  seed={[`s:kb:${s.id}`]}
+                  expanded={[`s:kb:${s.id}`, ...exp]}
+                  onToggleExpand={(x) => setExp((xs) => (xs.includes(x) ? xs.filter((y) => y !== x) : [...xs, x]))}
+                  selected={sel}
+                  onSelect={setSel}
+                  compact
+                  pad={{ top: 56, right: 12, bottom: 12, left: 12 }}
+                />
+              </div>
+              {sel && sel !== `s:kb:${s.id}` && (
+                <div className="sd-graph-detail">
+                  <EntityPanel id={sel} expanded={exp.includes(sel)} onSelect={setSel} onToggleExpand={(x) => setExp((xs) => (xs.includes(x) ? xs.filter((y) => y !== x) : [...xs, x]))} onClose={() => setSel(null)} onAsk={(q) => { ask(q); nav('/console/jarvis') }} onOpenLive={(v) => nav('/console/verdicts', { state: { open: v.id } })} />
+                </div>
+              )}
             </div>
           </section>
 
@@ -180,6 +212,24 @@ export default function StartupView() {
               </ul>
             </div>
           </section>
+          {(THREADS.some((t) => t.startup === s.id) || OUTREACH.some((o) => o.startup === s.id)) && (
+            <section className="panel">
+              <div className="panel-head"><h3>Outreach history</h3><Link to="/console/outreach" className="btn btn-sm btn-ghost">Open outreach</Link></div>
+              <div className="panel-body">
+                <ul className="sd-outreach">
+                  {OUTREACH.filter((o) => o.startup === s.id).map((o) => (
+                    <li key={o.id}><span className="tag tag-accent">Draft · needs approval</span><span>To {o.to}: {o.subject}</span></li>
+                  ))}
+                  {THREADS.filter((t) => t.startup === s.id).map((t) => (
+                    <li key={t.sent}>
+                      <span className={`tag ${t.status.startsWith('Replied') || t.status.startsWith('Meeting') ? 'tag-ok' : t.status.startsWith('Stopped') ? '' : 'tag-warn'}`}>{t.status}</span>
+                      <span>{t.who} · first sent <span className="num">{t.sent}</span> · {t.followUps} / 2 follow-ups<small className="muted">{t.next}</small></span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+          )}
           <section className="panel">
             <div className="panel-head"><h3>Red-flag checks</h3></div>
             <div className="panel-body">
