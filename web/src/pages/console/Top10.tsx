@@ -32,7 +32,7 @@ export default function Top10() {
 
   return (
     <>
-      <PageHead title="Top 10" sub="Scored Monday 14 Dec from 500 fully-scored startups. Score = Σ(weight × percentile) − red-flag penalties, percentiles by sector and age." />
+      <PageHead title="Top 10" sub={<>Scored Monday 14 Dec from 500 fully-scored startups. Score = Σ(weight × percentile) − red-flag penalties, percentiles by sector and age. <span className="faint">Sample data.</span></>} />
       <div className="filters">
         <label className="visually-hidden" htmlFor="q">Search</label>
         <div style={{ position: 'relative' }}>
@@ -82,7 +82,7 @@ export default function Top10() {
                     >
                       <td className="rank-cell num">{rank}</td>
                       <td className="name-cell"><Link to={`/console/startup/${s.id}`} onFocus={() => setPeek(s)} onClick={(e) => e.stopPropagation()}>{s.name}</Link><small>{s.oneLiner}</small></td>
-                      <td className="score-cell num">{s.score.toFixed(1)}</td>
+                      <td className="score-cell"><span className="num">{s.score.toFixed(1)}</span><span className="score-bar" aria-hidden><i style={{ width: `${s.score}%` }} /></span></td>
                       <td><Delta now={s.score} prev={s.lastWeek} /></td>
                       <td><Trend data={s.history} /></td>
                       <td>{s.sector}<small className="muted" style={{ display: 'block', fontSize: 12.5 }}>{s.city}</small></td>

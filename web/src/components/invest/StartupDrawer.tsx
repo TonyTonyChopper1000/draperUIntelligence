@@ -31,9 +31,9 @@ export default function StartupDrawer({ pick, onClose }: { pick: Pick | null; on
           >
             <header className="drawer-head">
               <div>
-                <p className="muted drawer-kicker">{pick.dataset === 'live' ? 'Live news scan' : `Knowledge base · #${rankOf(v.id)} in the weekly top 10`}</p>
                 <h2 id="drawer-title">{v.name}</h2>
                 <p className="muted">{[v.sector, v.city, v.stage, v.last_amount].filter(Boolean).join(' · ')}</p>
+                <p className="faint drawer-kicker">{pick.dataset === 'live' ? 'Live news scan' : `Knowledge base (sample data) · #${rankOf(v.id)} in the weekly top 10`}</p>
               </div>
               <button ref={closeRef} className="btn btn-ghost btn-sm" onClick={onClose} aria-label="Close details"><X /></button>
             </header>

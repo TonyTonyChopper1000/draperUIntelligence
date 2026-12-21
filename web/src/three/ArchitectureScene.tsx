@@ -32,7 +32,7 @@ function Slab({ i, selected, onSelect, light }: { i: number; selected: boolean; 
         onPointerOver={(e) => { e.stopPropagation(); setHover(true); document.body.style.cursor = 'pointer' }}
         onPointerOut={() => { setHover(false); document.body.style.cursor = '' }}
       >
-        <meshPhysicalMaterial ref={mat} color={light ? (selected ? '#d6eefd' : '#eef3f7') : selected ? '#13263a' : '#151c26'} roughness={0.35} metalness={0.1} clearcoat={0.6} clearcoatRoughness={0.3} emissive={light ? '#3a9ad6' : '#87cefa'} emissiveIntensity={0.02} transmission={0} />
+        <meshPhysicalMaterial ref={mat} color={light ? (selected ? '#d5f0ec' : '#f3f1ec') : selected ? '#0f2a27' : '#15181c'} roughness={0.35} metalness={0.1} clearcoat={0.6} clearcoatRoughness={0.3} emissive={light ? '#0b7468' : '#4de8d2'} emissiveIntensity={0.02} transmission={0} />
       </RoundedBox>
       {/* component tiles on top of the slab */}
       {LAYERS[i].parts.map((_, k) => {
@@ -40,7 +40,7 @@ function Slab({ i, selected, onSelect, light }: { i: number; selected: boolean; 
         const x = -w / 2 + 0.2 + tw / 2 + k * (tw + 0.08)
         return (
           <RoundedBox key={k} args={[tw, 0.05, d - 0.8]} radius={0.02} smoothness={2} position={[x, 0.1, 0]}>
-            <meshStandardMaterial color={selected ? (light ? '#4aa8e0' : '#87cefa') : light ? '#cfdbe5' : '#2a3646'} roughness={0.5} emissive={selected ? '#87cefa' : '#000'} emissiveIntensity={selected ? (light ? 0.1 : 0.35) : 0} />
+            <meshStandardMaterial color={selected ? (light ? '#0b7468' : '#4de8d2') : light ? '#d9d5cc' : '#2a3038'} roughness={0.5} emissive={selected ? '#4de8d2' : '#000'} emissiveIntensity={selected ? (light ? 0.1 : 0.35) : 0} />
           </RoundedBox>
         )
       })}
@@ -82,7 +82,7 @@ function Packets({ light }: { light: boolean }) {
   return (
     <instancedMesh ref={mesh} args={[undefined, undefined, count]}>
       <sphereGeometry args={[1, 12, 12]} />
-      <meshBasicMaterial color={light ? new THREE.Color(0.04, 0.43, 0.66) : new THREE.Color(0.53, 0.81, 0.98).multiplyScalar(3)} toneMapped={false} />
+      <meshBasicMaterial color={light ? new THREE.Color(0.04, 0.45, 0.41) : new THREE.Color(0.3, 0.91, 0.82).multiplyScalar(3)} toneMapped={false} />
     </instancedMesh>
   )
 }
@@ -94,7 +94,7 @@ function ModelChips({ active, health }: { active: string; health: Record<ModelId
     <group position={[0, yOf(3) + 0.32, 0]}>
       {ids.map((id, k) => {
         const on = active === id
-        const color = health[id] === 'down' ? '#f0645a' : on ? (k === 0 ? '#87cefa' : '#e6b450') : '#55524b'
+        const color = health[id] === 'down' ? '#ff7474' : on ? (k === 0 ? '#4de8d2' : '#f5bd68') : '#55524b'
         return (
           <mesh key={id} position={[(k - 1) * 0.42, 0, -0.55]}>
             <boxGeometry args={[0.3, 0.12, 0.3]} />
@@ -109,7 +109,7 @@ function ModelChips({ active, health }: { active: string; health: Record<ModelId
 export default function ArchitectureScene({ selected, onSelect, active, health, lite, light = false }: {
   selected: number; onSelect: (i: number) => void; active: string; health: Record<ModelId, 'up' | 'down'>; lite?: boolean; light?: boolean
 }) {
-  const bg = light ? '#eaf2f8' : '#0d121a'
+  const bg = light ? '#efede8' : '#101215'
   return (
     <Canvas dpr={lite ? [1, 1.25] : [1, 1.75]} camera={{ position: [7.2, 4.2, 8.6], fov: 38 }} onPointerMissed={() => {}} gl={{ antialias: true }}>
       <color attach="background" args={[bg]} />

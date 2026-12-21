@@ -19,6 +19,6 @@
 
 ## This project
 - App: `web/` (React + Vite + TypeScript). Run `npm run dev` there; `npm run build` must pass before committing.
-- Palette: light sky blue, in both light and dark themes. Tokens live in `web/src/index.css`; never hard-code colours in components.
+- Palette: neutral graphite (#08090B) with turquoise (#4DE8D2) for Jarvis/focus and cyan (#89E8FF) for relationships; warm-white light theme with darker teal. Tokens live in `web/src/index.css`; see DESIGN.md. Never hard-code colours in components.
 - Skills: `.claude/skills/` holds the project skills (threejs-design, gsap-animation, motion-design, shader-effects, scroll-storytelling, creative-interactions, 3d-asset-management, responsive-design, performance-optimization) plus vendored ones (frontend-design, impeccable, design-taste-frontend, threejs-*, react-best-practices, web-design-guidelines).
 - Data is sample data until Supabase is connected; label it as such.
